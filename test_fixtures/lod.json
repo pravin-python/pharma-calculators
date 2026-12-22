@@ -1,0 +1,340 @@
+[
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": 25.482
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 1,
+    "final": 0.9699999999999989,
+    "loss": 0.030000000000001137,
+    "result": 3.0000000000001137
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": "24.5120",
+   "sample": "25.5120",
+   "dried": "25.4820"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 1,
+    "final": 0.9699999999999989,
+    "loss": 0.030000000000001137,
+    "result": 3.0000000000001137
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": null,
+   "sample": 25.512,
+   "dried": 25.482
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Please enter all values"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": null,
+   "dried": 25.482
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Please enter all values"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Please enter all values"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 25.512,
+   "sample": 25.512,
+   "dried": 25.482
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Invalid weights entered"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 26,
+   "sample": 25.512,
+   "dried": 25.482
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Invalid weights entered"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": 26
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 1,
+    "final": 1.4879999999999995,
+    "loss": -0.48799999999999955,
+    "result": -48.799999999999955
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": 24
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Invalid weights entered"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": 25.512
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 1,
+    "final": 1,
+    "loss": 0,
+    "result": 0
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 0,
+   "sample": 10,
+   "dried": 9
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 10,
+    "final": 9,
+    "loss": 1,
+    "result": 10
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": -1,
+   "sample": 10,
+   "dried": 9
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 11,
+    "final": 10,
+    "loss": 1,
+    "result": 9.090909090909092
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": "",
+   "sample": 25.512,
+   "dried": 25.482
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Please enter all values"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": "abc",
+   "sample": 25.512,
+   "dried": 25.482
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Please enter all values"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": 25.482123456
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 1,
+    "final": 0.9701234559999996,
+    "loss": 0.029876544000000393,
+    "result": 2.9876544000000393
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 10,
+   "sample": 10.0001,
+   "dried": 10.00005
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 9.999999999976694e-05,
+    "final": 4.999999999988347e-05,
+    "loss": 4.999999999988347e-05,
+    "result": 50
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": 24.512
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Invalid weights entered"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 0,
+   "sample": 10,
+   "dried": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Invalid weights entered"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": 24.512,
+   "sample": 25.512,
+   "dried": 24.5119
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Invalid weights entered"
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": "1e1",
+   "sample": 20,
+   "dried": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 10,
+    "final": 5,
+    "loss": 5,
+    "result": 50
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": " 10 ",
+   "sample": 20,
+   "dried": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "initial": 10,
+    "final": 5,
+    "loss": 5,
+    "result": 50
+   }
+  }
+ },
+ {
+  "endpoint": "lod",
+  "request": {
+   "empty": true,
+   "sample": 20,
+   "dried": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Please enter all values"
+   }
+  }
+ }
+]

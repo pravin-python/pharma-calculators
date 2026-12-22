@@ -1,0 +1,1121 @@
+[
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": []
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [],
+    "empty": true
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20
+    ],
+    "empty": false,
+    "mean": 20,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "20.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.5
+    },
+    {
+     "w": 100,
+     "v": 4.5
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     18.181818181818183,
+     22.22222222222222
+    ],
+    "empty": false,
+    "mean": 20.134680134680135,
+    "sd": 2.0235662223995567,
+    "rsd": 10.050153311917532,
+    "pass": false,
+    "meanText": "20.1347"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 0,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 0
+    },
+    {
+     "w": 100,
+     "v": 5
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     0,
+     null,
+     20
+    ],
+    "empty": false,
+    "mean": 10,
+    "sd": 14.142135623730951,
+    "rsd": 141.4213562373095,
+    "pass": false,
+    "meanText": "10.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": null,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": null
+    },
+    {
+     "w": 100,
+     "v": 5.0
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     null,
+     null,
+     20
+    ],
+    "empty": false,
+    "mean": 20,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "20.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "custom",
+   "customPercent": 50,
+   "rsdLimit": 2,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 101,
+     "v": 5.1
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     10,
+     9.901960784313726
+    ],
+    "empty": false,
+    "mean": 9.950980392156863,
+    "sd": 0.069324194233975,
+    "rsd": 0.6966569272773843,
+    "pass": true,
+    "meanText": "9.9510"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "custom",
+   "customPercent": null,
+   "rsdLimit": 2,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 101,
+     "v": 5.1
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     2,
+     1.9803921568627456
+    ],
+    "empty": false,
+    "mean": 1.9901960784313728,
+    "sd": 0.013864838846794686,
+    "rsd": 0.6966569272773684,
+    "pass": true,
+    "meanText": "1.9902"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "custom",
+   "customPercent": 0,
+   "rsdLimit": 2,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 101,
+     "v": 5.1
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     0,
+     0
+    ],
+    "empty": false,
+    "mean": 0,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "0.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "sodiumTartrate",
+   "customPercent": null,
+   "rsdLimit": null,
+   "points": [
+    {
+     "w": 100.2,
+     "v": 6.31
+    },
+    {
+     "w": 99.8,
+     "v": 6.28
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     2.4867385103011093,
+     2.4886433121019107
+    ],
+    "empty": false,
+    "mean": 2.48769091120151,
+    "sd": 0.0013468982701630432,
+    "rsd": 0.05414250878588914,
+    "pass": true,
+    "meanText": "2.4877"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "sodiumTartrate",
+   "customPercent": null,
+   "rsdLimit": 0.01,
+   "points": [
+    {
+     "w": 100.2,
+     "v": 6.31
+    },
+    {
+     "w": 99.8,
+     "v": 6.28
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     2.4867385103011093,
+     2.4886433121019107
+    ],
+    "empty": false,
+    "mean": 2.48769091120151,
+    "sd": 0.0013468982701630432,
+    "rsd": 0.05414250878588914,
+    "pass": false,
+    "meanText": "2.4877"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "sodiumTartrate",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": -100,
+     "v": 6.31
+    },
+    {
+     "w": 99.8,
+     "v": 6.28
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     -2.4817749603803487,
+     2.4886433121019107
+    ],
+    "empty": false,
+    "mean": 0.003434175860780986,
+    "sd": 3.5146164658057306,
+    "rsd": 102342.35543797839,
+    "pass": false,
+    "meanText": "0.0034"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 500,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 2.0500000000000003,
+    "result": 2.0500000000000003
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 500,
+   "titrant": 2.1,
+   "blank": null,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 2.1,
+    "result": 2.1
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 500,
+   "titrant": null,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 0,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": null,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 500,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 500,
+   "titrant": 0.01,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": -0.04,
+    "result": -0.04
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 500,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 2.0500000000000003,
+    "result": 0
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": -500,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "g",
+   "sample": 0.5,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 2.0500000000000003,
+    "result": 2.0500000000000003
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "g",
+   "sample": 0.1234,
+   "titrant": 3.456,
+   "blank": 0.012,
+   "factor": 4.9876
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 3.444,
+    "result": 13.920011669367907
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 123.4,
+   "titrant": 3.456,
+   "blank": 0.012,
+   "factor": 4.9876
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 3.444,
+    "result": 13.920011669367907
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "mg",
+   "sample": 0.001,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 2.0500000000000003,
+    "result": 1025000.0000000002
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": null,
+     "v": null
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     null
+    ],
+    "empty": true
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": 0
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     null
+    ],
+    "empty": true
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": -100,
+     "v": 5
+    },
+    {
+     "w": -101,
+     "v": 5.1
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     -20,
+     -19.80392156862745
+    ],
+    "empty": false,
+    "mean": -19.901960784313726,
+    "sd": 0.13864838846795,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "-19.9020"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 0.2822781561622941,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.02
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     19.9203187250996
+    ],
+    "empty": false,
+    "mean": 19.960159362549803,
+    "sd": 0.05634316981566111,
+    "rsd": 0.2822781561622941,
+    "pass": true,
+    "meanText": "19.9602"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "bogus",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20
+    ],
+    "empty": false,
+    "mean": 20,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "20.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": 5.0
+    },
+    {
+     "w": 100,
+     "v": 5.0
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     20
+    ],
+    "empty": false,
+    "mean": 20,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "20.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "bogus",
+   "sample": 500,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 2.0500000000000003,
+    "result": 2.0500000000000003
+   }
+  }
+ },
+ {
+  "endpoint": "kf_water",
+  "request": {
+   "unit": "g",
+   "sample": 0.5,
+   "titrant": 2.1,
+   "blank": 0.05,
+   "factor": 5.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "net": 2.0500000000000003,
+    "result": 2.0500000000000003
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": -5
+    },
+    {
+     "w": 100,
+     "v": 5
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     null,
+     20
+    ],
+    "empty": false,
+    "mean": 20,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "20.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": null,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.03
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     19.880715705765407
+    ],
+    "empty": false,
+    "mean": 19.940357852882705,
+    "sd": 0.08434673334233185,
+    "rsd": 0.4229950834615445,
+    "pass": true,
+    "meanText": "19.9404"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": null,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.1
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     19.607843137254903
+    ],
+    "empty": false,
+    "mean": 19.80392156862745,
+    "sd": 0.2772967769359,
+    "rsd": 1.4002114478941485,
+    "pass": true,
+    "meanText": "19.8039"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": null,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.2
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     19.23076923076923
+    ],
+    "empty": false,
+    "mean": 19.615384615384613,
+    "sd": 0.5439282932204218,
+    "rsd": 2.7729677693590133,
+    "pass": false,
+    "meanText": "19.6154"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": null,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.4
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     18.51851851851852
+    ],
+    "empty": false,
+    "mean": 19.25925925925926,
+    "sd": 1.0475656017578479,
+    "rsd": 5.43928293220421,
+    "pass": false,
+    "meanText": "19.2593"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": null,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 6
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     16.666666666666668
+    ],
+    "empty": false,
+    "mean": 18.333333333333336,
+    "sd": 2.3570226039551576,
+    "rsd": 12.856486930664495,
+    "pass": false,
+    "meanText": "18.3333"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 0,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.0
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     20
+    ],
+    "empty": false,
+    "mean": 20,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "20.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "pureWater",
+   "customPercent": null,
+   "rsdLimit": 0,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.01
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     20,
+     19.960079840319363
+    ],
+    "empty": false,
+    "mean": 19.980039920159683,
+    "sd": 0.028227815616228304,
+    "rsd": 0.14128007616114263,
+    "pass": false,
+    "meanText": "19.9800"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "custom",
+   "customPercent": -5,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.0
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     -1,
+     -1
+    ],
+    "empty": false,
+    "mean": -1,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "-1.0000"
+   }
+  }
+ },
+ {
+  "endpoint": "kf_std",
+  "request": {
+   "type": "custom",
+   "customPercent": 150,
+   "rsdLimit": 1,
+   "points": [
+    {
+     "w": 100,
+     "v": 5
+    },
+    {
+     "w": 100,
+     "v": 5.0
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "factors": [
+     30,
+     30
+    ],
+    "empty": false,
+    "mean": 30,
+    "sd": 0,
+    "rsd": 0,
+    "pass": true,
+    "meanText": "30.0000"
+   }
+  }
+ }
+]

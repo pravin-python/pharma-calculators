@@ -1,0 +1,1704 @@
+[
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "32",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 3.2,
+    "ppb": 3200
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "5000",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.002,
+    "ppb": 2
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 1,
+    "ppb": 1000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.037,
+    "ppb": 37
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.01,
+    "ppb": 10
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "5000",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.01,
+    "ppb": 10
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "18",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 10,
+    "ppb": 10000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0265,
+    "ppb": 26.5
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "5000",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 1.5,
+    "ppb": 1500
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 4,
+    "ppb": 4000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "32",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 32,
+    "ppb": 32000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 100,
+    "ppb": 100000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 1.5,
+    "ppb": 1500
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.1,
+    "ppb": 100
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0.001",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 2e-06,
+    "ppb": 0.002
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.192,
+    "ppb": 192
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.265,
+    "ppb": 265
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0.001",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0001,
+    "ppb": 0.1
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1500",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 15,
+    "ppb": 15000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.192,
+    "ppb": 192
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1500",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.75,
+    "ppb": 750
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 1,
+    "ppb": 1000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.1,
+    "ppb": 100
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.003,
+    "ppb": 3
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.00075,
+    "ppb": 0.75
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 400,
+    "ppb": 400000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0.001",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.3,
+    "ppb": 300
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "32",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.064,
+    "ppb": 64
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.075,
+    "ppb": 75
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.075,
+    "ppb": 75
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 1,
+    "ppb": 1000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.01325,
+    "ppb": 13.25
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1500",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1500",
+   "mdd": "400"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 3.75,
+    "ppb": 3750
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.2,
+    "ppb": 200
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0265,
+    "ppb": 26.5
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.8,
+    "ppb": 800
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "32",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 3.2,
+    "ppb": 3200
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 150,
+    "ppb": 150000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "18",
+   "mdd": "400"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.045,
+    "ppb": 45
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.015,
+    "ppb": 15
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.037,
+    "ppb": 37
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "5000",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 2.5,
+    "ppb": 2500
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.1,
+    "ppb": 100
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.096,
+    "ppb": 96
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "400"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.25,
+    "ppb": 250
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0015,
+    "ppb": 1.5
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "5000",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0265,
+    "ppb": 26.5
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "32",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.37,
+    "ppb": 370
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 1.5,
+    "ppb": 1500
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.15,
+    "ppb": 150
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "18",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "18",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "400"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.00375,
+    "ppb": 3.75
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0015,
+    "ppb": 1.5
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.2,
+    "ppb": 200
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "32",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 3.2,
+    "ppb": 3200
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1500",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0.001",
+   "mdd": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.037,
+    "ppb": 37
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "37",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.037,
+    "ppb": 37
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0005,
+    "ppb": 0.5
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "400",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.4,
+    "ppb": 400
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.01,
+    "ppb": 10
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 9.6,
+    "ppb": 9600
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.002,
+    "ppb": 2
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "10"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 15,
+    "ppb": 15000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "100",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 100,
+    "ppb": 100000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "32",
+   "mdd": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "0",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "5000",
+   "mdd": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 50,
+    "ppb": 50000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.15,
+    "ppb": 150
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1.5",
+   "mdd": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "26.5",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.053,
+    "ppb": 53
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "150",
+   "mdd": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.3,
+    "ppb": 300
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "1"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 96,
+    "ppb": 96000
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "1",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.0005,
+    "ppb": 0.5
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "2000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.048,
+    "ppb": 48
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_single",
+  "request": {
+   "ai": "96",
+   "mdd": "400"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "ppm": 0.24,
+    "ppb": 240
+   }
+  }
+ }
+]

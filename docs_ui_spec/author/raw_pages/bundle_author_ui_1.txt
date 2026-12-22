@@ -1,0 +1,495 @@
+ew A.v(r,B.t,B.r),q)
+r=s.w
+m.y=new A.e(new A.v(r,B.t,B.r),q)
+r=s.x
+m.z=new A.e(new A.v(r,B.t,B.r),q)
+r=s.c
+m.Q=new A.e(new A.v(r,B.t,B.r),q)
+r=s.as
+m.as=new A.e(new A.v(r,B.t,B.r),q)
+if(m.a.c==null)m.DL(s.y)},
+DL(a){return this.aTo(a)},
+aTo(a){var s=0,r=A.a_(t.y),q,p=2,o=[],n=this,m,l,k,j,i
+var $async$DL=A.a0(function(b,c){if(b===1){o.push(c)
+s=p}for(;;)switch(s){case 0:p=4
+k=n.e
+k===$&&A.b()
+s=7
+return A.Q(A.cbb(a,k.e),$async$DL)
+case 7:m=c
+if(n.c==null){q=!1
+s=1
+break}n.q(new A.bM6(n,m))
+q=!0
+s=1
+break
+p=2
+s=6
+break
+case 4:p=3
+i=o.pop()
+l=A.bi(i)
+k=n.c
+if(k==null){q=!1
+s=1
+break}k=k.af(t.I).f
+k.cd(A.fv(null,null,null,B.fd,null,B.ab,null,A.c(l instanceof A.lq?l.a:"The protocol template could not be loaded.",null,null,null,null,null,null,null),null,B.bV,null,null,null,null,null,null,null,null,null,null))
+q=!1
+s=1
+break
+s=6
+break
+case 3:s=2
+break
+case 6:case 1:return A.Y(q,r)
+case 2:return A.X(o.at(-1),r)}})
+return A.Z($async$DL,r)},
+k(){var s,r=this,q=r.d
+q===$&&A.b()
+q.k()
+q=r.f
+q===$&&A.b()
+s=q.m$=$.G()
+q.n$=0
+q=r.r
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.w
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.x
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.y
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.z
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.Q
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.as
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.at
+q.m$=s
+q.n$=0
+r.ayQ()},
+oE(){this.q(new A.bM9(this))},
+Lf(){var s=0,r=A.a_(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h
+var $async$Lf=A.a0(function(a,b){if(a===1){o.push(b)
+s=p}for(;;)switch(s){case 0:n.oE()
+p=4
+l=n.e
+l===$&&A.b()
+k=A.clN(l)
+j=B.l.J(l.a)
+if(j.length===0)j="Validation_Protocol"
+l=A.d8("[^A-Za-z0-9._-]+",!0,!1)
+s=7
+return A.Q(A.xc(k,A.dH(j,l,"_")+"_Protocol.pdf"),$async$Lf)
+case 7:p=2
+s=6
+break
+case 4:p=3
+h=o.pop()
+m=A.bi(h)
+l=n.c
+if(l==null){s=1
+break}l.af(t.I).f.cd(A.fv(null,null,null,B.hS,null,B.ab,null,A.c("Could not create the PDF: "+A.t(m),null,null,null,null,null,null,null),null,B.bV,null,null,null,null,null,null,null,null,null,null))
+s=6
+break
+case 3:s=2
+break
+case 6:case 1:return A.Y(q,r)
+case 2:return A.X(o.at(-1),r)}})
+return A.Z($async$Lf,r)},
+aVv(){var s,r
+this.oE()
+s=this.c
+s.toString
+r=A.cN(new A.bM7(this),null,t.z)
+A.bD(s,!1).bB(r)},
+adO(a){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=t.p,f=A.a([],g)
+for(s=A.aJ3(a),r=s.length,q=0;q<s.length;s.length===r||(0,A.i)(s),++q){p=s[q]
+o=p instanceof A.m2
+n=o?p:h
+if(o){f.push(new A.n(B.apO,A.c(n.a,h,h,h,h,A.d().$2$fontSize$fontWeight(13.5,B.u),h,h),h))
+continue}o=p instanceof A.kg
+m=o?p:h
+if(o){for(o=m.a,l=o.length,k=0;k<o.length;o.length===l||(0,A.i)(o),++k){j=o[k]
+f.push(new A.n(B.Jl,A.D(A.a([A.c("\u2022  ",h,h,h,h,A.d().$3$color$fontSize$fontWeight(B.eC,13,B.u),h,h),new A.f2(1,B.cg,A.c(j,h,h,h,h,A.d().$2$fontSize$height(13,1.45),h,h),h)],g),B.I,B.i,B.j,0),h))}continue}o=p instanceof A.ho
+i=o?p:h
+if(o){f.push(new A.n(B.ky,A.c(i.a,h,h,h,h,A.d().$2$fontSize$height(13,1.45),h,h),h))
+continue}continue}return A.o(f,B.W,B.i,B.j)},
+aHc(){var s,r,q,p,o,n,m,l
+this.oE()
+s=this.e
+s===$&&A.b()
+r=s.at
+r="# "+s.b+"\n"+("**Protocol No:** "+s.a+" | **Version:** "+s.as+"\n")+("**Product:** "+s.e+" | **Active:** "+s.f+"\n")+("**Method ID:** "+s.x+" | **Effective Date:** "+s.z+"\n\n")+"## Analytical Target Profile (ATP)\n"+("- Intended Purpose: "+r.a+"\n")+("- Working Range: "+r.e+"\n")+("- Max Acceptable Bias: "+r.f+"\n")+("- Max Acceptable %RSD: "+r.r+"\n\n")+"## Acceptance Criteria Matrix\n"
+for(q=s.ay,p=q.length,o=0;o<p;++o){n=q[o]
+r+="- **"+n.b+"** ("+n.c+"): `"+n.d+"` [Ref: "+n.e+"]\n"}r+="\n## Autosampler Sequence Plan\n"
+for(q=s.ch,p=q.length,o=0;o<p;++o){m=q[o]
+r+=""+m.a+". ["+m.b+"] "+m.c+" ("+m.d+" inj) - "+m.e+"\n"}r+="\n"
+for(s=s.ax,q=s.length,o=0;o<q;++o){l=s[o]
+r+="## "+l.b+" "+l.c+"\n"+l.d+"\n\n"}A.Nl(new A.zI(r.charCodeAt(0)==0?r:r))
+this.c.af(t.I).f.cd(B.bGS)},
+Ew(a){return this.b1C(a)},
+b1C(a){var s=0,r=A.a_(t.H),q,p=this,o
+var $async$Ew=A.a0(function(b,c){if(b===1)return A.X(c,r)
+for(;;)switch(s){case 0:o=p.e
+o===$&&A.b()
+p.q(new A.bM8(p,a,o.y))
+s=3
+return A.Q(p.DL(a),$async$Ew)
+case 3:if(!c||p.c==null){s=1
+break}p.c.af(t.I).f.cd(A.fv(null,null,null,null,null,B.ab,null,A.c("Switched protocol framework to "+a.c,null,null,null,null,null,null,null),null,B.bV,null,null,null,null,null,null,null,null,null,null))
+case 1:return A.Y(q,r)}})
+return A.Z($async$Ew,r)},
+P(a){var s,r,q,p,o,n=this,m=null,l=A.a2(a).ax.a===B.an
+if(A.dQ(a))return n.aXn()
+s=A.c("ICH Q2(R2) Validation Protocol Author",m,m,m,m,A.bV().$2$fontSize$fontWeight(16,B.u),m,m)
+r=n.e
+r===$&&A.b()
+q=r.a
+r=r.y
+p=t.p
+r=A.o(A.a([s,A.c(q+" \u2022 "+r.c,m,m,m,m,A.d().$2$color$fontSize(l?B.bU:B.aO,11),m,m)],p),B.I,B.i,B.j)
+q=A.a([A.bY(m,m,m,B.oy,m,m,n.gW7(),m,m,m,"Preview full protocol",m),A.bY(m,m,m,B.awv,m,m,n.ga8I(),m,m,m,"Copy Protocol as Markdown",m),A.bY(m,m,m,B.awH,m,m,n.gWp(),m,m,m,"Generate & Print PDF Protocol",m),B.a5],p)
+s=n.d
+s===$&&A.b()
+o=l?B.bU:B.iM
+r=A.tB(q,m,m,!0,!0,m,A.rZ(s,m,B.eC,m,2,!0,m,B.eC,m,A.d().$2$fontSize$fontWeight(12,B.u),m,B.bhU,o,m),1,m,m,m,!1,m,!1,m,m,m,m,!0,m,m,m,m,m,r,m,m,m,1,m,!0)
+o=n.d
+return A.eV(r,m,A.qp(A.a([n.aDw(l),n.aCF(l),n.aDf(l),n.aEz(l),n.aED(l)],p),o,m),m,m,m,m)},
+aIx(){var s,r,q,p,o,n,m,l,k=this,j=null,i=new A.bLZ(k),h=k.e
+h===$&&A.b()
+s=h.at
+h=k.r
+h===$&&A.b()
+h=A.T(B.A,h,!1,!0,j,"Protocol number",!1,i,j,j,j)
+r=k.as
+r===$&&A.b()
+r=A.T(B.A,r,!1,!0,j,"Document version",!1,i,j,j,j)
+q=k.f
+q===$&&A.b()
+q=A.T(B.A,q,!1,!0,j,"Document title",!1,i,j,j,j)
+p=k.w
+p===$&&A.b()
+p=A.T(B.A,p,!1,!0,j,"Drug product name",!1,i,j,j,j)
+o=k.x
+o===$&&A.b()
+o=A.T(B.A,o,!1,!0,j,"Active substance(s)",!1,i,j,j,j)
+n=k.y
+n===$&&A.b()
+n=A.T(B.A,n,!1,!0,j,"Strength / dose",!1,i,j,j,j)
+m=k.z
+m===$&&A.b()
+l=t.p
+return new A.bO(A.a([A.ak(B.X,new A.aZ(A.a([h,r,new A.f4(2,q,j),p,o,n,A.T(B.A,m,!1,!0,j,"Method SOP ID",!1,i,j,j,j)],l),4,16,14,j),j,"Header information for cGMP document control",j,!0,"Document identification"),A.ak(B.X,new A.aZ(A.a([new A.f4(2,A.oj("Intended purpose",new A.bLT(s),s.a),j),A.oj("Sample matrix",new A.bLU(s),s.c),A.oj("Reportable unit",new A.bLV(s),s.d),A.oj("Validation range",new A.bLW(s),s.e),A.oj("Maximum tolerable bias",new A.bLX(s),s.f),A.oj("Maximum precision (% RSD)",new A.bLY(s),s.r)],l),2,16,14,j),j,"Purpose, sample matrix, working range and performance envelope",j,!0,"Analytical target profile (ICH Q14)")],l),20,j)},
+aIo(){var s,r,q=null,p=this.e
+p===$&&A.b()
+s=p.ay
+p=s.length
+r=p===0?B.anX:A.aW(q,new A.bLS(s),B.brg,14,q,!1,0,q,p,8,!0,q,!1)
+return A.ak(B.X,r,""+p,u.aN,q,!1,"Acceptance criteria (ICH Q2(R2))")},
+aJm(){var s,r,q,p,o,n,m=null,l=this.e
+l===$&&A.b()
+s=l.db!=null
+l=s?"Section 6 includes your calculator design: stocks, every validation solution with its approximate concentration and step-by-step preparation, and the stock volume check.":"This protocol was not created from a calculator design, so Section 6 has general text only. Open a validation calculator and choose More \u2192 Author ICH Q2(R2) protocol to include your preparations."
+r=s?"Built from your design":"General text only"
+l=A.a([new A.jE(l,s?B.cC:B.em,r,m,m)],t.p)
+for(r=this.e.ax,q=r.length,p=0;p<r.length;r.length===q||(0,A.i)(r),++p){o=r[p]
+n=o.f
+n=n.length===0?m:B.f.aK(n," \xb7 ")
+l.push(new A.r6(o.b+"  "+o.c,m,n,m,B.X,this.adO(o.d),!0,m))}return new A.bO(l,20,m)},
+aIQ(){var s,r,q=null,p=this.e
+p===$&&A.b()
+s=p.ch
+r=B.f.hK(s,0,new A.bM_())
+p=s.length
+return A.ak(B.X,A.aW(q,new A.bM0(s),B.bov,14,q,!1,0,q,p,8,!0,q,!1),""+p,""+r+" injections \xb7 bracket standards, blanks and challenge samples",q,!1,"Injection sequence")},
+aJa(){var s,r,q,p,o,n,m=this,l=null,k=new A.bM4(),j=t.p,i=A.a([],j)
+for(s=0;s<4;++s){r=B.BM[s]
+q=m.e
+q===$&&A.b()
+i.push(new A.pA(r.c,q.y===r,new A.bM2(m,r),l))}i=A.ak(B.X,A.e6(B.bM,i,B.cc,6,6),l,"Re-aligns the acceptance criteria and narratives",l,!0,"Template framework")
+q=A.bv(l,B.L)
+p=$.a3()
+o=A.bv(p.a.CW,B.L)
+p=p.a
+n=p.f
+q=A.ak(B.X,A.o(A.a([A.cY(l,B.au,!1,l,!0,B.ab,l,A.d0(),m.at,l,l,l,l,l,2,A.cu(l,l,l,l,l,l,l,l,!0,new A.aP(4,A.l(6),new A.P(p.as,1,B.J,-1)),l,l,l,l,l,n,!0,l,l,l,l,new A.aP(4,A.l(6),new A.P(A.d6(),1.5,B.J,-1)),l,l,l,l,l,l,l,l,o,u.Z,l,l,l,l,l,!0,l,l,l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l),B.a8,!0,l,!0,l,!1,l,B.aZ,l,l,l,l,l,l,l,l,6,l,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,B.aX,l,l,l,l,l,l,l,l,l,l,l,q,!0,B.A,l,B.bc,l,l,l,l),B.ac,new A.cI(B.c0,l,l,A.dB("Append to protocol",new A.bM3(m),B.KW,!1),l)],j),B.W,B.i,B.j),l,u.al,l,!0,"Custom reference text")
+o=m.e
+o===$&&A.b()
+return new A.bO(A.a([i,q,k.$2("Pre-approval sign-off",o.CW),k.$2("Post-validation sign-off",m.e.cx)],j),20,l)},
+aXn(){var s,r,q,p,o,n=this,m=null,l=n.d
+l===$&&A.b()
+s=l.d
+l=$.a3().a.e
+r=n.e
+r===$&&A.b()
+q=r.a
+r=r.y
+p=A.a([],t.p)
+o=n.c
+o.toString
+if(A.bD(o,!1).F7())p.push(A.bh("Back",new A.bLx(n),B.rV,!1,m))
+p.push(A.bh("Preview",n.gW7(),B.mk,!1,m))
+p.push(A.bh("Copy as Markdown",n.ga8I(),B.Ak,!1,m))
+p.push(A.dB("Export PDF",n.gWp(),B.bF,!1))
+A:{if(0===s){o=n.aIx()
+break A}if(1===s){o=n.aIo()
+break A}if(2===s){o=n.aJm()
+break A}if(3===s){o=n.aIQ()
+break A}o=n.aJa()
+break A}return A.eV(m,l,A.dY(p,o,m,q+" \xb7 "+r.c+" \xb7 ICH Q2(R2)",new A.jg(B.bme,m,s,new A.bLy(n),m),"Validation protocol author"),m,m,m,m)},
+aDw(a){var s,r,q,p,o,n=this,m=null,l="\u2022",k=n.r
+k===$&&A.b()
+k=A.K(A.cY(m,B.au,!1,m,!0,B.ab,m,A.d0(),k,m,m,m,m,m,2,B.axZ,B.a8,!0,m,!0,m,!1,m,B.aZ,m,m,m,m,m,m,m,m,1,m,m,!1,l,m,new A.bLz(n),m,m,m,!1,m,m,!1,m,!0,m,B.aX,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.A,m,B.bc,m,m,m,m),1)
+s=n.as
+s===$&&A.b()
+r=t.p
+s=A.D(A.a([k,B.bl,A.K(A.cY(m,B.au,!1,m,!0,B.ab,m,A.d0(),s,m,m,m,m,m,2,B.axX,B.a8,!0,m,!0,m,!1,m,B.aZ,m,m,m,m,m,m,m,m,1,m,m,!1,l,m,new A.bLA(n),m,m,m,!1,m,m,!1,m,!0,m,B.aX,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.A,m,B.bc,m,m,m,m),1)],r),B.y,B.i,B.j,0)
+k=n.f
+k===$&&A.b()
+k=A.cY(m,B.au,!1,m,!0,B.ab,m,A.d0(),k,m,m,m,m,m,2,B.axV,B.a8,!0,m,!0,m,!1,m,B.aZ,m,m,m,m,m,m,m,m,1,m,m,!1,l,m,new A.bLB(n),m,m,m,!1,m,m,!1,m,!0,m,B.aX,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.A,m,B.bc,m,m,m,m)
+q=n.w
+q===$&&A.b()
+q=A.K(A.cY(m,B.au,!1,m,!0,B.ab,m,A.d0(),q,m,m,m,m,m,2,B.axR,B.a8,!0,m,!0,m,!1,m,B.aZ,m,m,m,m,m,m,m,m,1,m,m,!1,l,m,new A.bLE(n),m,m,m,!1,m,m,!1,m,!0,m,B.aX,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.A,m,B.bc,m,m,m,m),1)
+p=n.x
+p===$&&A.b()
+p=A.D(A.a([q,B.bl,A.K(A.cY(m,B.au,!1,m,!0,B.ab,m,A.d0(),p,m,m,m,m,m,2,B.axU,B.a8,!0,m,!0,m,!1,m,B.aZ,m,m,m,m,m,m,m,m,1,m,m,!1,l,m,new A.bLF(n),m,m,m,!1,m,m,!1,m,!0,m,B.aX,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.A,m,B.bc,m,m,m,m),1)],r),B.y,B.i,B.j,0)
+q=n.y
+q===$&&A.b()
+q=A.K(A.cY(m,B.au,!1,m,!0,B.ab,m,A.d0(),q,m,m,m,m,m,2,B.axW,B.a8,!0,m,!0,m,!1,m,B.aZ,m,m,m,m,m,m,m,m,1,m,m,!1,l,m,new A.bLG(n),m,m,m,!1,m,m,!1,m,!0,m,B.aX,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.A,m,B.bc,m,m,m,m),1)
+o=n.z
+o===$&&A.b()
+o=A.I1(A.o(A.a([s,B.ac,k,B.ac,p,B.ac,A.D(A.a([q,B.bl,A.K(A.cY(m,B.au,!1,m,!0,B.ab,m,A.d0(),o,m,m,m,m,m,2,B.axQ,B.a8,!0,m,!0,m,!1,m,B.aZ,m,m,m,m,m,m,m,m,1,m,m,!1,l,m,new A.bLH(n),m,m,m,!1,m,m,!1,m,!0,m,B.aX,m,m,m,m,m,m,m,m,m,m,m,m,!0,B.A,m,B.bc,m,m,m,m),1)],r),B.y,B.i,B.j,0)],r),B.y,B.i,B.j),a,"Formal header information for cGMP document control","Document Identification & Regulatory Metadata")
+q=n.e
+q===$&&A.b()
+return A.eU(A.a([o,B.al,A.I1(A.o(A.a([n.yT("Intended Purpose",q.at.a,new A.bLI(n)),n.yT("Sample Matrix",n.e.at.c,new A.bLJ(n)),n.yT("Reportable Unit",n.e.at.d,new A.bLK(n)),n.yT("Validation Range",n.e.at.e,new A.bLL(n)),n.yT("Max Tolerable Bias",n.e.at.f,new A.bLC(n)),n.yT("Max Acceptable Precision (%RSD)",n.e.at.r,new A.bLD(n))],r),B.I,B.i,B.j),a,"Purpose, sample matrix, working range & performance envelope","Analytical Target Profile (ATP) per ICH Q14")],r),B.f8,m,!1)},
+yT(a,b,c){var s=null
+return new A.n(B.dr,A.eh(s,A.cu(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,A.d().$1$fontSize(12),a,!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s),s,s,b,s,1,c,s,s,s,!1,s,B.A,s,s),s)},
+aCF(a){var s,r=this.e
+r===$&&A.b()
+r=r.ay
+s=A.R(r).i("I<1,jc>")
+r=A.H(new A.I(r,new A.bLv(a),s),s.i("av.E"))
+return A.eU(A.a([A.I1(A.o(r,B.y,B.i,B.j),a,u.aN,"ICH Q2(R2) Numerical Acceptance Criteria Matrix")],t.p),B.f8,null,!1)},
+aDf(a){var s,r,q,p,o,n,m=this,l=null,k=m.e
+k===$&&A.b()
+k=k.db
+s=B.eC.O(0.08)
+r=A.l(10)
+q=A.ad(B.eC.O(0.35),1)
+k=k!=null?"Section 6 includes your calculator design: stocks, every validation solution and its step-by-step preparation, and the stock volume check.":"This protocol was not created from a calculator design, so Section 6 has general text only. Open a validation calculator and choose \u22ee \u2192 Author ICH Q2(R2) Protocol to include your preparations."
+p=t.p
+r=A.a([A.z(l,A.o(A.a([A.c(k,l,l,l,l,A.d().$2$fontSize$height(13,1.4),l,l),B.Y,new A.cI(B.cX,l,l,A.mw(B.Lr,B.bOU,m.gW7(),A.i_(l,l,B.eC,l,l,l,l,l,l,B.w,l,l,l,l,l,l,l,l,l,l)),l)],p),B.W,B.i,B.j),B.x,l,l,new A.r(s,l,q,r,l,l,B.B),l,l,l,l,B.bn,l,l,l),B.al],p)
+for(k=m.e.ax,s=k.length,o=0;o<k.length;k.length===s||(0,A.i)(k),++o){n=k[o]
+B.f.v(r,A.a([new A.R6(n.b+"  "+n.c,B.f.aK(n.f," \xb7 "),m.adO(n.d),a,l),B.ac],p))}return A.eU(r,B.f8,l,!1)},
+aEz(a){var s,r=this,q=null,p=A.io(B.aF,a?B.ah:B.N,0.8),o=a?B.b2:B.a6,n=t.p
+o=A.a([new A.aE(new A.r(o,q,q,q,q,q,B.B),A.a([r.EB("Seq"),r.EB("Vial ID"),r.EB("Description"),r.EB("Inj"),r.EB("Purpose")],n))],t.U)
+s=r.e
+s===$&&A.b()
+s=s.ch
+B.f.v(o,new A.I(s,new A.bLM(r),A.R(s).i("I<1,aE>")))
+return A.eU(A.a([A.I1(A.cX(p,o,B.bwo,B.aP,B.d2),a,"Injection order: blank, system suitability, validation solutions, bracketing standard","Autosampler Chromatographic Sequence & Injection Plan")],n),B.f8,q,!1)},
+EB(a){var s=null
+return new A.n(B.fa,A.c(a,s,s,s,s,A.d().$2$fontSize$fontWeight(11,B.u),B.Q,s),s)},
+Xw(a,b,c){var s=null
+return new A.n(B.fa,A.c(a,s,s,s,s,A.d().$2$fontSize$fontWeight(11,c?B.u:B.L),b,s),s)},
+aig(a,b){return this.Xw(a,b,!1)},
+b1F(a,b){return this.Xw(a,B.dC,b)},
+aif(a){return this.Xw(a,B.dC,!1)},
+aED(a){var s,r,q,p,o=this,n=null,m=t.PW
+m=A.H(new A.I(B.BM,new A.bLP(o,a),m),m.i("av.E"))
+m=A.I1(A.e6(B.bM,m,B.cc,8,8),a,"Select regulatory template framework to re-align criteria and narratives","Reference Template Framework Selector")
+s=t.p
+r=A.I1(A.o(A.a([A.cY(n,B.au,!1,n,!0,B.ab,n,A.d0(),o.at,n,n,n,n,n,2,B.axY,B.a8,!0,n,!0,n,!1,n,B.aZ,n,n,n,n,n,n,n,n,5,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,B.aX,n,n,n,n,n,n,n,n,n,n,n,n,!0,B.A,n,B.bc,n,n,n,n),B.Y,A.D(A.a([A.mw(B.aw8,B.bNX,new A.bLQ(o),A.i_(n,n,B.eC,n,n,n,n,n,n,B.w,n,n,n,n,n,n,n,n,n,n))],s),B.y,B.jS,B.j,0)],s),B.y,B.i,B.j),a,u.al,"Custom Protocol Reference Ingestion")
+q=A.a([A.c("Pre-Approval Signoff Matrix:",n,n,n,n,A.d().$2$fontSize$fontWeight(12,B.u),n,n),B.ai],s)
+p=o.e
+p===$&&A.b()
+p=p.CW
+B.f.v(q,new A.I(p,new A.bLR(),A.R(p).i("I<1,h>")))
+return A.eU(A.a([m,B.al,r,B.al,A.I1(A.o(q,B.I,B.i,B.j),a,"cGMP Pre-execution and post-validation approval controls","Signoff Matrix & Governance")],s),B.f8,n,!1)}}
+A.bM6.prototype={
+$0(){var s,r=this.a.e
+r===$&&A.b()
+s=this.b
+r.ax=s.a
+r.ay=s.b},
+$S:0}
+A.bM9.prototype={
+$0(){var s,r=this.a,q=r.e
+q===$&&A.b()
+s=r.f
+s===$&&A.b()
+q.b=s.a.a
+s=r.r
+s===$&&A.b()
+q.a=s.a.a
+s=r.w
+s===$&&A.b()
+q.e=s.a.a
+s=r.x
+s===$&&A.b()
+q.f=s.a.a
+s=r.y
+s===$&&A.b()
+q.w=s.a.a
+s=r.z
+s===$&&A.b()
+q.x=s.a.a
+s=r.Q
+s===$&&A.b()
+q.c=s.a.a
+r=r.as
+r===$&&A.b()
+q.as=r.a.a},
+$S:0}
+A.bM7.prototype={
+$1(a){var s=this.a,r=s.e
+r===$&&A.b()
+return new A.rw(A.clN(r),s.gWp(),null)},
+$S:125}
+A.bM8.prototype={
+$0(){var s,r=this,q=r.b
+if(q!==r.c){s=r.a.e
+s===$&&A.b()
+s.db=null}s=r.a.e
+s===$&&A.b()
+s.y=q},
+$S:0}
+A.bLZ.prototype={
+$1(a){var s=this.a
+return s.q(s.gb1D())},
+$S:1}
+A.bLT.prototype={
+$1(a){return this.a.a=a},
+$S:1}
+A.bLU.prototype={
+$1(a){return this.a.c=a},
+$S:1}
+A.bLV.prototype={
+$1(a){return this.a.d=a},
+$S:1}
+A.bLW.prototype={
+$1(a){return this.a.e=a},
+$S:1}
+A.bLX.prototype={
+$1(a){return this.a.f=a},
+$S:1}
+A.bLY.prototype={
+$1(a){return this.a.r=a},
+$S:1}
+A.bLS.prototype={
+$1(a){var s,r,q=null,p=this.a,o=A.c(p[a].b,q,q,q,q,A.bv(q,B.D),q,q),n=p[a],m=$.a3()
+n=A.c(n.c,q,q,q,q,A.bv(m.a.ay,B.L),q,q)
+s=A.c(p[a].d,q,q,q,q,A.bv(q,B.u),q,q)
+r=A.c(p[a].e,q,q,q,q,A.ct(q,B.L),q,q)
+if(p[a].f){p=!m.a.d
+m=p?B.b8:B.bd
+m=new A.dw("Yes",m,p?B.co:B.cw,q)
+p=m}else p=A.c("Optional",q,q,q,q,A.ct(q,B.L),q,q)
+return A.a([o,n,s,r,p],t.p)},
+$S:2}
+A.bM_.prototype={
+$2(a,b){return a+b.d},
+$S:1072}
+A.bM0.prototype={
+$1(a){var s=null,r=this.a,q=r[a],p=$.a3()
+return A.a([A.c(""+q.a,s,s,s,s,A.ag(p.a.ch,B.L),s,s),A.c(r[a].b,s,s,s,s,A.l3().$3$color$fontSize$fontWeight(p.a.ax,12,B.u).cb(B.bf),s,s),A.c(r[a].c,s,s,s,s,A.bv(s,B.L),s,s),A.c(""+r[a].d,s,s,s,s,A.ag(s,B.D),s,s),A.c(r[a].e,s,s,s,s,A.bv(p.a.ay,B.L),s,s)],t.p)},
+$S:2}
+A.bM4.prototype={
+$2(a,b){var s=null
+return A.ak(B.X,A.aW(s,new A.bM5(b),B.bal,14,s,!1,0,s,b.length,8,!0,s,!1),s,s,s,!1,a)},
+$S:1073}
+A.bM5.prototype={
+$1(a){var s,r,q=null,p=this.a,o=A.c(p[a].a,q,q,q,q,A.bv(q,B.D),q,q),n=p[a],m=$.a3()
+n=A.c(n.d,q,q,q,q,A.bv(m.a.ay,B.L),q,q)
+s=p[a].b
+if(s.length===0)s="\u2013"
+s=A.c(s,q,q,q,q,A.bv(q,B.L),q,q)
+r=p[a].e
+if(r.length===0)r="\u2013"
+r=A.c(r,q,q,q,q,A.ag(q,B.L),q,q)
+p=p[a].f
+if(p==="Signed"){p=!m.a.d
+m=p?B.b8:B.bd
+m=new A.dw("Signed",m,p?B.co:B.cw,q)
+p=m}else{if(p.length===0)p="Pending"
+m=m.a
+m=new A.dw(p,m.ay,m.x,q)
+p=m}return A.a([o,n,s,r,p],t.p)},
+$S:2}
+A.bM2.prototype={
+$0(){var s,r=this.a,q=r.e
+q===$&&A.b()
+s=this.b
+if(q.y!==s)r.Ew(s)},
+$S:0}
+A.bM3.prototype={
+$0(){var s=this.a,r=s.at
+if(B.l.J(r.a.a).length===0)return
+s.q(new A.bM1(s))
+s.c.af(t.I).f.cd(B.a3b)
+r.B(B.E)},
+$S:0}
+A.bM1.prototype={
+$0(){var s=this.a,r=s.e
+r===$&&A.b()
+B.f.N(r.ax,new A.qb("sec_custom_"+Date.now(),""+(s.e.ax.length+1)+".0","Additional Requirements",s.at.a.a,B.vw,B.au))},
+$S:0}
+A.bLx.prototype={
+$0(){var s=this.a.c
+s.toString
+return A.bD(s,!1).AQ()},
+$S:0}
+A.bLy.prototype={
+$1(a){var s=this.a
+return s.q(new A.bLw(s,a))},
+$S:5}
+A.bLw.prototype={
+$0(){var s,r=this.a.d
+r===$&&A.b()
+s=this.b
+r.mj(s)
+return s},
+$S:0}
+A.bLz.prototype={
+$1(a){return this.a.oE()},
+$S:1}
+A.bLA.prototype={
+$1(a){return this.a.oE()},
+$S:1}
+A.bLB.prototype={
+$1(a){return this.a.oE()},
+$S:1}
+A.bLE.prototype={
+$1(a){return this.a.oE()},
+$S:1}
+A.bLF.prototype={
+$1(a){return this.a.oE()},
+$S:1}
+A.bLG.prototype={
+$1(a){return this.a.oE()},
+$S:1}
+A.bLH.prototype={
+$1(a){return this.a.oE()},
+$S:1}
+A.bLI.prototype={
+$1(a){var s=this.a.e
+s===$&&A.b()
+return s.at.a=a},
+$S:1}
+A.bLJ.prot

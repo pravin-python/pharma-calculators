@@ -1,0 +1,77 @@
+[
+ {
+  "endpoint": "solution_select",
+  "request": {
+   "name": "",
+   "molarity": null
+  },
+  "response": {
+   "ok": true,
+   "result": {}
+  }
+ },
+ {
+  "endpoint": "solution_select",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": 0.1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_select",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_select",
+  "request": {
+   "name": "sodium hydroxide",
+   "molarity": 0.1
+  },
+  "response": {
+   "ok": true,
+   "result": {}
+  }
+ },
+ {
+  "endpoint": "solution_select",
+  "request": {
+   "name": "zzz",
+   "molarity": 0.1
+  },
+  "response": {
+   "ok": true,
+   "result": {}
+  }
+ },
+ {
+  "endpoint": "solution_select",
+  "request": {
+   "name": "",
+   "molarity": 0.1
+  },
+  "response": {
+   "ok": true,
+   "result": {}
+  }
+ }
+]

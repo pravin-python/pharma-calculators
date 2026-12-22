@@ -1,0 +1,272 @@
+[
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.025",
+   "volume": "1000",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 3.4022500000000004
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "25",
+   "volume": "1000",
+   "mM": true,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 3.4022500000000004
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": 0.025,
+   "volume": 1000,
+   "mM": false,
+   "molWt": 136.09
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 3.4022500000000004
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.025",
+   "volume": "500",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 1.7011250000000002
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "",
+   "volume": "1000",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.025",
+   "volume": "",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.025",
+   "volume": "1000",
+   "mM": false,
+   "molWt": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0",
+   "volume": "1000",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "-1",
+   "volume": "1000",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": -136.09
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.025",
+   "volume": "1000",
+   "mM": false,
+   "molWt": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "50",
+   "volume": "250",
+   "mM": true,
+   "molWt": "82.03"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 1.0253750000000001
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.1",
+   "volume": "1",
+   "mM": false,
+   "molWt": "121.14"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0.012114000000000002
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.05",
+   "volume": "100",
+   "mM": false,
+   "molWt": "381.37"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 1.9068500000000004
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "1e-2",
+   "volume": "1000",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 1.3609
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.025",
+   "volume": "1000",
+   "mM": "true",
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0.0034022500000000003
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.025",
+   "volume": "1000",
+   "mM": null,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 3.4022500000000004
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "100",
+   "volume": "1000",
+   "mM": true,
+   "molWt": "174.2"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 17.419999999999998
+   }
+  }
+ },
+ {
+  "endpoint": "buffer_mass",
+  "request": {
+   "conc": "0.0001",
+   "volume": "1000",
+   "mM": false,
+   "molWt": "136.09"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "mass": 0.013609000000000001
+   }
+  }
+ }
+]

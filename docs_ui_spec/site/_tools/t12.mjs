@@ -1,0 +1,10 @@
+import {send,ev,shot,sleep,done,tree,click,key} from './c.mjs';
+const F=l=>l.filter(x=>!x.startsWith('|LabQuantsCalc'));
+console.log(await ev('location.href'));
+await click(36,89); await sleep(1500);
+console.log('HOME2',F((await tree()).split('\n')).slice(10,24).join('\n'));
+await shot('home_with_recent');
+await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:2,mobile:true});
+await sleep(2500); await shot('mobile_home');
+console.log('MOB',(await tree()).split('\n').filter(l=>/menu|drawer|Menu|button/i.test(l)).slice(0,25).join('\n'));
+done();

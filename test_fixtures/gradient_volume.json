@@ -1,0 +1,7520 @@
+[
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 9.06705374918394,
+     "b": 89.03804920124894,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 95,
+     "b": 65.00709739140726,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 5,
+     "b": 87.9564972534351,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 44.05311166566568,
+     "b": 55.94688833433432,
+     "curve": "NA"
+    }
+   ],
+   "runTime": null,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 18,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 0,
+     "b": 46.99872760136664,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 1,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 22.923818997550057,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 20.128981043049407,
+    "volB": 18.335922774279982,
+    "total": 38.464903817329386,
+    "avgFlow": 1.677944840754512,
+    "totalA": 201.28981043049407,
+    "totalB": 183.35922774279982,
+    "grandTotal": 384.6490381732939,
+    "runsWith1LA": 49,
+    "volBFor1LA": 898.4602159397191,
+    "totalRunMins": 229
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2,
+     "a": 97.09290562186915,
+     "b": 2.90709437813085,
+     "curve": "NA"
+    },
+    {
+     "t": 7,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 13,
+     "f": 0.7844532670949207,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 26,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 31,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 10.3705819300251,
+    "volB": 11.939497473829187,
+    "total": 22.31007940385429,
+    "avgFlow": 0.7196799807694931,
+    "totalA": 155.5587289503765,
+    "totalB": 179.0924621074378,
+    "grandTotal": 334.65119105781434,
+    "runsWith1LA": 96,
+    "volBFor1LA": 1146.191757487602,
+    "totalRunMins": 465
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1,
+     "a": 25.698139832031195,
+     "b": 74.30186016796881,
+     "curve": "NA"
+    },
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 50,
+     "b": 55.9366342824009,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5,
+     "b": 28.196188337195938,
+     "curve": "NA"
+    },
+    {
+     "t": 0,
+     "f": 0,
+     "a": 50,
+     "b": 98.04934213382374,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 1,
+     "a": 0,
+     "b": 7.52629000923839,
+     "curve": "Linear"
+    },
+    {
+     "t": 30,
+     "f": 1,
+     "a": 10,
+     "b": 35.183409664725374,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 30,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 2,
+     "a": 50,
+     "b": 93.42514852809768,
+     "curve": "Linear"
+    },
+    {
+     "t": 5,
+     "f": 0,
+     "a": 0,
+     "b": 51.86971407399339,
+     "curve": "NA"
+    },
+    {
+     "t": 7,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 38,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 13,
+     "f": 1.5,
+     "a": 83.70956174705394,
+     "b": 16.29043825294606,
+     "curve": "Linear"
+    },
+    {
+     "t": 37,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 20,
+     "f": 1,
+     "a": 100,
+     "b": 83.9118412449226,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 0,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 1,
+     "f": 2.4311724791783034,
+     "a": 2.4726508328416386,
+     "b": 97.52734916715836,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 100,
+     "b": 53.53915814686048,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 2,
+     "a": 50,
+     "b": 25.60422210297442,
+     "curve": "NA"
+    },
+    {
+     "t": 36,
+     "f": 0,
+     "a": 10,
+     "b": 77.85838570128347,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": null,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 0.47710100428327773,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 24,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 32,
+     "f": 2,
+     "a": 90.99897199740128,
+     "b": 1.5648062143527208,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 35,
+     "f": 1,
+     "a": 55.03019274876792,
+     "b": 44.96980725123208,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 1,
+     "a": 5,
+     "b": 53.31219683215343,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 0.918237490003952,
+     "a": 95,
+     "b": 84.36233990431728,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 95.47845709715826,
+     "b": 4.521542902841745,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 100,
+     "b": 16.677122612223194,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 0,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 1,
+     "a": 100,
+     "b": 19.772884772246748,
+     "curve": "Linear"
+    },
+    {
+     "t": 7,
+     "f": 1.7069141251738775,
+     "a": 63.3006605605796,
+     "b": 36.6993394394204,
+     "curve": "Linear"
+    },
+    {
+     "t": 31,
+     "f": 1,
+     "a": 52.96190173638713,
+     "b": 54.29412842669422,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 37,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 34,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 29.088760597748134,
+    "volB": 15.122268032196832,
+    "total": 44.21102862994496,
+    "avgFlow": 1.3003243714689694,
+    "totalA": 87.2662817932444,
+    "totalB": 45.3668040965905,
+    "grandTotal": 132.6330858898349,
+    "runsWith1LA": 34,
+    "volBFor1LA": 514.1571130946922,
+    "totalRunMins": 102
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 0,
+     "b": 20.093406416401294,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 100,
+     "b": 75.81544320545859,
+     "curve": "NA"
+    },
+    {
+     "t": 25,
+     "f": 0,
+     "a": 0,
+     "b": 3.74358725696593,
+     "curve": "Linear"
+    },
+    {
+     "t": 26,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 34,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 26,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 29,
+     "f": 2.8450919143258657,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 34,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 34,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 36.10224288186451,
+    "volB": 23.278124775438954,
+    "total": 59.380367657303466,
+    "avgFlow": 1.746481401685396,
+    "totalA": 72.20448576372902,
+    "totalB": 46.55624955087791,
+    "grandTotal": 118.76073531460693,
+    "runsWith1LA": 27,
+    "volBFor1LA": 628.5093689368517,
+    "totalRunMins": 68
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 1.9864352765989537,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 15,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 1,
+     "a": 5,
+     "b": 85.56723855102129,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 28,
+     "f": 2.0580597728973995,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 32,
+     "f": 2,
+     "a": 2.686131010958892,
+     "b": 97.31386898904111,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 32,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 14,
+     "f": 0.4757242666509645,
+     "a": 25.092285851514383,
+     "b": 24.370829794879214,
+     "curve": "Linear"
+    },
+    {
+     "t": 27,
+     "f": 0,
+     "a": 14.436455055192699,
+     "b": 24.518399390297596,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 26,
+     "f": 1.5,
+     "a": 100,
+     "b": 0,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 34.566903170412026,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 26.012854755618037,
+    "volB": 0.3375,
+    "total": 26.350354755618035,
+    "avgFlow": 0.7623001292801073,
+    "totalA": 78.03856426685411,
+    "totalB": 1.0125000000000002,
+    "grandTotal": 79.0510642668541,
+    "runsWith1LA": 38,
+    "volBFor1LA": 12.825000000000001,
+    "totalRunMins": 104
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 15,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 9,
+     "f": 1.5,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 16,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 24,
+     "f": 1,
+     "a": 50,
+     "b": 72.49971610616802,
+     "curve": "Linear"
+    },
+    {
+     "t": 38,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 23.45551735582458,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 1,
+     "f": 1,
+     "a": 50,
+     "b": 54.05614536612222,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 75.8947353470096,
+     "b": 24.1052646529904,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 24,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 25,
+     "f": 2,
+     "a": 100,
+     "b": 14.38779391158328,
+     "curve": "Linear"
+    },
+    {
+     "t": 38,
+     "f": 2,
+     "a": 50,
+     "b": 76.53530307690585,
+     "curve": "Linear"
+    },
+    {
+     "t": 39,
+     "f": 2,
+     "a": 35.04404301778493,
+     "b": 96.82714814913751,
+     "curve": "NA"
+    }
+   ],
+   "runTime": -2,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 0.5214755926266175,
+     "a": 0,
+     "b": 47.1444832596515,
+     "curve": "Linear"
+    },
+    {
+     "t": 0,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1.5,
+     "a": 55.04105648360485,
+     "b": 44.95894351639515,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 17,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 9,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 2,
+     "a": 10,
+     "b": 61.48631924131727,
+     "curve": "Linear"
+    },
+    {
+     "t": 33,
+     "f": 1,
+     "a": 100,
+     "b": 58.66334627822708,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 31,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 33,
+     "f": 0.5935512743600131,
+     "a": 0,
+     "b": 35.970949436981016,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 33,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 100,
+     "b": 37.59887139309169,
+     "curve": "Linear"
+    },
+    {
+     "t": 7,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 13,
+     "f": 2,
+     "a": 10,
+     "b": 56.280831597610536,
+     "curve": "Linear"
+    },
+    {
+     "t": 29,
+     "f": 2.0975470525406212,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    }
+   ],
+   "runTime": null,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 32,
+     "f": 2,
+     "a": 76.68614026008068,
+     "b": 23.313859739919323,
+     "curve": "NA"
+    },
+    {
+     "t": 27,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    }
+   ],
+   "runTime": "",
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 0,
+     "a": 95,
+     "b": 51.34456168245849,
+     "curve": "Linear"
+    },
+    {
+     "t": 10,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 18,
+     "f": 0,
+     "a": 0,
+     "b": 45.22870777068907,
+     "curve": "NA"
+    },
+    {
+     "t": 19,
+     "f": 1.5,
+     "a": 10,
+     "b": 16.8534665624283,
+     "curve": "Linear"
+    },
+    {
+     "t": 21,
+     "f": 1,
+     "a": 12.265295486144524,
+     "b": 0.3798889283680107,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 32,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": null,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 1,
+     "a": 50,
+     "b": 17.368835461320142,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 9,
+     "f": 2,
+     "a": 5.347304524261986,
+     "b": 3.786318541786815,
+     "curve": "Linear"
+    },
+    {
+     "t": 29,
+     "f": 0,
+     "a": 50,
+     "b": 34.54452783720566,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 7,
+     "f": 2.7203857571856487,
+     "a": 0,
+     "b": 29.60457855878984,
+     "curve": "Linear"
+    },
+    {
+     "t": 21,
+     "f": 1,
+     "a": 59.752162040703084,
+     "b": 78.95673536118305,
+     "curve": "NA"
+    },
+    {
+     "t": 26,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 27,
+     "f": 1,
+     "a": 5,
+     "b": 54.49805655054659,
+     "curve": "NA"
+    },
+    {
+     "t": 33,
+     "f": 0,
+     "a": 100,
+     "b": 96.64731463154274,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": null,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 7,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 50,
+     "b": 89.51254073533273,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 13,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 18,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 30,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 27,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 20.0390625,
+    "volB": 14.3984375,
+    "total": 34.4375,
+    "avgFlow": 1.275462962962963,
+    "totalA": 300.5859375,
+    "totalB": 215.9765625,
+    "grandTotal": 516.5625,
+    "runsWith1LA": 49,
+    "volBFor1LA": 705.5234375,
+    "totalRunMins": 405
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 15,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 17,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 18,
+     "f": 1.5,
+     "a": 0,
+     "b": 0.6977830824998477,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 32,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 0,
+     "a": 95,
+     "b": 29.144693542740775,
+     "curve": "Linear"
+    },
+    {
+     "t": 4,
+     "f": 1.4195929010135233,
+     "a": 59.38729627404674,
+     "b": 16.51751034864103,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 2,
+     "a": 10,
+     "b": 78.65644746729122,
+     "curve": "Linear"
+    },
+    {
+     "t": 20,
+     "f": 0.7670206671291517,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 23,
+     "f": 1,
+     "a": 57.26403180389079,
+     "b": 42.73596819610921,
+     "curve": "Linear"
+    },
+    {
+     "t": 31,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 35,
+     "f": 1.8225721375383543,
+     "a": 5,
+     "b": 56.88972148289122,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 35,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 5,
+     "f": 1,
+     "a": 100,
+     "b": 65.90071754971547,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 10,
+     "f": 1,
+     "a": 10,
+     "b": 69.86525819923403,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 2,
+     "a": 48.953815367375086,
+     "b": 51.046184632624914,
+     "curve": "NA"
+    },
+    {
+     "t": 24,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 31,
+     "f": 2.989142936525159,
+     "a": 0,
+     "b": 97.16410192420174,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 37,
+     "f": 1,
+     "a": 10,
+     "b": 94.64130251202685,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 42,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 2,
+     "a": 24.648952620930544,
+     "b": 75.35104737906946,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1.5726028023756258,
+     "a": 59.388719847583225,
+     "b": 40.611280152416775,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 0.4037929246727766,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 10,
+     "b": 62.09692062330657,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 7.717415269603485,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 4.514103388673535,
+    "volB": 8.353834349352475,
+    "total": 12.86793773802601,
+    "avgFlow": 1.66738957131267,
+    "totalA": 9.02820677734707,
+    "totalB": 16.70766869870495,
+    "grandTotal": 25.73587547605202,
+    "runsWith1LA": 221,
+    "volBFor1LA": 1846.197391206897,
+    "totalRunMins": 15
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 2,
+     "a": 32.52497334500776,
+     "b": 87.86777520127626,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5,
+     "b": 15.086914236767711,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 13,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 6.611182235639032,
+    "volB": 17.91964488613085,
+    "total": 24.53082712176988,
+    "avgFlow": 1.8869867016746062,
+    "totalA": 19.833546706917097,
+    "totalB": 53.75893465839255,
+    "grandTotal": 73.59248136530965,
+    "runsWith1LA": 151,
+    "volBFor1LA": 2705.8663778057585,
+    "totalRunMins": 39
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 9,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 13,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 17,
+     "f": 1,
+     "a": 100,
+     "b": 29.809332385971963,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 24,
+     "f": 1.5,
+     "a": 66.65938207663757,
+     "b": 33.34061792336243,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 24,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 1.831385412213302,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1.0399761983232934,
+     "a": 50,
+     "b": 49.55565023928563,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": "",
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 1,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 4,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 13,
+     "f": 1.582112654873199,
+     "a": 50,
+     "b": 0.34971478531874434,
+     "curve": "NA"
+    },
+    {
+     "t": 23,
+     "f": 1.5,
+     "a": 95,
+     "b": 88.41509508423412,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 26,
+     "f": 2,
+     "a": 0,
+     "b": 31.335740391615772,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 2,
+     "a": 96.39120041742744,
+     "b": 3.6087995825725585,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": "",
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 2,
+     "a": 98.91683538904543,
+     "b": 10.222804461132462,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 1.5,
+     "a": 50.744984104831936,
+     "b": 49.255015895168064,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 9.99540934978529,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 19.398411483471442,
+    "volB": 1.9461477113176011,
+    "total": 21.344559194789042,
+    "avgFlow": 2.1354362235547204,
+    "totalA": 193.98411483471443,
+    "totalB": 19.46147711317601,
+    "grandTotal": 213.44559194789042,
+    "runsWith1LA": 51,
+    "volBFor1LA": 99.25353327719766,
+    "totalRunMins": 100
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 100,
+     "b": 39.67175214489009,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1.0009150549627603,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 0.8262811980896767,
+     "a": 43.87885168230403,
+     "b": 56.12114831769597,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 1.5,
+     "a": 95,
+     "b": 38.934749122677516,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 44.224562626394196,
+     "b": 55.775437373605804,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 17,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 18.37018430682854,
+    "volB": 13.112638096665982,
+    "total": 31.482822403494524,
+    "avgFlow": 1.8519307296173249,
+    "totalA": 55.110552920485624,
+    "totalB": 39.33791428999795,
+    "grandTotal": 94.44846721048357,
+    "runsWith1LA": 54,
+    "volBFor1LA": 708.0824572199631,
+    "totalRunMins": 51
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 5,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 23,
+     "f": 1.7995130742669923,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 30,
+     "f": 1,
+     "a": 0,
+     "b": 94.46999517742285,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": "",
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2.4486225298631386,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 23,
+     "f": 0,
+     "a": 50,
+     "b": 40.22653016442358,
+     "curve": "NA"
+    },
+    {
+     "t": 33,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": "",
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 1.7294676933628073,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 20,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 38,
+     "f": 1.5,
+     "a": 5,
+     "b": 32.08943908401183,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 43,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 10.010023769679194,
+    "volB": 35.04936592678337,
+    "total": 45.05938969646257,
+    "avgFlow": 1.0478927836386644,
+    "totalA": 30.03007130903758,
+    "totalB": 105.14809778035013,
+    "grandTotal": 135.1781690893877,
+    "runsWith1LA": 99,
+    "volBFor1LA": 3469.887226751554,
+    "totalRunMins": 129
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 11,
+     "f": 2.0549895186627474,
+     "a": 0,
+     "b": 14.812757618876372,
+     "curve": "NA"
+    },
+    {
+     "t": 20,
+     "f": 2.597801265125185,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 17,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 14,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 24,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 26,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 5,
+     "b": 84.02169937187357,
+     "curve": "NA"
+    },
+    {
+     "t": 38,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 38,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 6,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 15,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 2,
+     "a": 100,
+     "b": 97.01744183679233,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 2.84860681280411,
+     "a": 10,
+     "b": 69.98581909785462,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 13,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 7,
+     "f": 2.9855452730749845,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": "",
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 7,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 15,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 22,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 26,
+     "f": 1,
+     "a": 59.33002300215426,
+     "b": 40.66997699784574,
+     "curve": "NA"
+    },
+    {
+     "t": 31,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 100,
+     "b": 59.022513530541566,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 1,
+     "f": 0,
+     "a": 50,
+     "b": 65.61869636274118,
+     "curve": "Linear"
+    },
+    {
+     "t": 7,
+     "f": 1,
+     "a": 49.7344057037734,
+     "b": 50.2655942962266,
+     "curve": "NA"
+    },
+    {
+     "t": 14,
+     "f": 2.7371435426886292,
+     "a": 100,
+     "b": 69.59113376066136,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 27,
+     "f": 1,
+     "a": 50,
+     "b": 53.58845931372277,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 34,
+     "f": 0.8660204199195798,
+     "a": 95,
+     "b": 12.45907028596035,
+     "curve": "NA"
+    },
+    {
+     "t": 39,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 44,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 30.80470350660917,
+    "volB": 48.18091366163885,
+    "total": 78.98561716824801,
+    "avgFlow": 1.7951276629147275,
+    "totalA": 61.60940701321834,
+    "totalB": 96.3618273232777,
+    "grandTotal": 157.97123433649602,
+    "runsWith1LA": 32,
+    "volBFor1LA": 1541.789237172443,
+    "totalRunMins": 88
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 1,
+     "a": 61.801160583052194,
+     "b": 38.198839416947806,
+     "curve": "Linear"
+    },
+    {
+     "t": 9,
+     "f": 1,
+     "a": 15.37468567276844,
+     "b": 10.952861409215032,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 32,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 33,
+     "f": 1.7028400772280587,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 0,
+     "a": 50,
+     "b": 20.36695305557871,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 0,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 22,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 24,
+     "f": 1.5,
+     "a": 5,
+     "b": 67.50393442749173,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 27,
+     "f": 1,
+     "a": 5,
+     "b": 51.987270824205844,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 30,
+     "f": 1,
+     "a": 0,
+     "b": 0.7077736314947569,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 42.16400775132688,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 5.10625,
+    "volB": 46.81246803079714,
+    "total": 51.918718030797145,
+    "avgFlow": 1.2313515910774229,
+    "totalA": 5.10625,
+    "totalB": 46.81246803079714,
+    "grandTotal": 51.918718030797145,
+    "runsWith1LA": 195,
+    "volBFor1LA": 9128.431266005442,
+    "totalRunMins": 42
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 7,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 22,
+     "f": 2.4072457432698755,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 33,
+     "f": 0,
+     "a": 5.6740425525044,
+     "b": 94.3259574474956,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 36.16673728149315,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 39.96617283158574,
+    "volB": 8.328021830922639,
+    "total": 48.294194662508374,
+    "avgFlow": 1.3353207475317648,
+    "totalA": 39.96617283158574,
+    "totalB": 8.328021830922639,
+    "grandTotal": 48.294194662508374,
+    "runsWith1LA": 25,
+    "volBFor1LA": 208.20054577306598,
+    "totalRunMins": 36
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 1.095773065927535,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 5,
+     "f": 2.193524392821369,
+     "a": 83.54233660985571,
+     "b": 35.59245218801976,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 100,
+     "b": 95.38629029152611,
+     "curve": "NA"
+    },
+    {
+     "t": 11,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 28,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 0,
+     "a": 37.70049034908774,
+     "b": 62.29950965091226,
+     "curve": "Linear"
+    },
+    {
+     "t": 10,
+     "f": 1.5,
+     "a": 95,
+     "b": 14.783403635379544,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 20,
+     "f": 1.2572007080990288,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 22,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 37,
+     "f": 1.5,
+     "a": 0,
+     "b": 23.13216118978244,
+     "curve": "Linear"
+    },
+    {
+     "t": 39,
+     "f": 1.5,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 36,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 11.414492128581063,
+    "volB": 10.596342080585542,
+    "total": 22.010834209166603,
+    "avgFlow": 0.611412061365739,
+    "totalA": 171.21738192871595,
+    "totalB": 158.94513120878312,
+    "grandTotal": 330.16251313749905,
+    "runsWith1LA": 87,
+    "volBFor1LA": 921.8817610109421,
+    "totalRunMins": 540
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 34,
+     "f": 2.6013177031721093,
+     "a": 100,
+     "b": 80.69031334734191,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 39,
+     "f": 2.6901545875518433,
+     "a": 10,
+     "b": 2.033115306864619,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": "",
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 9,
+     "f": 1.722607170348079,
+     "a": 85.96127595337485,
+     "b": 14.038724046625148,
+     "curve": "Linear"
+    },
+    {
+     "t": 17,
+     "f": 1.5,
+     "a": 100,
+     "b": 70.27313181703278,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 24,
+     "f": 2,
+     "a": 5.43315740460203,
+     "b": 36.26812074469243,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 32,
+     "f": 0.9580244748656037,
+     "a": 5,
+     "b": 94.3630022109071,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 29,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 40.21126728528407,
+    "volB": 13.610012101821525,
+    "total": 53.8212793871056,
+    "avgFlow": 1.855906185762262,
+    "totalA": 80.42253457056815,
+    "totalB": 27.22002420364305,
+    "grandTotal": 107.6425587742112,
+    "runsWith1LA": 24,
+    "volBFor1LA": 326.6402904437166,
+    "totalRunMins": 58
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1,
+     "a": 30.931966270220045,
+     "b": 14.084536628002676,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 5,
+     "b": 98.28113012165286,
+     "curve": "NA"
+    },
+    {
+     "t": 0,
+     "f": 0,
+     "a": 100,
+     "b": 18.457056646095616,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 9,
+     "f": 0,
+     "a": 50,
+     "b": 79.54523532885977,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 17,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 27,
+     "f": 1,
+     "a": 11.173733545778186,
+     "b": 88.82626645422181,
+     "curve": "Linear"
+    },
+    {
+     "t": 34,
+     "f": 1,
+     "a": 95,
+     "b": 84.66045676177417,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 48.79460018408078,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2,
+     "a": 95,
+     "b": 72.28743458940143,
+     "curve": "Linear"
+    },
+    {
+     "t": 15,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 22,
+     "f": 1.5,
+     "a": 10,
+     "b": 18.482385753282127,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 25,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 34.03225976741502,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 28.4375,
+    "volB": 26.155615188410216,
+    "total": 54.593115188410216,
+    "avgFlow": 1.604157806784305,
+    "totalA": 56.875,
+    "totalB": 52.31123037682043,
+    "grandTotal": 109.18623037682043,
+    "runsWith1LA": 35,
+    "volBFor1LA": 915.4465315943576,
+    "totalRunMins": 68
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 15,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 0,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 0,
+     "f": 0.5969211298973482,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 2.098992254313462,
+     "a": 5,
+     "b": 23.730300467981646,
+     "curve": "Linear"
+    },
+    {
+     "t": 0,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    }
+   ],
+   "runTime": "",
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 1,
+     "f": 2.9023807832983657,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 14,
+     "f": 0,
+     "a": 29.44290524992518,
+     "b": 89.31731430633151,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 34,
+     "f": 2,
+     "a": 21.973705607705508,
+     "b": 96.14830575822015,
+     "curve": "NA"
+    },
+    {
+     "t": 18,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 10,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 0,
+     "a": 95,
+     "b": 85.29787577025468,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2.1197250128135807,
+     "a": 49.72238596173846,
+     "b": 50.27761403826154,
+     "curve": "Linear"
+    },
+    {
+     "t": 6,
+     "f": 1,
+     "a": 50,
+     "b": 57.42051664504862,
+     "curve": "NA"
+    },
+    {
+     "t": 22,
+     "f": 1,
+     "a": 100,
+     "b": 48.17912881206392,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 30,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    }
+   ],
+   "runTime": null,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 2.4497632804259664,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 9,
+     "f": 1,
+     "a": 68.51186100156754,
+     "b": 31.48813899843246,
+     "curve": "NA"
+    },
+    {
+     "t": 18,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 20,
+     "f": 2.8110032039233257,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 30,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 31,
+     "f": 0,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 46.295771487836184,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 10,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 14,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 31,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 39,
+     "f": 0.2991164853475232,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 13.23930987810271,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 1,
+     "a": 52.69131948044142,
+     "b": 47.30868051955858,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 21,
+     "f": 1,
+     "a": 50,
+     "b": 99.73341600018738,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 0,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 27,
+     "f": 1,
+     "a": 100,
+     "b": 23.995694280650937,
+     "curve": "Linear"
+    },
+    {
+     "t": 29,
+     "f": 1.272850157350561,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 6.174972490890277,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 50,
+     "b": 87.25489475109569,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 0,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 100,
+     "b": 29.841518570474168,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1.8529784406539906,
+     "a": 82.12796689228175,
+     "b": 17.872033107718252,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 27,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 31,
+     "f": 1.1093482663280525,
+     "a": 0,
+     "b": 13.648515010422436,
+     "curve": "NA"
+    }
+   ],
+   "runTime": "",
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 95,
+     "b": 69.19253406538753,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 12,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 9,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 13,
+     "f": 1.5,
+     "a": 100,
+     "b": 58.241627386279504,
+     "curve": "Linear"
+    },
+    {
+     "t": 15,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 19,
+     "f": 0,
+     "a": 0,
+     "b": 44.18605932401229,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 39,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 44,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 13,
+     "f": 2.58032003602354,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 14,
+     "f": 1.5,
+     "a": 100,
+     "b": 54.32437206883749,
+     "curve": "NA"
+    },
+    {
+     "t": 20,
+     "f": 2,
+     "a": 59.35037609419459,
+     "b": 98.47142584017061,
+     "curve": "NA"
+    },
+    {
+     "t": 22,
+     "f": 0,
+     "a": 50,
+     "b": 2.0907423711627238,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": -2,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 1,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 15,
+     "f": 1.4438860024412674,
+     "a": 31.18869181351849,
+     "b": 87.27157683867176,
+     "curve": "Linear"
+    },
+    {
+     "t": 22,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 35,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 37,
+     "f": 1,
+     "a": 5,
+     "b": 79.85683336072788,
+     "curve": "Linear"
+    },
+    {
+     "t": 35,
+     "f": 0,
+     "a": 50,
+     "b": 59.15323627170773,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 2,
+     "a": 100,
+     "b": 90.03495219518413,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 14,
+     "f": 0.816043424757475,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 2.4540518874386024,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 0,
+     "b": 61.517389123667265,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 11,
+     "f": 1,
+     "a": 38.284961789064965,
+     "b": 61.715038210935035,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 10,
+     "f": 1.0117660747485675,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 16,
+     "f": 1.2727282182748456,
+     "a": 100,
+     "b": 65.11468412567545,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 22,
+     "f": 0,
+     "a": 0,
+     "b": 41.03742278517512,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": -2,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 32,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 1.5,
+     "a": 50,
+     "b": 61.96252284622842,
+     "curve": "NA"
+    },
+    {
+     "t": 37,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 13,
+     "f": 1.5,
+     "a": 50,
+     "b": 14.499523555116756,
+     "curve": "NA"
+    },
+    {
+     "t": 38,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 43,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 6,
+     "f": 0.6492425789951788,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 24,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 24.44485779868595,
+     "b": 9.924185052115387,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 9,
+     "f": 1.5,
+     "a": 13.161932510927732,
+     "b": 86.83806748907227,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 25,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 31,
+     "f": 0.5224098116371475,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 36,
+     "f": 1,
+     "a": 100,
+     "b": 27.521026484004395,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 41,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1.9324655147306917,
+     "a": 72.35573436443129,
+     "b": 46.297798706920155,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 100,
+     "b": 35.8740508317776,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 100,
+     "b": 82.44777042877894,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    }
+   ],
+   "runTime": -2,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 7,
+     "f": 1,
+     "a": 10,
+     "b": 88.39988442222467,
+     "curve": "NA"
+    },
+    {
+     "t": 22,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 2,
+     "a": 50.57332099976901,
+     "b": 27.948486353846313,
+     "curve": "Linear"
+    },
+    {
+     "t": 6,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 5,
+     "b": 44.406326971307685,
+     "curve": "Linear"
+    },
+    {
+     "t": 18,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 23,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 34,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 37,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 24.033601222044883,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 7.353278951081455,
+    "volB": 10.482443107071498,
+    "total": 17.835722058152953,
+    "avgFlow": 0.7421160854492789,
+    "totalA": 7.353278951081455,
+    "totalB": 10.482443107071498,
+    "grandTotal": 17.835722058152953,
+    "runsWith1LA": 135,
+    "volBFor1LA": 1415.1298194546523,
+    "totalRunMins": 24
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 13,
+     "f": 1,
+     "a": 95,
+     "b": 51.494920961585514,
+     "curve": "Linear"
+    },
+    {
+     "t": 19,
+     "f": 1,
+     "a": 10,
+     "b": 87.47036469611375,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 26,
+     "f": 1,
+     "a": 67.43965999797761,
+     "b": 69.64714671444037,
+     "curve": "NA"
+    },
+    {
+     "t": 31,
+     "f": 1.5896304754158592,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 38,
+     "f": 0,
+     "a": 100,
+     "b": 50.555674432155506,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": null,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 22,
+     "f": 2,
+     "a": 84.67838188135536,
+     "b": 15.321618118644636,
+     "curve": "NA"
+    },
+    {
+     "t": 29,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 26,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 41.96387155619481,
+    "volB": 9.46469987237662,
+    "total": 51.42857142857143,
+    "avgFlow": 1.978021978021978,
+    "totalA": 125.89161466858442,
+    "totalB": 28.39409961712986,
+    "grandTotal": 154.28571428571428,
+    "runsWith1LA": 23,
+    "volBFor1LA": 217.68809706466226,
+    "totalRunMins": 78
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 0.43169951601349865,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 18,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 22,
+     "f": 1.9419817073873582,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 30,
+     "f": 1,
+     "a": 12.596645460866462,
+     "b": 87.40335453913355,
+     "curve": "NA"
+    }
+   ],
+   "runTime": -2,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 2.285839039063347,
+     "a": 95,
+     "b": 87.13165850454294,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 50,
+     "b": 16.892823252384947,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 0,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 0,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 13,
+     "f": 1,
+     "a": 95,
+     "b": 53.29032580501438,
+     "curve": "Linear"
+    },
+    {
+     "t": 29,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 2,
+     "f": 0.8752272844105109,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 27,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 14,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 27,
+     "f": 1,
+     "a": 59.03679630649099,
+     "b": 40.96320369350901,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 24,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 2.4000000000000004,
+    "volB": 21.6,
+    "total": 24,
+    "avgFlow": 1,
+    "totalA": 36.00000000000001,
+    "totalB": 324,
+    "grandTotal": 360,
+    "runsWith1LA": 416,
+    "volBFor1LA": 8985.6,
+    "totalRunMins": 360
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 5,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 30,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 19,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 30,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 6.53125,
+    "volB": 26.21875,
+    "total": 32.75,
+    "avgFlow": 1.0916666666666666,
+    "totalA": 6.53125,
+    "totalB": 26.21875,
+    "grandTotal": 32.75,
+    "runsWith1LA": 153,
+    "volBFor1LA": 4011.46875,
+    "totalRunMins": 30
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 18,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 25,
+     "f": 0.2471071040403533,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 26,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 8.699399394027328,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 0,
+    "volB": 11.866008662581113,
+    "total": 11.866008662581113,
+    "avgFlow": 1.3640032058681955,
+    "totalA": 0,
+    "totalB": 11.866008662581113,
+    "grandTotal": 11.866008662581113,
+    "runsWith1LA": 0,
+    "volBFor1LA": 0,
+    "totalRunMins": 9
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1,
+     "a": 0,
+     "b": 40.18435089688194,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 1,
+     "f": 2.7028424933965876,
+     "a": 10,
+     "b": 50.31431942464294,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 0,
+     "a": 50,
+     "b": 95.8200518290626,
+     "curve": "NA"
+    },
+    {
+     "t": 28,
+     "f": 1,
+     "a": 83.30443184974243,
+     "b": 61.623349440857766,
+     "curve": "Linear"
+    },
+    {
+     "t": 34,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 17,
+     "f": 1.8479131744614579,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 24,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 21,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 19.489995089295903,
+    "volB": 19.489995089295903,
+    "total": 38.979990178591805,
+    "avgFlow": 1.8561900085043717,
+    "totalA": 194.89995089295903,
+    "totalB": 194.89995089295903,
+    "grandTotal": 389.79990178591805,
+    "runsWith1LA": 51,
+    "volBFor1LA": 993.9897495540911,
+    "totalRunMins": 210
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 30,
+     "f": 1.55018708182622,
+     "a": 5,
+     "b": 45.97565003719648,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 33,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 27,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 32,
+     "f": 1,
+     "a": 10,
+     "b": 97.14521237188656,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": -2,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 11,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 13,
+     "f": 1,
+     "a": 88.24300969521931,
+     "b": 11.756990304780686,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 11,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 9,
+     "f": 1.9049724376643216,
+     "a": 0,
+     "b": 67.01195304662313,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 13,
+     "f": 0.3998139722400583,
+     "a": 10,
+     "b": 8.320608987835643,
+     "curve": "NA"
+    },
+    {
+     "t": 28,
+     "f": 2,
+     "a": 95,
+     "b": 91.10773805721213,
+     "curve": "NA"
+    },
+    {
+     "t": 35,
+     "f": 1,
+     "a": 95.96704536782606,
+     "b": 4.03295463217394,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 35,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 20.713628291816576,
+    "volB": 33.28864906227547,
+    "total": 54.002277354092044,
+    "avgFlow": 1.5429222101169155,
+    "totalA": 20.713628291816576,
+    "totalB": 33.28864906227547,
+    "grandTotal": 54.002277354092044,
+    "runsWith1LA": 48,
+    "volBFor1LA": 1597.8551549892225,
+    "totalRunMins": 35
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 1,
+     "a": 50,
+     "b": 90.02334020822931,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 31,
+     "f": 0,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 37,
+     "f": 0,
+     "a": 0,
+     "b": 33.94686998550767,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 17,
+     "f": 1,
+     "a": 10,
+     "b": 95.20283327657351,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 33,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 34,
+     "f": 2,
+     "a": 0,
+     "b": 62.429787545117364,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 39,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    }
+   ],
+   "runTime": "",
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 84.51207122702982,
+     "b": 15.487928772970179,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 10,
+     "b": 3.910469747788281,
+     "curve": "NA"
+    }
+   ],
+   "runTime": -2,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 5,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 17,
+     "f": 0,
+     "a": 5,
+     "b": 90.62973115534538,
+     "curve": "Linear"
+    },
+    {
+     "t": 18,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 22,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 25,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 12.391428700055618,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 0,
+    "volB": 0,
+    "total": 0,
+    "avgFlow": 0,
+    "totalA": 0,
+    "totalB": 0,
+    "grandTotal": 0,
+    "runsWith1LA": 0,
+    "volBFor1LA": 0,
+    "totalRunMins": 186
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 0.677563464841481,
+     "a": 81.99936327993387,
+     "b": 18.000636720066126,
+     "curve": "NA"
+    },
+    {
+     "t": 13,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 31,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 34,
+     "f": 1,
+     "a": 44.15484450708171,
+     "b": 55.84515549291829,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": null,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 2,
+     "a": 95,
+     "b": 98.83163354517625,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 100,
+     "b": 45.07589186866709,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 0,
+     "b": 34.638275804787625,
+     "curve": "NA"
+    },
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 11,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 13,
+     "f": 1.5,
+     "a": 27.36959042483973,
+     "b": 72.63040957516027,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 31,
+     "f": 1,
+     "a": 0,
+     "b": 98.78061762203292,
+     "curve": "NA"
+    }
+   ],
+   "runTime": "",
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5.501900573823459,
+     "b": 12.228826112896751,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 15.187643743107483,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 1.0187643743107484,
+    "volB": 19.356523111904217,
+    "total": 20.375287486214965,
+    "avgFlow": 1.341570017762746,
+    "totalA": 3.056293122932245,
+    "totalB": 58.06956933571265,
+    "grandTotal": 61.125862458644896,
+    "runsWith1LA": 981,
+    "volBFor1LA": 18988.749172778036,
+    "totalRunMins": 46
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1,
+     "a": 100,
+     "b": 3.7329243947016977,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 0,
+     "b": 19.08960027744119,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 0,
+     "b": 82.86253186166276,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 5,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 39,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 15,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 1.5,
+     "a": 17.823840645403198,
+     "b": 61.14982745446977,
+     "curve": "Linear"
+    },
+    {
+     "t": 1,
+     "f": 0,
+     "a": 100,
+     "b": 7.976814492883055,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 10,
+     "f": 2.2567581452125323,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 1,
+     "f": 0,
+     "a": 48.630676868517554,
+     "b": 63.42066054932809,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 5,
+     "f": 1.3981600682747426,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 7,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 1.5,
+     "a": 100,
+     "b": 18.19625286020281,
+     "curve": "NA"
+    },
+    {
+     "t": 20,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 27,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 28,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 10,
+     "f": 2,
+     "a": 5,
+     "b": 42.194296680442164,
+     "curve": "Linear"
+    },
+    {
+     "t": 18,
+     "f": 0,
+     "a": 63.53036522538269,
+     "b": 17.676453469072108,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 31,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1.1152652325897972,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 50,
+     "b": 49.097908155005896,
+     "curve": "NA"
+    },
+    {
+     "t": 3,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 0,
+     "f": 1,
+     "a": 5,
+     "b": 1.0956553286036175,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 17,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 13.8,
+    "volB": 8.75535115612929,
+    "total": 22.55535115612929,
+    "avgFlow": 1.3267853621252523,
+    "totalA": 41.400000000000006,
+    "totalB": 26.26605346838787,
+    "grandTotal": 67.66605346838787,
+    "runsWith1LA": 72,
+    "volBFor1LA": 630.3852832413089,
+    "totalRunMins": 51
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 1,
+     "a": 5,
+     "b": 89.29057811448611,
+     "curve": "Linear"
+    },
+    {
+     "t": 2,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 3,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 2.7375,
+    "volB": 0.2553632226431076,
+    "total": 2.9928632226431073,
+    "avgFlow": 0.9976210742143691,
+    "totalA": 27.375,
+    "totalB": 2.553632226431076,
+    "grandTotal": 29.928632226431073,
+    "runsWith1LA": 365,
+    "volBFor1LA": 93.20757626473429,
+    "totalRunMins": 30
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 11,
+     "f": 2,
+     "a": 10,
+     "b": 43.32839542653847,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 39,
+     "f": 0.5479596162912237,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": -2,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 19,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 30,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 27,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 1,
+     "a": 10,
+     "b": 72.80350179423382,
+     "curve": "NA"
+    },
+    {
+     "t": 0,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 0,
+     "b": 80.03929076323828,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 26,
+     "f": 0,
+     "a": 5,
+     "b": 98.59288713587769,
+     "curve": "Linear"
+    },
+    {
+     "t": 29,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 30,
+     "f": 1.0502190986714104,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 36,
+     "f": 2,
+     "a": 10,
+     "b": 46.7400888455995,
+     "curve": "NA"
+    },
+    {
+     "t": 37,
+     "f": 2,
+     "a": 76.77072551356319,
+     "b": 89.03712982345051,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 23,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 27,
+     "f": 1.5,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 33,
+     "f": 1.5882562051172526,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 33,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 12,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 0,
+     "f": 0,
+     "a": 5,
+     "b": 86.89901811053285,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1.9035527456521095,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 37.45720118591404,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 1.9514589685597334,
+    "volB": 32.69588542621298,
+    "total": 34.647344394772716,
+    "avgFlow": 0.9249848706742675,
+    "totalA": 29.271884528396,
+    "totalB": 490.43828139319476,
+    "grandTotal": 519.7101659215907,
+    "runsWith1LA": 512,
+    "volBFor1LA": 16740.293338221047,
+    "totalRunMins": 562
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 5,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 7,
+     "f": 1,
+     "a": 29.02311667479487,
+     "b": 35.380677330298894,
+     "curve": "NA"
+    },
+    {
+     "t": 9,
+     "f": 2,
+     "a": 70.5529335854906,
+     "b": 29.447066414509393,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 0,
+     "a": 0,
+     "b": 2.777087214873275,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 19,
+     "f": 0.22745484827435047,
+     "a": 0.746232993219631,
+     "b": 99.25376700678036,
+     "curve": "NA"
+    }
+   ],
+   "runTime": -2,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 15,
+     "f": 1,
+     "a": 95,
+     "b": 74.15488784762007,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 17,
+     "f": 1,
+     "a": 63.2988637112264,
+     "b": 49.53134419202423,
+     "curve": "NA"
+    },
+    {
+     "t": 19,
+     "f": 1.3739137441164637,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 21,
+     "f": 2.0853005369288815,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 28,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 33,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 1.5,
+     "a": 52.81684364351151,
+     "b": 47.18315635648849,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 9,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 13,
+     "f": 0,
+     "a": 100,
+     "b": 0,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 14,
+     "f": 2,
+     "a": 73.3986754074588,
+     "b": 51.15178672101759,
+     "curve": "Linear"
+    },
+    {
+     "t": 27,
+     "f": 1,
+     "a": 50,
+     "b": 16.909580134960244,
+     "curve": "NA"
+    },
+    {
+     "t": 31,
+     "f": 0,
+     "a": 100,
+     "b": 45.60172340213302,
+     "curve": "Linear"
+    },
+    {
+     "t": 33,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 38,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 11,
+     "f": 1.0873519816638129,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 32,
+     "f": 2,
+     "a": 10,
+     "b": 73.03690236187902,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1,
+     "a": 17.53263401560329,
+     "b": 82.46736598439671,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 7,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 1,
+     "a": 25.791830630401723,
+     "b": 74.20816936959828,
+     "curve": "Linear"
+    },
+    {
+     "t": 38,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 5,
+     "f": 2,
+     "a": 0,
+     "b": 57.506426975224926,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 29,
+     "f": 0.6718709675557022,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 39,
+     "f": 1.5,
+     "a": 95.68893255009408,
+     "b": 4.31106744990592,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 44,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 37.2862057823103,
+    "volB": 0.5574071145835706,
+    "total": 37.843612896893866,
+    "avgFlow": 0.8600821112930425,
+    "totalA": 74.5724115646206,
+    "totalB": 1.1148142291671412,
+    "grandTotal": 75.68722579378773,
+    "runsWith1LA": 26,
+    "volBFor1LA": 14.492584979172836,
+    "totalRunMins": 88
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 10,
+     "b": 36.68426161969652,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 1.5,
+     "a": 95.12445806504518,
+     "b": 92.14888329124193,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 22,
+     "f": 0,
+     "a": 100,
+     "b": 0,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 27,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 32,
+     "f": 1,
+     "a": 95,
+     "b": 86.6292738697939,
+     "curve": "Linear"
+    },
+    {
+     "t": 7,
+     "f": 1,
+     "a": 10,
+     "b": 72.11472314163699,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 46.219640922834294,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 27.333658876692578,
+    "volB": 37.20940192468686,
+    "total": 64.54306080137944,
+    "avgFlow": 1.3964422810886155,
+    "totalA": 410.00488315038865,
+    "totalB": 558.1410288703029,
+    "grandTotal": 968.1459120206916,
+    "runsWith1LA": 36,
+    "volBFor1LA": 1339.538469288727,
+    "totalRunMins": 693
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 0,
+     "a": 0,
+     "b": 8.51889507723702,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 50,
+     "b": 14.445952336912793,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 9,
+     "f": 0,
+     "a": 95,
+     "b": 70.07760147601758,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 13,
+     "f": 1,
+     "a": 0,
+     "b": 48.14170065626151,
+     "curve": "Linear"
+    },
+    {
+     "t": 22,
+     "f": 1,
+     "a": 100,
+     "b": 3.6710501424981667,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 1,
+     "a": 100,
+     "b": 45.62468467780878,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 25,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 43.55507346821423,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 8.102753673410712,
+    "volB": 22.006359035154265,
+    "total": 30.10911270856498,
+    "avgFlow": 0.6912883003294233,
+    "totalA": 24.308261020232138,
+    "totalB": 66.0190771054628,
+    "grandTotal": 90.32733812569494,
+    "runsWith1LA": 123,
+    "volBFor1LA": 2706.7821613239744,
+    "totalRunMins": 131
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 15,
+     "f": 1,
+     "a": 5,
+     "b": 45.15366104689825,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 2,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 35,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 25,
+     "f": 1.5,
+     "a": 49.95800703529869,
+     "b": 50.04199296470131,
+     "curve": "Linear"
+    },
+    {
+     "t": 31,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 17,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 14,
+     "f": 0,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 15.703625169595957,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 0.29768125847979787,
+    "volB": 0.4305966767372672,
+    "total": 0.7282779352170651,
+    "avgFlow": 0.04637642119904235,
+    "totalA": 0.29768125847979787,
+    "totalB": 0.4305966767372672,
+    "grandTotal": 0.7282779352170651,
+    "runsWith1LA": 3359,
+    "volBFor1LA": 1446.3742371604806,
+    "totalRunMins": 16
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 0.5118110195344976,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 13,
+     "f": 2,
+     "a": 95,
+     "b": 26.17543040911816,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 14,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 20,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 31,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 0,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 11,
+     "f": 1,
+     "a": 10,
+     "b": 8.232660989944595,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 16,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 17,
+     "f": 0,
+     "a": 0,
+     "b": 78.89936658654267,
+     "curve": "NA"
+    },
+    {
+     "t": 18,
+     "f": 1,
+     "a": 0,
+     "b": 58.565760642790785,
+     "curve": "NA"
+    },
+    {
+     "t": 19,
+     "f": 1,
+     "a": 50,
+     "b": 92.65463153520756,
+     "curve": "NA"
+    },
+    {
+     "t": 20,
+     "f": 1.6409049669232296,
+     "a": 64.53649406689115,
+     "b": 35.46350593310885,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 25,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 11.413612673296726,
+    "volB": 7.689994910919744,
+    "total": 19.10360758421647,
+    "avgFlow": 0.7641443033686588,
+    "totalA": 114.13612673296726,
+    "totalB": 76.89994910919744,
+    "grandTotal": 191.03607584216468,
+    "runsWith1LA": 87,
+    "volBFor1LA": 669.0295572500177,
+    "totalRunMins": 250
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 35,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 5,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 14,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 0,
+     "a": 100,
+     "b": 0,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 23,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 13,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 28,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 11.75,
+    "volB": 19.25,
+    "total": 31,
+    "avgFlow": 1.1071428571428572,
+    "totalA": 11.75,
+    "totalB": 19.25,
+    "grandTotal": 31,
+    "runsWith1LA": 85,
+    "volBFor1LA": 1636.25,
+    "totalRunMins": 28
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1,
+     "a": 83.39810310155956,
+     "b": 16.601896898440444,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 20,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 36,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 41,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1,
+     "a": 10,
+     "b": 86.27809820976647,
+     "curve": "NA"
+    },
+    {
+     "t": 14,
+     "f": 2.0411618611535056,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 33,
+     "f": 1.0341642296467939,
+     "a": 0,
+     "b": 99.38328708467355,
+     "curve": "Linear"
+    },
+    {
+     "t": 37,
+     "f": 2,
+     "a": 95,
+     "b": 90.9065171469485,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 37,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 27,
+     "f": 0,
+     "a": 76.51038152920725,
+     "b": 23.48961847079275,
+     "curve": "Linear"
+    },
+    {
+     "t": 30,
+     "f": 2,
+     "a": 50.220470411297846,
+     "b": 55.664000166665964,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 0,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1.8182649544206215,
+     "a": 35.575832797250825,
+     "b": 44.5494873227815,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 2.3862701500755215,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 2.22365449087296,
+     "a": 57.23995375501831,
+     "b": 42.76004624498169,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": 15
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 18,
+     "f": 2.254012056569305,
+     "a": 91.03299842262814,
+     "b": 8.96700157737186,
+     "curve": "NA"
+    },
+    {
+     "t": 31,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 37,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 34,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 0.436929872706524,
+     "a": 45.67100092324716,
+     "b": 54.32899907675284,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 50.55868384203125,
+     "b": 9.571156858680684,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1.5,
+     "a": 95,
+     "b": 61.476730461956805,
+     "curve": "Linear"
+    },
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 50,
+     "b": 94.25074949413664,
+     "curve": "NA"
+    }
+   ],
+   "runTime": -2,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 6,
+     "f": 1.5,
+     "a": 15.815975452731069,
+     "b": 46.774212755678455,
+     "curve": "Linear"
+    },
+    {
+     "t": 33,
+     "f": 1.8781021379830014,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    }
+   ],
+   "runTime": null,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 2,
+     "a": 10,
+     "b": 91.65152402767553,
+     "curve": "NA"
+    },
+    {
+     "t": 12,
+     "f": 2.0727170776515935,
+     "a": 50,
+     "b": 98.98596852018913,
+     "curve": "Linear"
+    },
+    {
+     "t": 0,
+     "f": 1,
+     "a": 95,
+     "b": 4.035843176785603,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 3,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    }
+   ],
+   "runTime": "",
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 18,
+     "f": 1,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    },
+    {
+     "t": 30,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 30,
+   "runs": 2
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 1.2000000000000002,
+    "volB": 28.799999999999997,
+    "total": 29.999999999999996,
+    "avgFlow": 0.9999999999999999,
+    "totalA": 2.4000000000000004,
+    "totalB": 57.599999999999994,
+    "grandTotal": 59.99999999999999,
+    "runsWith1LA": 833,
+    "volBFor1LA": 23990.399999999998,
+    "totalRunMins": 60
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1,
+     "a": 95,
+     "b": 47.64670337700343,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 1,
+     "a": 0,
+     "b": 94.19952758181591,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 0.6338772534142225,
+     "a": 85.08787365120284,
+     "b": 35.16015199152718,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 8,
+     "f": 1.5859201515725145,
+     "a": 5,
+     "b": 95,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 9,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 0,
+     "a": 10,
+     "b": 90,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "NA"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 0,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 3,
+     "f": 1.604050553860044,
+     "a": 95,
+     "b": 73.7931362930566,
+     "curve": "Linear"
+    },
+    {
+     "t": 8,
+     "f": 1,
+     "a": 5,
+     "b": 42.82850216416342,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 12,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 17,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 24,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    },
+    {
+     "t": 28,
+     "f": 2,
+     "a": 5,
+     "b": 71.36506563405985,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 28,
+   "runs": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 24.93289210466817,
+    "volB": 12.310490243513948,
+    "total": 37.24338234818212,
+    "avgFlow": 1.3301207981493612,
+    "totalA": 24.93289210466817,
+    "totalB": 12.310490243513948,
+    "grandTotal": 37.24338234818212,
+    "runsWith1LA": 40,
+    "volBFor1LA": 492.4196097405579,
+    "totalRunMins": 28
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 8,
+     "f": 1,
+     "a": 100,
+     "b": 74.20089145021194,
+     "curve": "NA"
+    },
+    {
+     "t": 16,
+     "f": 1,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 37,
+     "f": 2,
+     "a": 95,
+     "b": 54.62874286312975,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": "",
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 17,
+     "f": 1,
+     "a": 10,
+     "b": 7.494440988686069,
+     "curve": "Linear"
+    },
+    {
+     "t": 35,
+     "f": 1.5,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 23,
+     "f": 1.5,
+     "a": 100,
+     "b": 97.37582318831515,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 31,
+     "f": 0,
+     "a": 50,
+     "b": 6.98059329015992,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 35,
+     "f": 1,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 40,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 2,
+     "f": 0,
+     "a": 0,
+     "b": 60.803684436839035,
+     "curve": "Linear"
+    },
+    {
+     "t": 5,
+     "f": 0,
+     "a": 61.67087292150445,
+     "b": 38.32912707849555,
+     "curve": "Linear"
+    },
+    {
+     "t": 13,
+     "f": 1,
+     "a": 10,
+     "b": 90,
+     "curve": "NA"
+    },
+    {
+     "t": 39,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 0,
+     "a": 0,
+     "b": 71.19094408863882,
+     "curve": "Linear"
+    },
+    {
+     "t": 17,
+     "f": 2,
+     "a": 32.51065703575022,
+     "b": 67.48934296424977,
+     "curve": "Linear"
+    },
+    {
+     "t": 28,
+     "f": 0,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 37,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 34,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 7,
+     "f": 1.5,
+     "a": 50,
+     "b": 17.37158537719582,
+     "curve": "NA"
+    },
+    {
+     "t": 24,
+     "f": 0,
+     "a": 5,
+     "b": 95,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 24,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 8.75625,
+    "volB": 8.987705032401795,
+    "total": 17.743955032401793,
+    "avgFlow": 0.7393314596834081,
+    "totalA": 26.268749999999997,
+    "totalB": 26.963115097205385,
+    "grandTotal": 53.23186509720538,
+    "runsWith1LA": 114,
+    "volBFor1LA": 1024.5983736938047,
+    "totalRunMins": 72
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 24,
+     "f": 2,
+     "a": 50,
+     "b": 50,
+     "curve": "Linear"
+    },
+    {
+     "t": 19,
+     "f": 1,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 28,
+     "f": 0,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 31,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": null,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 2,
+     "a": 50,
+     "b": 59.39827222865378,
+     "curve": "Linear"
+    },
+    {
+     "t": 16,
+     "f": 0.8730582403806135,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 18,
+     "f": 2.6129665374694593,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 20,
+     "f": 1.9692726058976564,
+     "a": 10,
+     "b": 55.53924806542755,
+     "curve": "Linear"
+    },
+    {
+     "t": 24,
+     "f": 1.5,
+     "a": 10,
+     "b": 90,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 33,
+     "f": 0.5764601058664185,
+     "a": 75.33383984482364,
+     "b": 24.666160155176357,
+     "curve": "NA"
+    },
+    {
+     "t": 34,
+     "f": 1,
+     "a": 0,
+     "b": 13.75311912516416,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": "",
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 4,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Linear"
+    },
+    {
+     "t": 6,
+     "f": 1.5,
+     "a": 5,
+     "b": 25.97176986308235,
+     "curve": "Linear"
+    },
+    {
+     "t": 19,
+     "f": 2,
+     "a": 0,
+     "b": 56.26261509156135,
+     "curve": "Linear"
+    },
+    {
+     "t": 32,
+     "f": 0.9367248760359959,
+     "a": 50,
+     "b": 50,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 0,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 18,
+     "f": 1,
+     "a": 0,
+     "b": 27.484877799394315,
+     "curve": "NA"
+    },
+    {
+     "t": 19,
+     "f": 2,
+     "a": 95,
+     "b": 5,
+     "curve": "Linear"
+    },
+    {
+     "t": 30,
+     "f": 0,
+     "a": 100,
+     "b": 96.89885566863443,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": 30,
+   "runs": 2.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 3,
+     "f": 1,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 0.7866527946722426,
+     "a": 87.79616947362345,
+     "b": 95.61242770212883,
+     "curve": "Linear"
+    }
+   ],
+   "runTime": -2,
+   "runs": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 0,
+     "f": 1.5,
+     "a": 100,
+     "b": 9.627187998830422,
+     "curve": "Linear"
+    },
+    {
+     "t": 12,
+     "f": 2.205263816473662,
+     "a": 65.06850206659344,
+     "b": 34.93149793340656,
+     "curve": "NA"
+    }
+   ],
+   "runTime": 17,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Number of runs must be ≥ 1."
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 2,
+     "f": 1.5,
+     "a": 0,
+     "b": 34.1961805203161,
+     "curve": "Linear"
+    },
+    {
+     "t": 11,
+     "f": 2,
+     "a": 100,
+     "b": 0,
+     "curve": "Linear"
+    },
+    {
+     "t": 20,
+     "f": 0,
+     "a": 5,
+     "b": 15.174022416335276,
+     "curve": "Linear"
+    },
+    {
+     "t": 23,
+     "f": 1.5,
+     "a": 55.336904935415966,
+     "b": 30.287269351976608,
+     "curve": "Linear"
+    },
+    {
+     "t": 28,
+     "f": 1,
+     "a": 0,
+     "b": 88.31512260364931,
+     "curve": "Linear"
+    },
+    {
+     "t": 30,
+     "f": 2,
+     "a": 0,
+     "b": 100,
+     "curve": "NA"
+    },
+    {
+     "t": 34,
+     "f": 1.5,
+     "a": 0,
+     "b": 100,
+     "curve": "Isocratic"
+    }
+   ],
+   "runTime": 31,
+   "runs": 3
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "volA": 15.008068459755181,
+    "volB": 13.38165676038102,
+    "total": 28.3897252201362,
+    "avgFlow": 0.915797587746329,
+    "totalA": 45.024205379265545,
+    "totalB": 40.14497028114306,
+    "grandTotal": 85.1691756604086,
+    "runsWith1LA": 66,
+    "volBFor1LA": 883.1893461851473,
+    "totalRunMins": 93
+   }
+  }
+ },
+ {
+  "endpoint": "gradient_volume",
+  "request": {
+   "rows": [
+    {
+     "t": 16,
+     "f": 2,
+     "a": 100,
+     "b": 45.178406895738036,
+     "curve": "Linear"
+    },
+    {
+     "t": 17,
+     "f": 0,
+     "a": 50,
+     "b": 50,
+     "curve": "Isocratic"
+    },
+    {
+     "t": 21,
+     "f": 2,
+     "a": 100,
+     "b": 88.59688419404719,
+     "curve": "Linear"
+    },
+    {
+     "t": 26,
+     "f": 1.5,
+     "a": 95,
+     "b": 69.56872583128943,
+     "curve": "Linear"
+    },
+    {
+     "t": 33,
+     "f": 2,
+     "a": 0,
+     "b": 52.29301408678884,
+     "curve": "NA"
+    }
+   ],
+   "runTime": -2,
+   "runs": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "message": "Enter a valid run time > 0."
+   }
+  }
+ }
+]

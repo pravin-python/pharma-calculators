@@ -1,0 +1,5783 @@
+[
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Standard solution",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1012"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "24",
+      "area": "1030"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "48",
+      "area": "1060"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Sample solution",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "2000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1990"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1985"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "24",
+      "area": "1970"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Standard solution",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1012,
+       "diffPct": 1.2,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "",
+       "elapsedHours": 24,
+       "elapsedHhMm": "24:00",
+       "area": 1030,
+       "diffPct": 3,
+       "status": "Does Not Comply"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "",
+       "elapsedHours": 48,
+       "elapsedHhMm": "48:00",
+       "area": 1060,
+       "diffPct": 6,
+       "status": "Does Not Comply"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Does Not Comply"
+    },
+    "sample": {
+     "active": true,
+     "label": "Sample solution",
+     "initialArea": 2000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 2000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1990,
+       "diffPct": -0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1985,
+       "diffPct": -0.75,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "",
+       "elapsedHours": 24,
+       "elapsedHhMm": "24:00",
+       "area": 1970,
+       "diffPct": -1.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 24,
+     "reportedStableUpTo": "24.0",
+     "status": "Complies"
+    },
+    "overallStatus": "Does Not Comply"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Smp",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false,
+    "error": "Enter an Initial area and at least one subsequent time point with area for Standard or Sample."
+   }
+  }
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "",
+    "dp": "",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Smp",
+    "diffLimit": "",
+    "dp": "",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": null
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": null
+    },
+    "sample": {
+     "active": false,
+     "label": "Smp",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": null
+   }
+  }
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1010"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1010,
+       "diffPct": 1,
+       "status": null
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": null
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": null
+   }
+  },
+  "name": "limit blank"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "0",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1000,
+       "diffPct": 0,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": null
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": null
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": null
+   }
+  },
+  "name": "limit 0"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1020"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1020.0001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1020,
+       "diffPct": 2,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1020.0001,
+       "diffPct": 2.0000099999999974,
+       "status": "Does Not Comply"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Does Not Comply"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Does Not Comply"
+   }
+  },
+  "name": "equality"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "980"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "979.9"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 980,
+       "diffPct": -2,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 979.9,
+       "diffPct": -2.0100000000000025,
+       "status": "Does Not Comply"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Does Not Comply"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Does Not Comply"
+   }
+  },
+  "name": "neg diffs"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1010"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1100"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "24",
+      "area": "1005"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "48",
+      "area": "1004"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1010,
+       "diffPct": 1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1100,
+       "diffPct": 10,
+       "status": "Does Not Comply"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "",
+       "elapsedHours": 24,
+       "elapsedHhMm": "24:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "",
+       "elapsedHours": 48,
+       "elapsedHhMm": "48:00",
+       "area": 1004,
+       "diffPct": 0.4,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Does Not Comply"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Does Not Comply"
+   }
+  },
+  "name": "fail then comply"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1100"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1100,
+       "diffPct": 10,
+       "status": "Does Not Comply"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": "Does Not Comply"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Does Not Comply"
+   }
+  },
+  "name": "first fails"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "0",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.5",
+      "area": "1010"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.5,
+       "elapsedHhMm": "06:30",
+       "area": 1010,
+       "diffPct": 1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.5,
+     "reportedStableUpTo": "7",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp0"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "3",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.5",
+      "area": "1010"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.5,
+       "elapsedHhMm": "06:30",
+       "area": 1010,
+       "diffPct": 1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.5,
+     "reportedStableUpTo": "6.500",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp3"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "abc",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.5",
+      "area": "1010"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.5,
+       "elapsedHhMm": "06:30",
+       "area": 1010,
+       "diffPct": 1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.5,
+     "reportedStableUpTo": "6.5",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp abc"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "7",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.5",
+      "area": "1010"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.5,
+       "elapsedHhMm": "06:30",
+       "area": 1010,
+       "diffPct": 1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.5,
+     "reportedStableUpTo": "6.5000000",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp 7"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "5",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "0.25",
+      "area": "1001"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.5",
+      "area": "1002"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "99.99",
+      "area": "1003"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "100",
+      "area": "1003"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "1234.5",
+      "area": "1003"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 0.25,
+       "elapsedHhMm": "00:15",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 6.5,
+       "elapsedHhMm": "06:30",
+       "area": 1002,
+       "diffPct": 0.2,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "",
+       "elapsedHours": 99.99,
+       "elapsedHhMm": "99:59",
+       "area": 1003,
+       "diffPct": 0.3,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "",
+       "elapsedHours": 100,
+       "elapsedHhMm": "100:00",
+       "area": 1003,
+       "diffPct": 0.3,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "",
+       "elapsedHours": 1234.5,
+       "elapsedHhMm": "1234:30",
+       "area": 1003,
+       "diffPct": 0.3,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 1234.5,
+     "reportedStableUpTo": "1234.5",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "hhmm"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-10 15:00",
+      "elapsedHours": "",
+      "area": "1005"
+     },
+     {
+      "dateTime": "2026-01-11 09:30",
+      "elapsedHours": "",
+      "area": "1008"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-10 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "2026-01-11 09:30",
+       "elapsedHours": 24.5,
+       "elapsedHhMm": "24:30",
+       "area": 1008,
+       "diffPct": 0.8,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 24.5,
+     "reportedStableUpTo": "24.5",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dates iso"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "10/01/2026 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "10/01/2026 15:00",
+      "elapsedHours": "",
+      "area": "1005"
+     },
+     {
+      "dateTime": "11/01/2026 21:15",
+      "elapsedHours": "",
+      "area": "1008"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "10/01/2026 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "10/01/2026 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "11/01/2026 21:15",
+       "elapsedHours": 36.25,
+       "elapsedHhMm": "36:15",
+       "area": 1008,
+       "diffPct": 0.8,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 36.25,
+     "reportedStableUpTo": "36.3",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dates dmy"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "11/01/2026 09:00",
+      "elapsedHours": "",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "11/01/2026 09:00",
+       "elapsedHours": 24,
+       "elapsedHhMm": "24:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 24,
+     "reportedStableUpTo": "24.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dates mixed"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-10 15:00",
+      "elapsedHours": "99",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-10 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "date+elapsed both"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "garbage",
+      "elapsedHours": "",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "garbage",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "bad date"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-09 09:00",
+      "elapsedHours": "",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-09 09:00",
+       "elapsedHours": -24,
+       "elapsedHhMm": null,
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "date earlier"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": ""
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false,
+    "error": "Enter an Initial area and at least one subsequent time point with area for Standard or Sample."
+   }
+  },
+  "name": "initial no area"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "0"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false,
+    "error": "Enter an Initial area and at least one subsequent time point with area for Standard or Sample."
+   }
+  },
+  "name": "initial zero area"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": ""
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": null,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "area blank mid"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "",
+      "area": "1005"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1006"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "elapsed blank"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "24",
+      "area": "1010"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 24,
+       "elapsedHhMm": "24:00",
+       "area": 1010,
+       "diffPct": 1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "unsorted"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "-6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": -6,
+       "elapsedHhMm": null,
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "neg elapsed"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000.7"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1003.3333"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1010.123456"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000.7,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000.7,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1003.3333,
+       "diffPct": 0.2631457979414373,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1010.123456,
+       "diffPct": 0.9416864195063444,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "rounding"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "only std"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   },
+   "sample": {
+    "label": "Smp",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "500"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "505"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "sample": {
+     "active": true,
+     "label": "Smp",
+     "initialArea": 500,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 500,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 505,
+       "diffPct": 1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "sample only"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Smp",
+    "diffLimit": "1",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "500"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "505"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": true,
+     "label": "Smp",
+     "initialArea": 500,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 500,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 505,
+       "diffPct": 1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "both active"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "label blank"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "abc",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": null
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": null
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": null
+   }
+  },
+  "name": "limit text"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "-2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": null
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": null
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": null
+   }
+  },
+  "name": "limit neg"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "",
+      "area": ""
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "",
+      "area": ""
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1006"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "",
+      "area": ""
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": null,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": null,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": null,
+       "diffPct": null,
+       "status": null
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "blank rows"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": ""
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1006"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": null,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "elapsed no area"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-10 15:00",
+      "elapsedHours": "",
+      "area": ""
+     },
+     {
+      "dateTime": "2026-01-10 21:00",
+      "elapsedHours": "",
+      "area": "1006"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-10 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": null,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "2026-01-10 21:00",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "date no area"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "abc"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1006"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": null,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "area abc"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "-5"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1006"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": -5,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "area neg"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "0"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1006"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 0,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "area zero later"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "50",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "0.999",
+      "area": "1001"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "0.9999",
+      "area": "1001"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "1.0083",
+      "area": "1001"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "2.4999",
+      "area": "1001"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "5.99999",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 0.999,
+       "elapsedHhMm": "01:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 0.9999,
+       "elapsedHhMm": "01:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "",
+       "elapsedHours": 1.0083,
+       "elapsedHhMm": "01:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "",
+       "elapsedHours": 2.4999,
+       "elapsedHhMm": "02:30",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "",
+       "elapsedHours": 5.99999,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 5.99999,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "hhmm round"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "-1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.55",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.55,
+       "elapsedHhMm": "06:33",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.55,
+     "reportedStableUpTo": "7",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp invalid"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "11",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.55",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.55,
+       "elapsedHhMm": "06:33",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.55,
+     "reportedStableUpTo": "6.5500000000",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp 11"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "100",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.55",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.55,
+       "elapsedHhMm": "06:33",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.55,
+     "reportedStableUpTo": "6.5500000000",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp 100"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "2.5",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.55",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.55,
+       "elapsedHhMm": "06:33",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.55,
+     "reportedStableUpTo": "6.55",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp 2.5"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "2",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6.555",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6.555,
+       "elapsedHhMm": "06:33",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.555,
+     "reportedStableUpTo": "6.56",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "dp 2"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "garbage",
+      "elapsedHours": "8",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "garbage",
+       "elapsedHours": 8,
+       "elapsedHhMm": "08:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 8,
+     "reportedStableUpTo": "8.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "bad date with elapsed"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "5",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "11",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 11,
+       "elapsedHhMm": "11:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 11,
+     "reportedStableUpTo": "11.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "initial elapsed 5"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "initial date only later elapsed"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-10 15:00",
+      "elapsedHours": "",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-10 15:00",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "later date only initial elapsed"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-10T15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 15:00:30",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10-01-2026 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10/01/2026 15:00:30",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026/01/10 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10/01/26 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 25:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-13-10 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-10T15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "2026-01-10 15:00:30",
+       "elapsedHours": 6.008333333360497,
+       "elapsedHhMm": "06:01",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "10-01-2026 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "10/01/2026 15:00:30",
+       "elapsedHours": 6.008333333360497,
+       "elapsedHhMm": "06:01",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "2026/01/10 15:00",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 6,
+       "timePoint": "6",
+       "dateTime": "10/01/26 15:00",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 7,
+       "timePoint": "7",
+       "dateTime": "2026-01-10",
+       "elapsedHours": -9,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 8,
+       "timePoint": "8",
+       "dateTime": "2026-01-10 25:00",
+       "elapsedHours": 16,
+       "elapsedHhMm": "16:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 9,
+       "timePoint": "9",
+       "dateTime": "2026-13-10 09:00",
+       "elapsedHours": 8760,
+       "elapsedHhMm": "8760:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 8760,
+     "reportedStableUpTo": "8760.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "date formats"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "  A  b ",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "A  b",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "label echo"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": " 2 ",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "lim spaces"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "0.5",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1004.9"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1004.9,
+       "diffPct": 0.4899999999999977,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 12,
+     "reportedStableUpTo": "12.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "lim 0.5"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "1",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "3",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": true,
+     "label": "S",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "two sides diverge"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "3",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": null
+      }
+     ],
+     "stableUpTo": 0,
+     "reportedStableUpTo": "0.0",
+     "status": null
+    },
+    "sample": {
+     "active": true,
+     "label": "S",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "one side no limit"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "3",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": ""
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false,
+    "error": "Enter an Initial area and at least one subsequent time point with area for Standard or Sample."
+   }
+  },
+  "name": "sample points only no initial"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "3",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false,
+    "error": "Enter an Initial area and at least one subsequent time point with area for Standard or Sample."
+   }
+  },
+  "name": "only initial both"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": ""
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "3",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1005"
+     }
+    ]
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": false,
+     "label": "Std",
+     "initialArea": null,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": null,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": null,
+       "status": null
+      }
+     ],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "sample": {
+     "active": true,
+     "label": "S",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "std error sample ok"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "Std",
+    "diffLimit": "5",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "",
+      "elapsedHours": "0",
+      "area": "1000"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "6",
+      "area": "1001"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "12",
+      "area": "1002"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "18",
+      "area": "1003"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "24",
+      "area": "1004"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "30",
+      "area": "1005"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "36",
+      "area": "1006"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "42",
+      "area": "1007"
+     },
+     {
+      "dateTime": "",
+      "elapsedHours": "48",
+      "area": "1008"
+     }
+    ]
+   },
+   "sample": {
+    "label": "Std",
+    "diffLimit": "2",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "Std",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "",
+       "elapsedHours": 12,
+       "elapsedHhMm": "12:00",
+       "area": 1002,
+       "diffPct": 0.2,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "",
+       "elapsedHours": 18,
+       "elapsedHhMm": "18:00",
+       "area": 1003,
+       "diffPct": 0.3,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "",
+       "elapsedHours": 24,
+       "elapsedHhMm": "24:00",
+       "area": 1004,
+       "diffPct": 0.4,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "",
+       "elapsedHours": 30,
+       "elapsedHhMm": "30:00",
+       "area": 1005,
+       "diffPct": 0.5,
+       "status": "Complies"
+      },
+      {
+       "index": 6,
+       "timePoint": "6",
+       "dateTime": "",
+       "elapsedHours": 36,
+       "elapsedHhMm": "36:00",
+       "area": 1006,
+       "diffPct": 0.6,
+       "status": "Complies"
+      },
+      {
+       "index": 7,
+       "timePoint": "7",
+       "dateTime": "",
+       "elapsedHours": 42,
+       "elapsedHhMm": "42:00",
+       "area": 1007,
+       "diffPct": 0.7000000000000001,
+       "status": "Complies"
+      },
+      {
+       "index": 8,
+       "timePoint": "8",
+       "dateTime": "",
+       "elapsedHours": 48,
+       "elapsedHhMm": "48:00",
+       "area": 1008,
+       "diffPct": 0.8,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 48,
+     "reportedStableUpTo": "48.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "Std",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  },
+  "name": "eight rows"
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-10 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10  15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 15:00 ",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": " 2026-01-10 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10t15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10T15:00:30",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 15:00:30.5",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-1-10 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 9:05",
+      "elapsedHours": "",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "S",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-10 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "2026-01-10  15:00",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "2026-01-10 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "2026-01-10 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "2026-01-10t15:00",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 6,
+       "timePoint": "6",
+       "dateTime": "2026-01-10T15:00:30",
+       "elapsedHours": 6.008333333360497,
+       "elapsedHhMm": "06:01",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 7,
+       "timePoint": "7",
+       "dateTime": "2026-01-10 15:00:30.5",
+       "elapsedHours": 6.008472222194541,
+       "elapsedHhMm": "06:01",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 8,
+       "timePoint": "8",
+       "dateTime": "2026-1-10 15:00",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 9,
+       "timePoint": "9",
+       "dateTime": "2026-01-10 9:05",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.008472222194541,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "S",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "2026-01-10 15",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 25:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 15:60",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-02-30 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-13-10 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-00-10 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-00 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10/01/2026",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10/01/2026 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "S",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "2026-01-10 15",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "2026-01-10 25:00",
+       "elapsedHours": 16,
+       "elapsedHhMm": "16:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "2026-01-10 15:60",
+       "elapsedHours": 7,
+       "elapsedHhMm": "07:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "2026-02-30 09:00",
+       "elapsedHours": 1224,
+       "elapsedHhMm": "1224:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "2026-13-10 09:00",
+       "elapsedHours": 8760,
+       "elapsedHhMm": "8760:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 6,
+       "timePoint": "6",
+       "dateTime": "2026-00-10 09:00",
+       "elapsedHours": -744,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 7,
+       "timePoint": "7",
+       "dateTime": "2026-01-00 09:00",
+       "elapsedHours": -240,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 8,
+       "timePoint": "8",
+       "dateTime": "10/01/2026",
+       "elapsedHours": -9,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 9,
+       "timePoint": "9",
+       "dateTime": "10/01/2026 15:00",
+       "elapsedHours": 6,
+       "elapsedHhMm": "06:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "S",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "1/2/2026 3:04",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10-01-2026",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10.01.2026 15:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10/13/2026 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "31/02/2026 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 15:00 PM",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "0000-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "12026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "10/01/2026 15:00:30",
+      "elapsedHours": "",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "S",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "1/2/2026 3:04",
+       "elapsedHours": 522.0666666666511,
+       "elapsedHhMm": "522:04",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "10-01-2026",
+       "elapsedHours": -9,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "10.01.2026 15:00",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 4,
+       "timePoint": "4",
+       "dateTime": "10/13/2026 09:00",
+       "elapsedHours": 8760,
+       "elapsedHhMm": "8760:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 5,
+       "timePoint": "5",
+       "dateTime": "31/02/2026 09:00",
+       "elapsedHours": 1248,
+       "elapsedHhMm": "1248:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 6,
+       "timePoint": "6",
+       "dateTime": "2026-01-10 15:00 PM",
+       "elapsedHours": null,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 7,
+       "timePoint": "7",
+       "dateTime": "0000-01-10 09:00",
+       "elapsedHours": -17759568,
+       "elapsedHhMm": null,
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 8,
+       "timePoint": "8",
+       "dateTime": "12026-01-10 09:00",
+       "elapsedHours": 87658200,
+       "elapsedHhMm": "87658200:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 9,
+       "timePoint": "9",
+       "dateTime": "10/01/2026 15:00:30",
+       "elapsedHours": 6.008333333360497,
+       "elapsedHhMm": "06:01",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 6.008333333360497,
+     "reportedStableUpTo": "6.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "S",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_stability",
+  "request": {
+   "standard": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": [
+     {
+      "dateTime": "2026-01-10 09:00",
+      "elapsedHours": "",
+      "area": "1000"
+     },
+     {
+      "dateTime": "10-01-2026 15:00:30",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 09:00:00",
+      "elapsedHours": "",
+      "area": "1001"
+     },
+     {
+      "dateTime": "2026-01-10 24:00",
+      "elapsedHours": "",
+      "area": "1001"
+     }
+    ]
+   },
+   "sample": {
+    "label": "S",
+    "diffLimit": "99",
+    "dp": "1",
+    "timePoints": []
+   }
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "standard": {
+     "active": true,
+     "label": "S",
+     "initialArea": 1000,
+     "points": [
+      {
+       "index": 0,
+       "timePoint": "Initial",
+       "dateTime": "2026-01-10 09:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1000,
+       "diffPct": null,
+       "status": null
+      },
+      {
+       "index": 1,
+       "timePoint": "1",
+       "dateTime": "10-01-2026 15:00:30",
+       "elapsedHours": 6.008333333360497,
+       "elapsedHhMm": "06:01",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 2,
+       "timePoint": "2",
+       "dateTime": "2026-01-10 09:00:00",
+       "elapsedHours": 0,
+       "elapsedHhMm": "00:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      },
+      {
+       "index": 3,
+       "timePoint": "3",
+       "dateTime": "2026-01-10 24:00",
+       "elapsedHours": 15,
+       "elapsedHhMm": "15:00",
+       "area": 1001,
+       "diffPct": 0.1,
+       "status": "Complies"
+      }
+     ],
+     "stableUpTo": 15,
+     "reportedStableUpTo": "15.0",
+     "status": "Complies"
+    },
+    "sample": {
+     "active": false,
+     "label": "S",
+     "points": [],
+     "stableUpTo": null,
+     "reportedStableUpTo": null,
+     "status": null
+    },
+    "overallStatus": "Complies"
+   }
+  }
+ }
+]

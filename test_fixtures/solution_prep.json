@@ -1,0 +1,582 @@
+[
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "40.00",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": 0.1,
+   "mw": 40,
+   "volume": 1000
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Hydrochloric Acid",
+   "molarity": "0.1",
+   "mw": "36.46",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "8.58",
+    "suggestion": "Take 8.58 mL of concentrated HCl (36%, d=1.18 g/mL) and dilute to 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "264.97"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sulfuric Acid",
+   "molarity": "0.5",
+   "mw": "98.08",
+   "volume": "500"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "13.60",
+    "suggestion": "Take 13.60 mL of concentrated H₂SO₄ (98%, d=1.84 g/mL) and dilute to 500 mL.",
+    "theoretical": "0.5",
+    "primaryWt": "1324.88"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Perchloric Acid (in GAA)",
+   "molarity": "0.1",
+   "mw": "100.46",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "8.59",
+    "suggestion": "Take 8.59 mL of concentrated HClO₄ (70%, d=1.67 g/mL) and dilute to 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Potassium Permanganate",
+   "molarity": "0.02",
+   "mw": "158.04",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "3.16",
+    "suggestion": "Dissolve 3.16 g of Potassium Permanganate in diluent to make 1000 mL.",
+    "theoretical": "0.02",
+    "primaryWt": "67.00"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {}
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "40",
+   "volume": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {}
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "-1",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {}
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "",
+   "molarity": "0.1",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of  in diluent to make 1000 mL.",
+    "theoretical": "0.1"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Nitric Acid",
+   "molarity": "1",
+   "mw": "63.01",
+   "volume": "250"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "16.08",
+    "suggestion": "Take 16.08 mL of concentrated HNO₃ (69%, d=1.42 g/mL) and dilute to 250 mL.",
+    "theoretical": "1",
+    "primaryWt": "2649.75"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Phenolphthalein",
+   "molarity": "0.1",
+   "mw": "318.32",
+   "volume": "100"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "3.18",
+    "suggestion": "Dissolve 3.18 g of Phenolphthalein in diluent to make 100 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "0.00"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Ammonium Hydroxide",
+   "molarity": "0.1",
+   "mw": "35.05",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "13.91",
+    "suggestion": "Take 13.91 mL of concentrated NH₄OH (28%, d=0.90 g/mL) and dilute to 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Acetic Acid",
+   "molarity": "1",
+   "mw": "60.05",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "57.77",
+    "suggestion": "Take 57.77 mL of concentrated CH₃COOH (99%, d=1.05 g/mL) and dilute to 1000 mL.",
+    "theoretical": "1",
+    "primaryWt": "2649.75"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Hydrogen Peroxide",
+   "molarity": "0.1",
+   "mw": "34.01",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "10.21",
+    "suggestion": "Take 10.21 mL of concentrated H₂O₂ (30%, d=1.11 g/mL) and dilute to 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "395.10"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.10",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": " 0.1 ",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "1e-1",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": ".5",
+   "mw": "40.0",
+   "volume": "250.5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "5.01",
+    "suggestion": "Dissolve 5.01 g of Sodium Hydroxide in diluent to make 250.5 mL.",
+    "theoretical": "0.5",
+    "primaryWt": "2552.75"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Unknown Thing",
+   "molarity": "0.1",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Unknown Thing in diluent to make 1000 mL.",
+    "theoretical": "0.1"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "abc",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "40",
+   "volume": "-5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "0",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Bromine",
+   "molarity": "0.1",
+   "mw": "159.81",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "5.16",
+    "suggestion": "Take 5.16 mL of concentrated Br₂ (Liquid, d=3.10 g/mL) and dilute to 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "395.28"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Methoxide",
+   "molarity": "0.1",
+   "mw": "54.02",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "22.87",
+    "suggestion": "Take 22.87 mL of concentrated NaOMe (25% in MeOH, d=0.945 g/mL) and dilute to 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "305.30"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.00001",
+   "mw": "40",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "0.00",
+    "suggestion": "Dissolve 0.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.00001",
+    "primaryWt": "0.05"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "12.345",
+   "mw": "40.5",
+   "volume": "1.5"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "0.75",
+    "suggestion": "Dissolve 0.75 g of Sodium Hydroxide in diluent to make 1.5 mL.",
+    "theoretical": "12.345",
+    "primaryWt": "63027.40"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Hydrochloric Acid",
+   "molarity": "0.1",
+   "mw": "36.46",
+   "volume": "1000"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "8.58",
+    "suggestion": "Take 8.58 mL of concentrated HCl (36%, d=1.18 g/mL) and dilute to 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "264.97"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Hydrochloric Acid",
+   "molarity": "0.15",
+   "mw": "36.5",
+   "volume": "37"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "0.48",
+    "suggestion": "Take 0.48 mL of concentrated HCl (36%, d=1.18 g/mL) and dilute to 37 mL.",
+    "theoretical": "0.15",
+    "primaryWt": "397.46"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "40",
+   "volume": "1000.0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "40",
+   "volume": "1e3"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_prep",
+  "request": {
+   "name": "Sodium Hydroxide",
+   "molarity": "0.1",
+   "mw": "40",
+   "volume": " 1000 "
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "wt": "4.00",
+    "suggestion": "Dissolve 4.00 g of Sodium Hydroxide in diluent to make 1000 mL.",
+    "theoretical": "0.1",
+    "primaryWt": "510.55"
+   }
+  }
+ }
+]

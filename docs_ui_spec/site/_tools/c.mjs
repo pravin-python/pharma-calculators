@@ -1,0 +1,15 @@
+import fs from 'fs';
+const list = await (await fetch('http://localhost:9333/json')).json();
+const pg = list.find(t=>t.type==='page');
+const ws = new WebSocket(pg.webSocketDebuggerUrl);
+await new Promise(r=>ws.onopen=r);
+let id=0; const pend={};
+ws.onmessage=e=>{const m=JSON.parse(e.data); if(m.id&&pend[m.id]){pend[m.id](m);delete pend[m.id]}};
+export const send=(method,params={})=>new Promise(r=>{const i=++id;pend[i]=r;ws.send(JSON.stringify({id:i,method,params}))});
+export const ev=async(expr)=>{const r=await send('Runtime.evaluate',{expression:expr,awaitPromise:true,returnByValue:true});return r.result?.result?.value ?? r.result};
+export const shot=async(name)=>{const r=await send('Page.captureScreenshot',{format:'png'});fs.writeFileSync('E:/CHROMEXA_360/Project/labquants_capture/ui_spec/site/'+name+'.png',Buffer.from(r.result.data,'base64'))};
+export const click=async(x,y)=>{await send('Input.dispatchMouseEvent',{type:'mouseMoved',x,y});for(const t of ['mousePressed','mouseReleased'])await send('Input.dispatchMouseEvent',{type:t,x,y,button:'left',clickCount:1});};
+export const key=async(k,code)=>{for(const t of ['keyDown','keyUp'])await send('Input.dispatchKeyEvent',{type:t,key:k,code:code||k});};
+export const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+export const done=()=>{ws.close();process.exit(0)};
+export const tree=async()=>ev(`[...document.querySelectorAll('flt-semantics')].map(e=>{const r=e.getBoundingClientRect();return [e.getAttribute('role')||'',(e.getAttribute('aria-label')||e.textContent||'').slice(0,100).replace(/\\n/g,' / '),Math.round(r.x),Math.round(r.y),Math.round(r.width),Math.round(r.height)].join('|')}).filter(x=>x.split('|')[1]).join('\\n')`);

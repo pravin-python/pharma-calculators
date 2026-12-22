@@ -1,0 +1,688 @@
+1082|Back
+Protocol Losartan Potassium + Hydrochlorothiazide Tablets
+Print / Export PDF
+Validation Protocol â€” HPLC Assay
+Solution design as per ICH Q2(R2)
+Product
+Losartan Potassium + Hydrochlorothiazide Tablets
+Method type
+Formulation (Drug Product)
+Protocol no.
+VAL-ASSAY-2026-001
+Validation strength
+100/25 mg
+Actives
+Losartan Potassium, Hydrochlorothiazide
+Standard weight range
+10 â€“ 250 mg
+Date
+2026-12-21
+1.0 Objective
+To define the solution preparations for validation of the assay method for Losartan Potassium + Hydrochlorothiazide Tablets as per ICH Q2(R2). Levels are expressed as % of the nominal test concentration of the validation strength (100/25 mg).
+2.0 Actives and Strengths
+Active
+Potency (%)
+Conv. factor
+Std weight (mg)
+Losartan Potassium
+99.6
+1
+50
+Hydrochlorothiazide
+99.2
+1
+12.5
+Strength
+Avg wt (mg)
+Placebo (mg)
+Label claim / unit
+Target
+50/12.5 mg
+200
+137.5
+Losartan Potassium 50 mg Hydrochlorothiazide 12.5 mg
+100/25 mg
+400
+275
+Losartan Potassium 100 mg Hydrochlorothiazide 25 mg
+âœ“
+Specificity impurity
+Of active
+Potency (%)
+Conv. factor
+Losartan related impurity
+Losartan Potassium
+100
+1
+Chlorothiazide (HCTZ Imp A)
+Hydrochlorothiazide
+100
+1
+3.0 Test and Standard Preparation
+Test: weigh sample powder equivalent to 100 mg Losartan Potassium into a 100 mL flask, extract as per test method and dilute to volume; then 5 mL â†’ 50 mL.
+Standard: weigh 50 mg Losartan Potassium and 12.5 mg Hydrochlorothiazide working standard into a 50 mL flask, dissolve and dilute to volume; then 5 mL â†’ 50 mL.
+4.0 Validation Studies
+â€¢
+System suitability â€” 2 standard preparations
+â€¢
+Specificity â€” impurity spike 1% of assay, individual impurity solutions, placebo per strength
+â€¢
+Linearity â€” 50%, 80%, 90%, 100%, 110%, 120%, 150% of test concentration
+â€¢
+Method precision â€” 6 preparations per strength
+â€¢
+Intermediate precision â€” 6 preparations
+â€¢
+Accuracy â€” 50%, 100%, 150% Ã— 3 (direct weighing)
+â€¢
+Range â€” 6 replicates at lowest and highest accuracy level
+â€¢
+Robustness â€” 6 conditions
+â€¢
+Filter study â€” 3 filters vs centrifuged
+â€¢
+Solution stability â€” standard and test solution
+5.0 Validation Solutions
+Take the stated aliquot(s) / weights into one flask, dissolve in diluent and dilute to volume.
+Standard & Stock Solutions
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+IMP-STK-1
+Losartan related impurity Stock
+4 mg Standard
+20
+200
+1
+IMP-STK-2
+Chlorothiazide (HCTZ Imp A) Stock
+2.5 mg Standard
+50
+50
+1
+LIN-STK
+Linearity Stock
+50.2 mg Losartan Potassium 12.6 mg Hydrochlorothiazide
+50
+Losartan Potassium: 1000 Hydrochlorothiazide: 250
+1
+System Suitability
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+STD-STK-1
+Standard Stock 1
+50 mg Losartan Potassium 12.5 mg Hydrochlorothiazide
+50
+Losartan Potassium: 996 Hydrochlorothiazide: 248
+1
+STD-1
+Standard Solution 1
+STD-STK-1 5 mL
+50
+Losartan Potassium: 99.6 Hydrochlorothiazide: 24.8
+1
+STD-STK-2
+Standard Stock 2
+50 mg Losartan Potassium 12.5 mg Hydrochlorothiazide
+50
+Losartan Potassium: 996 Hydrochlorothiazide: 248
+1
+STD-2
+Standard Solution 2
+STD-STK-2 5 mL
+50
+Losartan Potassium: 99.6 Hydrochlorothiazide: 24.8
+1
+Specificity
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+PLACEBO
+Placebo Blank (100/25 mg)
+Placebo 275 mg
+100
+â€”
+1
+IMP-1
+Losartan related impurity Specificity (1%)
+IMP-STK-1 5 mL
+100
+1 (as injected)
+1
+IMP-2
+Chlorothiazide (HCTZ Imp A) Specificity (1%)
+IMP-STK-2 5 mL
+100
+0.25 (as injected)
+1
+SPEC-SPK
+Spiked Sample (1%)
+Sample 400 mg IMP-STK-1 5 mL IMP-STK-2 5 mL
+100
+â€”
+1
+Linearity
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+LIN-1
+Linearity Level 1 (50%)
+LIN-STK 5 mL
+100
+Losartan Potassium: 50 Hydrochlorothiazide: 12.5
+1
+LIN-2
+Linearity Level 2 (80%)
+LIN-STK 4 mL
+50
+Losartan Potassium: 80 Hydrochlorothiazide: 20
+1
+LIN-3
+Linearity Level 3 (90%)
+LIN-STK 9 mL
+100
+Losartan Potassium: 90 Hydrochlorothiazide: 22.5
+1
+LIN-4
+Linearity Level 4 (100%)
+LIN-STK 5 mL
+50
+Losartan Potassium: 100 Hydrochlorothiazide: 25
+1
+LIN-5
+Linearity Level 5 (110%)
+LIN-STK 5.5 mL
+50
+Losartan Potassium: 110 Hydrochlorothiazide: 27.5
+1
+LIN-6
+Linearity Level 6 (120%)
+LIN-STK 6 mL
+50
+Losartan Potassium: 120 Hydrochlorothiazide: 30
+1
+LIN-7
+Linearity Level 7 (150%)
+LIN-STK 3 mL
+20
+Losartan Potassium: 150 Hydrochlorothiazide: 37.5
+1
+Method Precision
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+MP-1
+Method Precision â€” 50/12.5 mg (6 preps)
+Sample 400 mg
+100
+â€”
+6
+MP-2
+Method Precision â€” 100/25 mg (6 preps)
+Sample 400 mg
+100
+â€”
+6
+Intermediate Precision
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+IP
+Intermediate Precision â€” 100/25 mg (6 preps)
+Sample 400 mg
+100
+â€”
+6
+Accuracy
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+ACC-1
+Accuracy 50% (3 preps)
+Placebo 275 mg 50.2 mg Losartan Potassium 12.6 mg Hydrochlorothiazide
+100
+Losartan Potassium: 50 Hydrochlorothiazide: 12.5 (as injected)
+3
+ACC-2
+Accuracy 100% (3 preps)
+Placebo 275 mg 100.4 mg Losartan Potassium 25.2 mg Hydrochlorothiazide
+100
+Losartan Potassium: 100 Hydrochlorothiazide: 25 (as injected)
+3
+ACC-3
+Accuracy 150% (3 preps)
+Placebo 275 mg 150.6 mg Losartan Potassium 37.8 mg Hydrochlorothiazide
+100
+Losartan Potassium: 150 Hydrochlorothiazide: 37.5 (as injected)
+3
+Range
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+RNG-50
+Range 50% (6 preps)
+Placebo 275 mg 50.2 mg Losartan Potassium 12.6 mg Hydrochlorothiazide
+100
+â€”
+6
+RNG-150
+Range 150% (6 preps)
+Placebo 275 mg 150.6 mg Losartan Potassium 37.8 mg Hydrochlorothiazide
+100
+â€”
+6
+Robustness
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+ROB
+Robustness (6 preps)
+Sample 400 mg
+100
+â€”
+6
+Filter Study
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+FILT
+Filter Study (3 filters + centrifuged)
+Sample 400 mg
+100
+â€”
+4
+Solution Stability
+Code
+Solution
+Take / weigh
+Flask (mL)
+Approx. conc. (Âµg/mL)
+Preps
+STAB
+Solution Stability Sample
+Sample 400 mg
+100
+â€”
+1
+6.0 Step-by-Step Preparation
+IMP-STK-1
+Losartan related impurity Stock
+1.
+Weigh 4 mg Standard standard into a 20 mL flask.
+2.
+Dissolve in diluent, make up to 20 mL with diluent and mix.
+3.
+Approximate concentration: 200 Âµg/mL.
+IMP-STK-2
+Chlorothiazide (HCTZ Imp A) Stock
+1.
+Weigh 2.5 mg Standard standard into a 50 mL flask.
+2.
+Dissolve in diluent, make up to 50 mL with diluent and mix.
+3.
+Approximate concentration: 50 Âµg/mL.
+LIN-STK
+Linearity Stock
+1.
+Weigh 50.2 mg Losartan Potassium standard into a 50 mL flask.
+2.
+Weigh 12.6 mg Hydrochlorothiazide standard into the same flask.
+3.
+Dissolve in diluent, make up to 50 mL with diluent and mix.
+4.
+Approximate concentration: Losartan Potassium: 1000, Hydrochlorothiazide: 250 Âµg/mL.
+STD-STK-1
+Standard Stock 1
+1.
+Weigh 50 mg Losartan Potassium standard into a 50 mL flask.
+2.
+Weigh 12.5 mg Hydrochlorothiazide standard into the same flask.
+3.
+Dissolve in diluent, make up to 50 mL with diluent and mix.
+4.
+Approximate concentration: Losartan Potassium: 996, Hydrochlorothiazide: 248 Âµg/mL.
+STD-1
+Standard Solution 1
+1.
+Pipette 5 mL of Standard Stock 1 (STD-STK-1) into a 50 mL flask.
+2.
+Make up to 50 mL with diluent and mix.
+3.
+Note: Kept and re-injected for Solution Stability evaluation.
+4.
+Approximate concentration: Losartan Potassium: 99.6, Hydrochlorothiazide: 24.8 Âµg/mL.
+STD-STK-2
+Standard Stock 2
+1.
+Weigh 50 mg Losartan Potassium standard into a 50 mL flask.
+2.
+Weigh 12.5 mg Hydrochlorothiazide standard into the same flask.
+3.
+Dissolve in diluent, make up to 50 mL with diluent and mix.
+4.
+Approximate concentration: Losartan Potassium: 996, Hydrochlorothiazide: 248 Âµg/mL.
+STD-2
+Standard Solution 2
+1.
+Pipette 5 mL of Standard Stock 2 (STD-STK-2) into a 50 mL flask.
+2.
+Make up to 50 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 99.6, Hydrochlorothiazide: 24.8 Âµg/mL.
+PLACEBO
+Placebo Blank (100/25 mg)
+1.
+Weigh placebo 275 mg into a 100 mL flask.
+2.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+IMP-1
+Losartan related impurity Specificity (1%)
+1.
+Pipette 5 mL of Losartan related impurity Stock (IMP-STK-1) into a 100 mL flask.
+2.
+Make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Approximate concentration: 1, (as injected) Âµg/mL.
+IMP-2
+Chlorothiazide (HCTZ Imp A) Specificity (1%)
+1.
+Pipette 5 mL of Chlorothiazide (HCTZ Imp A) Stock (IMP-STK-2) into a 100 mL flask.
+2.
+Make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Approximate concentration: 0.25, (as injected) Âµg/mL.
+SPEC-SPK
+Spiked Sample (1%)
+1.
+Weigh sample powder 400 mg (â‰¡ 100 mg API) into a 100 mL flask.
+2.
+Pipette into the same flask:
+3.
+Losartan related impurity Stock (IMP-STK-1) â€” 5 mL
+4.
+Chlorothiazide (HCTZ Imp A) Stock (IMP-STK-2) â€” 5 mL
+5.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+6.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+LIN-1
+Linearity Level 1 (50%)
+1.
+Pipette 5 mL of Linearity Stock (LIN-STK) into a 100 mL flask.
+2.
+Make up to 100 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 50, Hydrochlorothiazide: 12.5 Âµg/mL.
+LIN-2
+Linearity Level 2 (80%)
+1.
+Pipette 4 mL of Linearity Stock (LIN-STK) into a 50 mL flask.
+2.
+Make up to 50 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 80, Hydrochlorothiazide: 20 Âµg/mL.
+LIN-3
+Linearity Level 3 (90%)
+1.
+Pipette 9 mL of Linearity Stock (LIN-STK) into a 100 mL flask.
+2.
+Make up to 100 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 90, Hydrochlorothiazide: 22.5 Âµg/mL.
+LIN-4
+Linearity Level 4 (100%)
+1.
+Pipette 5 mL of Linearity Stock (LIN-STK) into a 50 mL flask.
+2.
+Make up to 50 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 100, Hydrochlorothiazide: 25 Âµg/mL.
+LIN-5
+Linearity Level 5 (110%)
+1.
+Pipette 5.5 mL of Linearity Stock (LIN-STK) into a 50 mL flask.
+2.
+Make up to 50 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 110, Hydrochlorothiazide: 27.5 Âµg/mL.
+LIN-6
+Linearity Level 6 (120%)
+1.
+Pipette 6 mL of Linearity Stock (LIN-STK) into a 50 mL flask.
+2.
+Make up to 50 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 120, Hydrochlorothiazide: 30 Âµg/mL.
+LIN-7
+Linearity Level 7 (150%)
+1.
+Pipette 3 mL of Linearity Stock (LIN-STK) into a 20 mL flask.
+2.
+Make up to 20 mL with diluent and mix.
+3.
+Approximate concentration: Losartan Potassium: 150, Hydrochlorothiazide: 37.5 Âµg/mL.
+MP-1
+Method Precision â€” 50/12.5 mg (6 preps)
+Ã—6
+1.
+Weigh sample powder 400 mg (â‰¡ 100 mg API) into a 100 mL flask.
+2.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Prepare 6 separate flasks.
+MP-2
+Method Precision â€” 100/25 mg (6 preps)
+Ã—6
+1.
+Weigh sample powder 400 mg (â‰¡ 100 mg API) into a 100 mL flask.
+2.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Prepare 6 separate flasks.
+IP
+Intermediate Precision â€” 100/25 mg (6 preps)
+Ã—6
+1.
+Weigh sample powder 400 mg (â‰¡ 100 mg API) into a 100 mL flask.
+2.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Prepare 6 separate flasks.
+ACC-1
+Accuracy 50% (3 preps)
+Ã—3
+1.
+Weigh placebo 275 mg into a 100 mL flask.
+2.
+Weigh 50.2 mg Losartan Potassium standard into the same flask.
+3.
+Weigh 12.6 mg Hydrochlorothiazide standard into the same flask.
+4.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+5.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+6.
+Prepare 3 separate flasks.
+7.
+Approximate concentration: Losartan Potassium: 50, Hydrochlorothiazide: 12.5, (as injected) Âµg/mL.
+ACC-2
+Accuracy 100% (3 preps)
+Ã—3
+1.
+Weigh placebo 275 mg into a 100 mL flask.
+2.
+Weigh 100.4 mg Losartan Potassium standard into the same flask.
+3.
+Weigh 25.2 mg Hydrochlorothiazide standard into the same flask.
+4.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+5.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+6.
+Prepare 3 separate flasks.
+7.
+Approximate concentration: Losartan Potassium: 100, Hydrochlorothiazide: 25, (as injected) Âµg/mL.
+ACC-3
+Accuracy 150% (3 preps)
+Ã—3
+1.
+Weigh placebo 275 mg into a 100 mL flask.
+2.
+Weigh 150.6 mg Losartan Potassium standard into the same flask.
+3.
+Weigh 37.8 mg Hydrochlorothiazide standard into the same flask.
+4.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+5.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+6.
+Prepare 3 separate flasks.
+7.
+Approximate concentration: Losartan Potassium: 150, Hydrochlorothiazide: 37.5, (as injected) Âµg/mL.
+RNG-50
+Range 50% (6 preps)
+Ã—6
+1.
+Weigh placebo 275 mg into a 100 mL flask.
+2.
+Weigh 50.2 mg Losartan Potassium standard into the same flask.
+3.
+Weigh 12.6 mg Hydrochlorothiazide standard into the same flask.
+4.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+5.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+6.
+Prepare 6 separate flasks.
+RNG-150
+Range 150% (6 preps)
+Ã—6
+1.
+Weigh placebo 275 mg into a 100 mL flask.
+2.
+Weigh 150.6 mg Losartan Potassium standard into the same flask.
+3.
+Weigh 37.8 mg Hydrochlorothiazide standard into the same flask.
+4.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+5.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+6.
+Prepare 6 separate flasks.
+ROB
+Robustness (6 preps)
+Ã—6
+1.
+Weigh sample powder 400 mg (â‰¡ 100 mg API) into a 100 mL flask.
+2.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Note: 6 chromatographic conditions Ã— 1 prep(s)
+5.
+Prepare 6 separate flasks.
+FILT
+Filter Study (3 filters + centrifuged)
+Ã—4
+1.
+Weigh sample powder 400 mg (â‰¡ 100 mg API) into a 100 mL flask.
+2.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Note: Test solution filtered through 3 membrane types + centrifuged un-filtered control
+5.
+Prepare 4 separate flasks.
+STAB
+Solution Stability Sample
+1.
+Weigh sample powder 400 mg (â‰¡ 100 mg API) into a 100 mL flask.
+2.
+Dissolve in diluent, make up to 100 mL with diluent and mix.
+3.
+Then dilute as the test preparation: 5 mL â†’ 50 mL.
+4.
+Note: Stored at bench / autosampler and injected at 0h, 6h, 12h, 24h, 48h
+7.0 Volume Sufficiency of Stocks
+Stock / solution
+Prepared (mL)
+Required (mL)
+Uses
+Status
+Standard Stock 1
+50
+5
+1
+OK
+Standard Stock 2
+50
+5
+1
+OK
+Losartan related impurity Stock
+20
+10
+2
+OK
+Chlorothiazide (HCTZ Imp A) Stock
+50
+10
+2
+OK
+Linearity Stock
+50
+37.5
+7
+OK
+8.0 Approval
+Prepared by
+Reviewed by
+Approved by
+Sign: Date:
+Sign: Date:
+Sign: Date:

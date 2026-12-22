@@ -1,0 +1,1706 @@
+{
+ "u": "https://api.labquants.com/v1/assay/design",
+ "req": {
+  "productName": "Losartan Potassium + Hydrochlorothiazide Tablets",
+  "protocolNo": "VAL-ASSAY-2026-001",
+  "actives": [
+   {
+    "id": "a1",
+    "name": "Losartan Potassium",
+    "potencyPct": 99.6,
+    "convFactor": 1
+   },
+   {
+    "id": "a2",
+    "name": "Hydrochlorothiazide",
+    "potencyPct": 99.2,
+    "convFactor": 1
+   }
+  ],
+  "strengths": [
+   {
+    "id": "s1",
+    "name": "50/12.5 mg",
+    "avgWeightMg": 200,
+    "placeboWeightMg": null,
+    "labelClaims": {
+     "a1": 50,
+     "a2": 12.5
+    },
+    "cuFlaskMl": null,
+    "cuDilAliquot": null,
+    "cuDilFlask": null
+   },
+   {
+    "id": "s2",
+    "name": "100/25 mg",
+    "avgWeightMg": 400,
+    "placeboWeightMg": null,
+    "labelClaims": {
+     "a1": 100,
+     "a2": 25
+    },
+    "cuFlaskMl": null,
+    "cuDilAliquot": null,
+    "cuDilFlask": null
+   }
+  ],
+  "valStrengthId": "s2",
+  "testRefActiveId": "a1",
+  "testEquivMg": 100,
+  "testFlaskMl": 100,
+  "testDilutions": [
+   {
+    "aliquotMl": 5,
+    "toVolumeMl": 50
+   }
+  ],
+  "stdWeights": {
+   "a1": 50,
+   "a2": 12.5
+  },
+  "stdFlaskMl": 50,
+  "stdDilutions": [
+   {
+    "aliquotMl": 5,
+    "toVolumeMl": 50
+   }
+  ],
+  "impurities": [
+   {
+    "id": "i1",
+    "name": "Losartan related impurity",
+    "ofActiveId": "a1",
+    "potencyPct": 100,
+    "convFactor": 1
+   },
+   {
+    "id": "i2",
+    "name": "Chlorothiazide (HCTZ Imp A)",
+    "ofActiveId": "a2",
+    "potencyPct": 100,
+    "convFactor": 1
+   }
+  ],
+  "params": {
+   "sstOn": true,
+   "sstCount": 2,
+   "specOn": true,
+   "specSpikePct": 1,
+   "specIndiv": true,
+   "specPlacebo": true,
+   "linOn": true,
+   "linLevels": [
+    50,
+    80,
+    90,
+    100,
+    110,
+    120,
+    150
+   ],
+   "linSource": "stock",
+   "mpOn": true,
+   "mpCount": 6,
+   "mpPerStrength": true,
+   "ipOn": true,
+   "ipCount": 6,
+   "ipPerStrength": false,
+   "accOn": true,
+   "accLevels": [
+    50,
+    100,
+    150
+   ],
+   "accReps": 3,
+   "accMode": "weigh",
+   "accPerStrengthCorners": false,
+   "applyPotency": true,
+   "rangeOn": true,
+   "rangeCount": 6,
+   "robOn": true,
+   "robConditions": 6,
+   "robReps": 1,
+   "filtOn": true,
+   "filtFilters": 3,
+   "stabOn": true,
+   "cuOn": false,
+   "cuUnits": 10,
+   "cuFlaskMl": 100,
+   "cuDilAliquot": 5,
+   "cuDilFlask": 50,
+   "productType": "Formulation"
+  },
+  "glassware": {
+   "pipettes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "flasks": [
+    10,
+    20,
+    25,
+    50,
+    100,
+    200,
+    250,
+    500,
+    1000
+   ],
+   "maxFlaskMl": 100,
+   "allowGrad": true,
+   "gradMaxMl": 10,
+   "tolPct": 2,
+   "apiMinMg": 10,
+   "apiMaxMg": 250,
+   "impMinMg": 2.5,
+   "impMaxMg": 25,
+   "balanceMinMg": null,
+   "minPipetteMl": null
+  }
+ },
+ "res": {
+  "ok": true,
+  "result": {
+   "solutions": [
+    {
+     "id": "raw_STD-1",
+     "code": "STD-STK-1",
+     "name": "Standard Stock 1",
+     "group": "sst",
+     "role": "stdStock",
+     "order": 1,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 50,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 12.5,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 996,
+      "a2": 248
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "std_sol_1",
+     "code": "STD-1",
+     "name": "Standard Solution 1",
+     "group": "sst",
+     "role": "std",
+     "order": 2,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": "raw_STD-1",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 99.60000000000001,
+      "a2": 24.8
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": "Kept and re-injected for Solution Stability evaluation."
+    },
+    {
+     "id": "raw_STD-2",
+     "code": "STD-STK-2",
+     "name": "Standard Stock 2",
+     "group": "sst",
+     "role": "stdStock",
+     "order": 3,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 50,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 12.5,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 996,
+      "a2": 248
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "std_sol_2",
+     "code": "STD-2",
+     "name": "Standard Solution 2",
+     "group": "sst",
+     "role": "std",
+     "order": 4,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": "raw_STD-2",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 99.60000000000001,
+      "a2": 24.8
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "spec_placebo",
+     "code": "PLACEBO",
+     "name": "Placebo Blank (100/25 mg)",
+     "group": "spec",
+     "role": "placebo",
+     "order": 5,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "placebo",
+       "strengthId": "s2",
+       "matrixMg": 275,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {},
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "raw_IMP-1",
+     "code": "IMP-STK-1",
+     "name": "Losartan related impurity Stock",
+     "group": "stock",
+     "role": "impStock",
+     "order": 6,
+     "finalVolumeMl": 20,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "i1",
+       "weighMg": 4,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "i1": 200
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "spec_indiv_1",
+     "code": "IMP-1",
+     "name": "Losartan related impurity Specificity (1%)",
+     "group": "spec",
+     "role": "indiv",
+     "order": 7,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": "raw_IMP-1",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "i1": 10
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "raw_IMP-2",
+     "code": "IMP-STK-2",
+     "name": "Chlorothiazide (HCTZ Imp A) Stock",
+     "group": "stock",
+     "role": "impStock",
+     "order": 8,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "i2",
+       "weighMg": 2.5,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "i2": 50
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "spec_indiv_2",
+     "code": "IMP-2",
+     "name": "Chlorothiazide (HCTZ Imp A) Specificity (1%)",
+     "group": "spec",
+     "role": "indiv",
+     "order": 9,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": "raw_IMP-2",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "i2": 2.5
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "spec_spiked",
+     "code": "SPEC-SPK",
+     "name": "Spiked Sample (1%)",
+     "group": "spec",
+     "role": "spiked",
+     "order": 10,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "sample",
+       "strengthId": "s2",
+       "matrixMg": 400,
+       "eqMg": 100,
+       "units": null
+      },
+      {
+       "src": "raw_IMP-1",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": "raw_IMP-2",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {},
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "raw_LS-1",
+     "code": "LIN-STK",
+     "name": "Linearity Stock",
+     "group": "stock",
+     "role": "linStock",
+     "order": 11,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 50.2,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 12.6,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 999.984,
+      "a2": 249.984
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "lin_lvl_1",
+     "code": "LIN-1",
+     "name": "Linearity Level 1 (50%)",
+     "group": "lin",
+     "role": "lin",
+     "order": 12,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": "raw_LS-1",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 49.9992,
+      "a2": 12.499200000000002
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "lin_lvl_2",
+     "code": "LIN-2",
+     "name": "Linearity Level 2 (80%)",
+     "group": "lin",
+     "role": "lin",
+     "order": 13,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": "raw_LS-1",
+       "vol": 4,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 79.99872,
+      "a2": 19.998720000000002
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "lin_lvl_3",
+     "code": "LIN-3",
+     "name": "Linearity Level 3 (90%)",
+     "group": "lin",
+     "role": "lin",
+     "order": 14,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": "raw_LS-1",
+       "vol": 9,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 89.99856,
+      "a2": 22.49856
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "lin_lvl_4",
+     "code": "LIN-4",
+     "name": "Linearity Level 4 (100%)",
+     "group": "lin",
+     "role": "lin",
+     "order": 15,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": "raw_LS-1",
+       "vol": 5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 99.9984,
+      "a2": 24.998400000000004
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "lin_lvl_5",
+     "code": "LIN-5",
+     "name": "Linearity Level 5 (110%)",
+     "group": "lin",
+     "role": "lin",
+     "order": 16,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": "raw_LS-1",
+       "vol": 5.5,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 109.99824000000001,
+      "a2": 27.498240000000003
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "lin_lvl_6",
+     "code": "LIN-6",
+     "name": "Linearity Level 6 (120%)",
+     "group": "lin",
+     "role": "lin",
+     "order": 17,
+     "finalVolumeMl": 50,
+     "components": [
+      {
+       "src": "raw_LS-1",
+       "vol": 6,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 119.99808,
+      "a2": 29.99808
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "lin_lvl_7",
+     "code": "LIN-7",
+     "name": "Linearity Level 7 (150%)",
+     "group": "lin",
+     "role": "lin",
+     "order": 18,
+     "finalVolumeMl": 20,
+     "components": [
+      {
+       "src": "raw_LS-1",
+       "vol": 3,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 149.9976,
+      "a2": 37.4976
+     },
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": false,
+     "prepNote": ""
+    },
+    {
+     "id": "mp_s1",
+     "code": "MP-1",
+     "name": "Method Precision \u2014 50/12.5 mg (6 preps)",
+     "group": "mp",
+     "role": "mp",
+     "order": 19,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "sample",
+       "strengthId": "s1",
+       "matrixMg": 400,
+       "eqMg": 100,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 1000,
+      "a2": 250
+     },
+     "reps": 6,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "mp_s2",
+     "code": "MP-2",
+     "name": "Method Precision \u2014 100/25 mg (6 preps)",
+     "group": "mp",
+     "role": "mp",
+     "order": 20,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "sample",
+       "strengthId": "s2",
+       "matrixMg": 400,
+       "eqMg": 100,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 1000,
+      "a2": 250
+     },
+     "reps": 6,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "ip_s2",
+     "code": "IP",
+     "name": "Intermediate Precision \u2014 100/25 mg (6 preps)",
+     "group": "ip",
+     "role": "ip",
+     "order": 21,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "sample",
+       "strengthId": "s2",
+       "matrixMg": 400,
+       "eqMg": 100,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 1000,
+      "a2": 250
+     },
+     "reps": 6,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "acc_lvl_1",
+     "code": "ACC-1",
+     "name": "Accuracy 50% (3 preps)",
+     "group": "acc",
+     "role": "acc",
+     "order": 22,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "placebo",
+       "strengthId": "s2",
+       "matrixMg": 275,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 50.200803212851405,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 12.600806451612904,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 500,
+      "a2": 125
+     },
+     "reps": 3,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "acc_lvl_2",
+     "code": "ACC-2",
+     "name": "Accuracy 100% (3 preps)",
+     "group": "acc",
+     "role": "acc",
+     "order": 23,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "placebo",
+       "strengthId": "s2",
+       "matrixMg": 275,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 100.40160642570281,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 25.201612903225808,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 1000,
+      "a2": 250
+     },
+     "reps": 3,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "acc_lvl_3",
+     "code": "ACC-3",
+     "name": "Accuracy 150% (3 preps)",
+     "group": "acc",
+     "role": "acc",
+     "order": 24,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "placebo",
+       "strengthId": "s2",
+       "matrixMg": 275,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 150.6024096385542,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 37.80241935483871,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {
+      "a1": 1500,
+      "a2": 375
+     },
+     "reps": 3,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "range_50",
+     "code": "RNG-50",
+     "name": "Range 50% (6 preps)",
+     "group": "range",
+     "role": "range",
+     "order": 25,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "placebo",
+       "strengthId": "s2",
+       "matrixMg": 275,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 50.200803212851405,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 12.600806451612904,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {},
+     "reps": 6,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "range_150",
+     "code": "RNG-150",
+     "name": "Range 150% (6 preps)",
+     "group": "range",
+     "role": "range",
+     "order": 26,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "placebo",
+       "strengthId": "s2",
+       "matrixMg": 275,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a1",
+       "weighMg": 150.6024096385542,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      },
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": "a2",
+       "weighMg": 37.80241935483871,
+       "matrix": null,
+       "strengthId": null,
+       "matrixMg": null,
+       "eqMg": null,
+       "units": null
+      }
+     ],
+     "targets": {},
+     "reps": 6,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": ""
+    },
+    {
+     "id": "rob_test",
+     "code": "ROB",
+     "name": "Robustness (6 preps)",
+     "group": "rob",
+     "role": "rob",
+     "order": 27,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "sample",
+       "strengthId": "s2",
+       "matrixMg": 400,
+       "eqMg": 100,
+       "units": null
+      }
+     ],
+     "targets": {},
+     "reps": 6,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": "6 chromatographic conditions \u00d7 1 prep(s)"
+    },
+    {
+     "id": "filt_test",
+     "code": "FILT",
+     "name": "Filter Study (3 filters + centrifuged)",
+     "group": "filt",
+     "role": "filt",
+     "order": 28,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "sample",
+       "strengthId": "s2",
+       "matrixMg": 400,
+       "eqMg": 100,
+       "units": null
+      }
+     ],
+     "targets": {},
+     "reps": 4,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": "Test solution filtered through 3 membrane types + centrifuged un-filtered control"
+    },
+    {
+     "id": "stab_test",
+     "code": "STAB",
+     "name": "Solution Stability Sample",
+     "group": "stab",
+     "role": "stab",
+     "order": 29,
+     "finalVolumeMl": 100,
+     "components": [
+      {
+       "src": null,
+       "vol": null,
+       "weighAnalyte": null,
+       "weighMg": null,
+       "matrix": "sample",
+       "strengthId": "s2",
+       "matrixMg": 400,
+       "eqMg": 100,
+       "units": null
+      }
+     ],
+     "targets": {},
+     "reps": 1,
+     "makeTimes": 1,
+     "thenDilute": true,
+     "prepNote": "Stored at bench / autosampler and injected at 0h, 6h, 12h, 24h, 48h"
+    }
+   ],
+   "benchInstructions": [
+    {
+     "code": "STD-STK-1",
+     "solutionName": "Standard Stock 1",
+     "group": "sst",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Accurately weigh 50.0 mg of Losartan Potassium standard into a 50 mL flask.",
+      "Accurately weigh 12.5 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 996.000 \u00b5g/mL | Hydrochlorothiazide: 248.000 \u00b5g/mL"
+    },
+    {
+     "code": "STD-1",
+     "solutionName": "Standard Solution 1",
+     "group": "sst",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Pipette 5.0 mL of Standard Stock 1 (STD-STK-1) into a 50 mL flask.",
+      "Make up to 50 mL with diluent and mix.",
+      "Note: Kept and re-injected for Solution Stability evaluation."
+     ],
+     "resultingSummary": "Losartan Potassium: 99.600 \u00b5g/mL | Hydrochlorothiazide: 24.800 \u00b5g/mL"
+    },
+    {
+     "code": "STD-STK-2",
+     "solutionName": "Standard Stock 2",
+     "group": "sst",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Accurately weigh 50.0 mg of Losartan Potassium standard into a 50 mL flask.",
+      "Accurately weigh 12.5 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 996.000 \u00b5g/mL | Hydrochlorothiazide: 248.000 \u00b5g/mL"
+    },
+    {
+     "code": "STD-2",
+     "solutionName": "Standard Solution 2",
+     "group": "sst",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Pipette 5.0 mL of Standard Stock 2 (STD-STK-2) into a 50 mL flask.",
+      "Make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 99.600 \u00b5g/mL | Hydrochlorothiazide: 24.800 \u00b5g/mL"
+    },
+    {
+     "code": "PLACEBO",
+     "solutionName": "Placebo Blank (100/25 mg)",
+     "group": "spec",
+     "flaskMl": 100,
+     "reps": 1,
+     "steps": [
+      "Weigh 275.0 mg of placebo powder into a 100 mL flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": ""
+    },
+    {
+     "code": "IMP-STK-1",
+     "solutionName": "Losartan related impurity Stock",
+     "group": "stock",
+     "flaskMl": 20,
+     "reps": 1,
+     "steps": [
+      "Accurately weigh 4.0 mg of Standard standard into a 20 mL flask.",
+      "Dissolve in diluent, make up to 20 mL with diluent and mix."
+     ],
+     "resultingSummary": "i1: 200.000 \u00b5g/mL"
+    },
+    {
+     "code": "IMP-1",
+     "solutionName": "Losartan related impurity Specificity (1%)",
+     "group": "spec",
+     "flaskMl": 100,
+     "reps": 1,
+     "steps": [
+      "Pipette 5.0 mL of Losartan related impurity Stock (IMP-STK-1) into a 100 mL flask.",
+      "Make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "i1: 10.000 \u00b5g/mL"
+    },
+    {
+     "code": "IMP-STK-2",
+     "solutionName": "Chlorothiazide (HCTZ Imp A) Stock",
+     "group": "stock",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Accurately weigh 2.5 mg of Standard standard into a 50 mL flask.",
+      "Dissolve in diluent, make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "i2: 50.000 \u00b5g/mL"
+    },
+    {
+     "code": "IMP-2",
+     "solutionName": "Chlorothiazide (HCTZ Imp A) Specificity (1%)",
+     "group": "spec",
+     "flaskMl": 100,
+     "reps": 1,
+     "steps": [
+      "Pipette 5.0 mL of Chlorothiazide (HCTZ Imp A) Stock (IMP-STK-2) into a 100 mL flask.",
+      "Make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "i2: 2.500 \u00b5g/mL"
+    },
+    {
+     "code": "SPEC-SPK",
+     "solutionName": "Spiked Sample (1%)",
+     "group": "spec",
+     "flaskMl": 100,
+     "reps": 1,
+     "steps": [
+      "Weigh sample powder 400.0 mg (\u2261 100.0 mg API) into a 100 mL flask.",
+      "Pipette 5.0 mL of Losartan related impurity Stock (IMP-STK-1) into the same flask.",
+      "Pipette 5.0 mL of Chlorothiazide (HCTZ Imp A) Stock (IMP-STK-2) into the same flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": ""
+    },
+    {
+     "code": "LIN-STK",
+     "solutionName": "Linearity Stock",
+     "group": "stock",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Accurately weigh 50.2 mg of Losartan Potassium standard into a 50 mL flask.",
+      "Accurately weigh 12.6 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 999.984 \u00b5g/mL | Hydrochlorothiazide: 249.984 \u00b5g/mL"
+    },
+    {
+     "code": "LIN-1",
+     "solutionName": "Linearity Level 1 (50%)",
+     "group": "lin",
+     "flaskMl": 100,
+     "reps": 1,
+     "steps": [
+      "Pipette 5.0 mL of Linearity Stock (LIN-STK) into a 100 mL flask.",
+      "Make up to 100 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 49.999 \u00b5g/mL | Hydrochlorothiazide: 12.499 \u00b5g/mL"
+    },
+    {
+     "code": "LIN-2",
+     "solutionName": "Linearity Level 2 (80%)",
+     "group": "lin",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Pipette 4.0 mL of Linearity Stock (LIN-STK) into a 50 mL flask.",
+      "Make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 79.999 \u00b5g/mL | Hydrochlorothiazide: 19.999 \u00b5g/mL"
+    },
+    {
+     "code": "LIN-3",
+     "solutionName": "Linearity Level 3 (90%)",
+     "group": "lin",
+     "flaskMl": 100,
+     "reps": 1,
+     "steps": [
+      "Pipette 9.0 mL of Linearity Stock (LIN-STK) into a 100 mL flask.",
+      "Make up to 100 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 89.999 \u00b5g/mL | Hydrochlorothiazide: 22.499 \u00b5g/mL"
+    },
+    {
+     "code": "LIN-4",
+     "solutionName": "Linearity Level 4 (100%)",
+     "group": "lin",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Pipette 5.0 mL of Linearity Stock (LIN-STK) into a 50 mL flask.",
+      "Make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 99.998 \u00b5g/mL | Hydrochlorothiazide: 24.998 \u00b5g/mL"
+    },
+    {
+     "code": "LIN-5",
+     "solutionName": "Linearity Level 5 (110%)",
+     "group": "lin",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Pipette 5.5 mL of Linearity Stock (LIN-STK) into a 50 mL flask.",
+      "Make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 109.998 \u00b5g/mL | Hydrochlorothiazide: 27.498 \u00b5g/mL"
+    },
+    {
+     "code": "LIN-6",
+     "solutionName": "Linearity Level 6 (120%)",
+     "group": "lin",
+     "flaskMl": 50,
+     "reps": 1,
+     "steps": [
+      "Pipette 6.0 mL of Linearity Stock (LIN-STK) into a 50 mL flask.",
+      "Make up to 50 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 119.998 \u00b5g/mL | Hydrochlorothiazide: 29.998 \u00b5g/mL"
+    },
+    {
+     "code": "LIN-7",
+     "solutionName": "Linearity Level 7 (150%)",
+     "group": "lin",
+     "flaskMl": 20,
+     "reps": 1,
+     "steps": [
+      "Pipette 3.0 mL of Linearity Stock (LIN-STK) into a 20 mL flask.",
+      "Make up to 20 mL with diluent and mix."
+     ],
+     "resultingSummary": "Losartan Potassium: 149.998 \u00b5g/mL | Hydrochlorothiazide: 37.498 \u00b5g/mL"
+    },
+    {
+     "code": "MP-1",
+     "solutionName": "Method Precision \u2014 50/12.5 mg (6 preps)",
+     "group": "mp",
+     "flaskMl": 100,
+     "reps": 6,
+     "steps": [
+      "Weigh sample powder 400.0 mg (\u2261 100.0 mg API) into a 100 mL flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "Losartan Potassium: 1000.000 \u00b5g/mL | Hydrochlorothiazide: 250.000 \u00b5g/mL"
+    },
+    {
+     "code": "MP-2",
+     "solutionName": "Method Precision \u2014 100/25 mg (6 preps)",
+     "group": "mp",
+     "flaskMl": 100,
+     "reps": 6,
+     "steps": [
+      "Weigh sample powder 400.0 mg (\u2261 100.0 mg API) into a 100 mL flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "Losartan Potassium: 1000.000 \u00b5g/mL | Hydrochlorothiazide: 250.000 \u00b5g/mL"
+    },
+    {
+     "code": "IP",
+     "solutionName": "Intermediate Precision \u2014 100/25 mg (6 preps)",
+     "group": "ip",
+     "flaskMl": 100,
+     "reps": 6,
+     "steps": [
+      "Weigh sample powder 400.0 mg (\u2261 100.0 mg API) into a 100 mL flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "Losartan Potassium: 1000.000 \u00b5g/mL | Hydrochlorothiazide: 250.000 \u00b5g/mL"
+    },
+    {
+     "code": "ACC-1",
+     "solutionName": "Accuracy 50% (3 preps)",
+     "group": "acc",
+     "flaskMl": 100,
+     "reps": 3,
+     "steps": [
+      "Weigh 275.0 mg of placebo powder into a 100 mL flask.",
+      "Accurately weigh 50.2 mg of Losartan Potassium standard into the same flask.",
+      "Accurately weigh 12.6 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "Losartan Potassium: 500.000 \u00b5g/mL | Hydrochlorothiazide: 125.000 \u00b5g/mL"
+    },
+    {
+     "code": "ACC-2",
+     "solutionName": "Accuracy 100% (3 preps)",
+     "group": "acc",
+     "flaskMl": 100,
+     "reps": 3,
+     "steps": [
+      "Weigh 275.0 mg of placebo powder into a 100 mL flask.",
+      "Accurately weigh 100.4 mg of Losartan Potassium standard into the same flask.",
+      "Accurately weigh 25.2 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "Losartan Potassium: 1000.000 \u00b5g/mL | Hydrochlorothiazide: 250.000 \u00b5g/mL"
+    },
+    {
+     "code": "ACC-3",
+     "solutionName": "Accuracy 150% (3 preps)",
+     "group": "acc",
+     "flaskMl": 100,
+     "reps": 3,
+     "steps": [
+      "Weigh 275.0 mg of placebo powder into a 100 mL flask.",
+      "Accurately weigh 150.6 mg of Losartan Potassium standard into the same flask.",
+      "Accurately weigh 37.8 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": "Losartan Potassium: 1500.000 \u00b5g/mL | Hydrochlorothiazide: 375.000 \u00b5g/mL"
+    },
+    {
+     "code": "RNG-50",
+     "solutionName": "Range 50% (6 preps)",
+     "group": "range",
+     "flaskMl": 100,
+     "reps": 6,
+     "steps": [
+      "Weigh 275.0 mg of placebo powder into a 100 mL flask.",
+      "Accurately weigh 50.2 mg of Losartan Potassium standard into the same flask.",
+      "Accurately weigh 12.6 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": ""
+    },
+    {
+     "code": "RNG-150",
+     "solutionName": "Range 150% (6 preps)",
+     "group": "range",
+     "flaskMl": 100,
+     "reps": 6,
+     "steps": [
+      "Weigh 275.0 mg of placebo powder into a 100 mL flask.",
+      "Accurately weigh 150.6 mg of Losartan Potassium standard into the same flask.",
+      "Accurately weigh 37.8 mg of Hydrochlorothiazide standard into the same flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL)."
+     ],
+     "resultingSummary": ""
+    },
+    {
+     "code": "ROB",
+     "solutionName": "Robustness (6 preps)",
+     "group": "rob",
+     "flaskMl": 100,
+     "reps": 6,
+     "steps": [
+      "Weigh sample powder 400.0 mg (\u2261 100.0 mg API) into a 100 mL flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL).",
+      "Note: 6 chromatographic conditions \u00d7 1 prep(s)"
+     ],
+     "resultingSummary": ""
+    },
+    {
+     "code": "FILT",
+     "solutionName": "Filter Study (3 filters + centrifuged)",
+     "group": "filt",
+     "flaskMl": 100,
+     "reps": 4,
+     "steps": [
+      "Weigh sample powder 400.0 mg (\u2261 100.0 mg API) into a 100 mL flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL).",
+      "Note: Test solution filtered through 3 membrane types + centrifuged un-filtered control"
+     ],
+     "resultingSummary": ""
+    },
+    {
+     "code": "STAB",
+     "solutionName": "Solution Stability Sample",
+     "group": "stab",
+     "flaskMl": 100,
+     "reps": 1,
+     "steps": [
+      "Weigh sample powder 400.0 mg (\u2261 100.0 mg API) into a 100 mL flask.",
+      "Dissolve in diluent, make up to 100 mL with diluent and mix.",
+      "Dilute further exactly as the method test preparation (5.0 mL \u2192 50 mL).",
+      "Note: Stored at bench / autosampler and injected at 0h, 6h, 12h, 24h, 48h"
+     ],
+     "resultingSummary": ""
+    }
+   ],
+   "materialRequirements": [
+    {
+     "name": "Standard Stock 1",
+     "totalVolumeNeeded": 5,
+     "flaskVolume": 50,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "Standard Solution 1"
+     ]
+    },
+    {
+     "name": "Standard Stock 2",
+     "totalVolumeNeeded": 5,
+     "flaskVolume": 50,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "Standard Solution 2"
+     ]
+    },
+    {
+     "name": "Losartan related impurity Stock",
+     "totalVolumeNeeded": 10,
+     "flaskVolume": 20,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "Losartan related impurity Specificity (1%)",
+      "Spiked Sample (1%)"
+     ]
+    },
+    {
+     "name": "Chlorothiazide (HCTZ Imp A) Stock",
+     "totalVolumeNeeded": 10,
+     "flaskVolume": 50,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "Chlorothiazide (HCTZ Imp A) Specificity (1%)",
+      "Spiked Sample (1%)"
+     ]
+    },
+    {
+     "name": "Linearity Stock",
+     "totalVolumeNeeded": 37.5,
+     "flaskVolume": 50,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "Linearity Level 1 (50%)",
+      "Linearity Level 2 (80%)",
+      "Linearity Level 3 (90%)",
+      "Linearity Level 4 (100%)",
+      "Linearity Level 5 (110%)",
+      "Linearity Level 6 (120%)",
+      "Linearity Level 7 (150%)"
+     ]
+    }
+   ],
+   "warnings": [],
+   "notes": [
+    "System suitability standards designed for similarity factor verification.",
+    "Linearity designed across 7 levels (50%, 80%, 90%, 100%, 110%, 120%, 150%)."
+   ],
+   "concentrations": {
+    "raw_STD-1": {
+     "a1": 996,
+     "a2": 248
+    },
+    "std_sol_1": {
+     "a1": 99.60000000000001,
+     "a2": 24.8
+    },
+    "raw_STD-2": {
+     "a1": 996,
+     "a2": 248
+    },
+    "std_sol_2": {
+     "a1": 99.60000000000001,
+     "a2": 24.8
+    },
+    "spec_placebo": {},
+    "raw_IMP-1": {
+     "i1": 200
+    },
+    "spec_indiv_1": {
+     "i1": 10
+    },
+    "raw_IMP-2": {
+     "i2": 50
+    },
+    "spec_indiv_2": {
+     "i2": 2.5
+    },
+    "raw_LS-1": {
+     "a1": 999.984,
+     "a2": 249.984
+    },
+    "lin_lvl_1": {
+     "a1": 49.9992,
+     "a2": 12.499200000000002
+    },
+    "lin_lvl_2": {
+     "a1": 79.99872,
+     "a2": 19.998720000000002
+    },
+    "lin_lvl_3": {
+     "a1": 89.99856,
+     "a2": 22.49856
+    },
+    "lin_lvl_4": {
+     "a1": 99.9984,
+     "a2": 24.998400000000004
+    },
+    "lin_lvl_5": {
+     "a1": 109.99824000000001,
+     "a2": 27.498240000000003
+    },
+    "lin_lvl_6": {
+     "a1": 119.99808,
+     "a2": 29.99808
+    },
+    "lin_lvl_7": {
+     "a1": 149.9976,
+     "a2": 37.4976
+    },
+    "acc_lvl_1": {
+     "a1": 500,
+     "a2": 125
+    },
+    "acc_lvl_2": {
+     "a1": 1000,
+     "a2": 250
+    },
+    "acc_lvl_3": {
+     "a1": 1500,
+     "a2": 375
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+# Designed solutions tab, after Calculate (example). Captured text (semantics).
+HEADER CARD: "24 solutions & vessels · 3 stocks" / "Validation strength: 100/25 mg" / stats: Vessels 81 | Runs 14 (6/bath) | Medium 80.2 L
+Alerts list (one row each): warning icon + warnings[] (orange): Accuracy 50% (50/12.5 mg): 6.3 mg Hydrochlorothiazide weighed into the vessel is below the minimum weight (10.0 mg) — consider "Spike from stock" mode.
+  then notes[] as bullets: "Linearity: 7 levels, all within 2% — Stock Solution 1: 55.8 mg in 50 mL." ; "Accuracy/Range: API weighed directly into the vessel together with one unit's placebo."
+Card "Stocks to Weigh" [badge "3 stocks"] (collapsible):
+ chip STD-STK-1 "Standard Stock Solution 1" sub "100 mL flask"
+  1 Weigh 28 mg Losartan Potassium into a 100 mL flask.
+  2 Weigh 7 mg Hydrochlorothiazide into a 100 mL flask.
+  3 Dissolve in medium, make up to 100 mL with medium and mix.
+  rows: Losartan Potassium 278.88 µg/mL ; Hydrochlorothiazide 69.44 µg/mL   (2 decimals)
+ STD-STK-2 same. LIN-STK-1 "Linearity Stock Solution 1" 50 mL flask: Weigh 55.8 mg ... into a 50 mL flask; Weigh 14 mg...; Dissolve...; 1111.54 / 277.76 µg/mL
+Filter chips: All | SST & Specificity | Linearity | Precision | Accuracy & Range | Robustness, filter & stability ; plus "Expand all"/"Collapse all". Solution list = collapsed cards: chip CODE, name, sub "50 mL flask · 1 prep" / "900 mL vessel · 1 vessel" / "900 mL vessel · 6 vessels"; chevron.
+Expanded card:
+ "How to prepare" numbered steps; then "Resulting concentration" (for flask solutions) or "Expected concentration (as injected)" (vessels) with rows: active name, [green "Target X µg/mL" when a target exists], big value (3 decimals) with unit µg/mL, green check icon when within tolerance.
+STD-1 Standard solution 1 (50 mL flask · 1 prep):
+ 1 Pipette 10 mL of Standard Stock Solution 1 (STD-STK-1) into a 50 mL flask. 2 Make up to 50 mL with medium and mix. 3 Note: Kept and re-injected for Solution Stability evaluation.   conc 55.776 / 13.888 (no target)
+STD-2 same w/o note.
+PLACEBO-1 Placebo — 50/12.5 mg (900 mL vessel · 1 vessel):
+ 1 Fill a dissolution vessel with 900 mL 0.1 N HCl. 2 Add 137.5 mg placebo (50/12.5 mg) into the vessel. 3 Run: USP II (paddle), 50 rpm, 30 min. 4 Withdraw 10 mL at 30 min, filter.
+PLACEBO-2 (100/25): ... Add 275 mg placebo (100/25 mg) into the vessel. ... 4 Withdraw 10 mL at 30 min, filter, dilute 5 mL → 10 mL with medium.
+LIN-1 Linearity level-1 (50%) (100 mL flask · 1 prep): 1 Pipette 2.5 mL of Linearity Stock Solution 1 (LIN-STK-1) into a 100 mL flask. 2 Make up to 100 mL with medium and mix.  Target 27.778 / 27.788 ✓ ; HCT target 6.944 / 6.944.
+LIN-2 4 mL (44.444 vs 44.461 / 11.111 vs 11.110); LIN-3 4.5 mL (50.000/50.019; 12.500/12.499); LIN-4 5 mL (55.556/55.577; 13.889/13.888); LIN-5 5.5 mL (61.111/61.134; 15.278/15.277); LIN-6 6 mL (66.667/66.692; 16.667/16.666); LIN-7 7.5 mL.
+MP-1 Method precision — 50/12.5 mg (900 mL vessel · 6 vessels): 1 Fill a dissolution vessel with 900 mL 0.1 N HCl. 2 Drop 1 unit of 50/12.5 mg into the vessel. 3 Run: USP II (paddle), 50 rpm, 30 min. 4 Withdraw 10 mL at 30 min, filter. 5 Use 6 vessels.  "Expected concentration (as injected)": Target 55.556 / 55.556 ; 13.889 / 13.889
+MP-2 Method precision — 100/25 mg: ... 4 Withdraw 10 mL at 30 min, filter, dilute 5 mL → 10 mL with medium. 5 Use 6 vessels.
+IP Intermediate precision — 100/25 mg (6 vessels) same as MP-2.
+ACC-1 Accuracy level-1 (50%) (900 mL vessel · 3 vessels): 1 Fill...; 2 Add 275 mg placebo (100/25 mg) into the vessel. 3 Weigh 50.2 mg Losartan Potassium into the vessel. 4 Weigh 12.6 mg Hydrochlorothiazide into the vessel. 5 Run: ... 6 Withdraw 10 mL at 30 min, filter, dilute 5 mL → 10 mL with medium. 7 Use 3 vessels.  Target 27.778 / got 27.777 ; 6.944/6.944
+ACC-2 (100%) 100.4 / 25.2 mg: 55.556/55.555 ; 13.889/13.888. ACC-3 (150%) 150.6 / 37.8: 83.333/83.332; 20.833/20.832
+ACC-4 "Accuracy corner — 50/12.5 mg (50%)": Add 137.5 mg placebo (50/12.5 mg); Weigh 25.1 mg LOS; 6.3 mg HCT; Withdraw 10 mL at 30 min, filter. 7 Use 3 vessels.
+RNG-50 "Range — 50% level" (6 vessels) same as ACC-1 but 6 vessels (50.2/12.6); RNG-150 (150.6/37.8).
+ROB-1 "Robustness — dissolution parameters" (900 mL vessel · 30 vessels): ... 2 Drop 1 unit of 100/25 mg into the vessel. 3 Run... 4 Withdraw..., dilute 5 mL → 10 mL with medium. 5 Note: 5 conditions × 6 units (30 vessels total). 6 Use 30 vessels.
+ROB-2 "Robustness — chromatographic parameters" (5 vessels): 5 Note: 5 conditions × 1 unit (5 vessels total). 6 Use 5 vessels.
+FILT "Filter study — dissolution sample" (1 vessel): 5 Note: Evaluate 3 filters plus centrifuged control (1 vessel).   (no "Use n vessels" step when 1)
+STAB "Solution stability — dissolution sample" (vessel, 1 unit of s2, dilution .5)
+Card "Material Requirements" (collapsible): sub "Reference standards": rows: active name / sub "STD-STK-1 Standard Stock Solution 1 · 28 mg × 1" / right big "28" + "mg total" ... accuracy rows "Accuracy — weighed into vessel" 978.9 mg total, "Range — weighed into vessel" 1204.8. Sub "Dosage units & placebo": rows "50/12.5 mg" / "Placebo: 4 vessels · 550 mg total" / right "6" "units"; "100/25 mg" "Placebo: 22 vessels · 6050 mg total" 49 units.  (data = API standardMaterials, unitsPlacebo)
+Card "Stock Volume Check" (collapsible): per stock: "STD-STK-1  Standard Stock Solution 1" / "Made 100.0 mL (×1) · taken 10.0 mL" / green "Sufficient" ; right "20.0" "mL needed" + green check (data = API volumeCheck; short -> presumably red/"Short" text).
+Sticky bottom bar on Glassware/other tabs pre-calculation: "2 actives · 2 strengths" / "Validation strength: 100/25 mg" + black "Calculate" button.

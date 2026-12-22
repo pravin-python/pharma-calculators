@@ -1,0 +1,639 @@
+{
+ "u": "https://api.labquants.com/v1/protocol/assay",
+ "req": {
+  "design": {
+   "productName": "Losartan Potassium + Hydrochlorothiazide Tablets",
+   "protocolNo": "VAL-ASSAY-2026-001",
+   "actives": [
+    {
+     "id": "a1",
+     "name": "Losartan Potassium",
+     "potencyPct": 99.6,
+     "convFactor": 1
+    },
+    {
+     "id": "a2",
+     "name": "Hydrochlorothiazide",
+     "potencyPct": 99.2,
+     "convFactor": 1
+    }
+   ],
+   "strengths": [
+    {
+     "id": "s1",
+     "name": "50/12.5 mg",
+     "avgWeightMg": 200,
+     "placeboWeightMg": null,
+     "labelClaims": {
+      "a1": 50,
+      "a2": 12.5
+     },
+     "cuFlaskMl": null,
+     "cuDilAliquot": null,
+     "cuDilFlask": null
+    },
+    {
+     "id": "s2",
+     "name": "100/25 mg",
+     "avgWeightMg": 400,
+     "placeboWeightMg": null,
+     "labelClaims": {
+      "a1": 100,
+      "a2": 25
+     },
+     "cuFlaskMl": null,
+     "cuDilAliquot": null,
+     "cuDilFlask": null
+    }
+   ],
+   "valStrengthId": "s2",
+   "testRefActiveId": "a1",
+   "testEquivMg": 100,
+   "testFlaskMl": 100,
+   "testDilutions": [
+    {
+     "aliquotMl": 5,
+     "toVolumeMl": 50
+    }
+   ],
+   "stdWeights": {
+    "a1": 50,
+    "a2": 12.5
+   },
+   "stdFlaskMl": 50,
+   "stdDilutions": [
+    {
+     "aliquotMl": 5,
+     "toVolumeMl": 50
+    }
+   ],
+   "impurities": [
+    {
+     "id": "i1",
+     "name": "Losartan related impurity",
+     "ofActiveId": "a1",
+     "potencyPct": 100,
+     "convFactor": 1
+    },
+    {
+     "id": "i2",
+     "name": "Chlorothiazide (HCTZ Imp A)",
+     "ofActiveId": "a2",
+     "potencyPct": 100,
+     "convFactor": 1
+    }
+   ],
+   "params": {
+    "sstOn": true,
+    "sstCount": 2,
+    "specOn": true,
+    "specSpikePct": 1,
+    "specIndiv": true,
+    "specPlacebo": true,
+    "linOn": true,
+    "linLevels": [
+     50,
+     80,
+     90,
+     100,
+     110,
+     120,
+     150
+    ],
+    "linSource": "stock",
+    "mpOn": true,
+    "mpCount": 6,
+    "mpPerStrength": true,
+    "ipOn": true,
+    "ipCount": 6,
+    "ipPerStrength": false,
+    "accOn": true,
+    "accLevels": [
+     50,
+     100,
+     150
+    ],
+    "accReps": 3,
+    "accMode": "weigh",
+    "accPerStrengthCorners": false,
+    "applyPotency": true,
+    "rangeOn": true,
+    "rangeCount": 6,
+    "robOn": true,
+    "robConditions": 6,
+    "robReps": 1,
+    "filtOn": true,
+    "filtFilters": 3,
+    "stabOn": true,
+    "cuOn": false,
+    "cuUnits": 10,
+    "cuFlaskMl": 100,
+    "cuDilAliquot": 5,
+    "cuDilFlask": 50,
+    "productType": "Formulation"
+   },
+   "glassware": {
+    "pipettes": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "flasks": [
+     10,
+     20,
+     25,
+     50,
+     100,
+     200,
+     250,
+     500,
+     1000
+    ],
+    "maxFlaskMl": 100,
+    "allowGrad": true,
+    "gradMaxMl": 10,
+    "tolPct": 2,
+    "apiMinMg": 10,
+    "apiMaxMg": 250,
+    "impMinMg": 2.5,
+    "impMaxMg": 25,
+    "balanceMinMg": null,
+    "minPipetteMl": null
+   }
+  },
+  "productName": "Losartan Potassium + Hydrochlorothiazide Tablets",
+  "protocolNumber": "VAL-ASSAY-2026-001",
+  "methodId": "",
+  "hasDesignDoc": true
+ },
+ "res": {
+  "ok": true,
+  "result": {
+   "protocolNumber": "VAL-ASSAY-2026-001",
+   "documentTitle": "Analytical Method Validation Protocol \u2014 Assay of Losartan Potassium + Hydrochlorothiazide Tablets",
+   "companyName": "Pharmaceutical Quality Operations",
+   "facilityLocation": "Analytical Development & QC Laboratory",
+   "productName": "Losartan Potassium + Hydrochlorothiazide Tablets",
+   "activeSubstance": "Losartan Potassium / Hydrochlorothiazide",
+   "dosageForm": "Drug Product",
+   "strength": "100/25 mg",
+   "analyticalMethodId": "",
+   "methodType": "assay",
+   "effectiveDate": "2026-12-21",
+   "supersedes": "New",
+   "version": "1.0",
+   "atp": {
+    "intendedPurpose": "Quantitative determination of Losartan Potassium / Hydrochlorothiazide in Losartan Potassium + Hydrochlorothiazide Tablets.",
+    "targetAnalyte": "Losartan Potassium / Hydrochlorothiazide",
+    "sampleMatrix": "100/25 mg drug product and placebo.",
+    "reportableUnit": "% of label claim",
+    "workingRange": "50% to 150% of the nominal test concentration",
+    "maxAcceptableBias": "As per the acceptance criteria in Section 7",
+    "maxAcceptableRsd": "As per the acceptance criteria in Section 7"
+   },
+   "sections": [
+    {
+     "id": "sec_1_objective",
+     "sectionNumber": "1.0",
+     "title": "Objective",
+     "contentMarkdown": "To validate the HPLC method for the assay of Losartan Potassium / Hydrochlorothiazide in **Losartan Potassium + Hydrochlorothiazide Tablets**, and to demonstrate that the method is suitable for its intended use, as per ICH Q2(R2).\n",
+     "status": "generated",
+     "regulatoryReferences": [
+      "ICH Q2(R2)"
+     ]
+    },
+    {
+     "id": "sec_1b_scope",
+     "sectionNumber": "2.0",
+     "title": "Scope",
+     "contentMarkdown": "This protocol applies to the validation of the assay method for Losartan Potassium + Hydrochlorothiazide Tablets. It defines the solutions to be prepared, the validation parameters to be performed, the injection sequence and the acceptance criteria.\n",
+     "status": "generated",
+     "regulatoryReferences": []
+    },
+    {
+     "id": "sec_1c_responsibility",
+     "sectionNumber": "3.0",
+     "title": "Responsibility",
+     "contentMarkdown": "- **Analytical Development:** prepare the protocol, perform the validation as per this protocol and prepare the validation report.\n- **Reviewer (QC / AD):** review the raw data, chromatograms and calculations.\n- **Quality Assurance:** approve the protocol before execution and the report after completion.\n",
+     "status": "generated",
+     "regulatoryReferences": []
+    },
+    {
+     "id": "sec_2_atp",
+     "sectionNumber": "4.0",
+     "title": "Method Summary",
+     "contentMarkdown": "The method is summarised below. Chromatographic conditions are as per the test method.\n",
+     "status": "generated",
+     "regulatoryReferences": []
+    },
+    {
+     "id": "sec_3_instrumentation",
+     "sectionNumber": "5.0",
+     "title": "Instruments, Reference Standards and Reagents",
+     "contentMarkdown": "### Instruments\n- HPLC system with UV / PDA detector, qualified and within calibration.\n- Analytical balance, calibrated (minimum weight as per USP <41>).\n- Class A volumetric flasks and pipettes.\n- pH meter, calibrated.\n\n### Reference standards and reagents\n- Working / reference standards with a valid Certificate of Analysis (potency, and water or loss on drying where applicable).\n- HPLC-grade solvents and AR-grade reagents, used within expiry.\n",
+     "status": "generated",
+     "regulatoryReferences": [
+      "USP <41>"
+     ]
+    },
+    {
+     "id": "sec_5_execution_sop",
+     "sectionNumber": "6.0",
+     "title": "Preparation of Solutions",
+     "contentMarkdown": "Prepare diluent and mobile phase as per the test method. Use calibrated balances, Class A volumetric flasks and calibrated pipettes. Record actual weights; concentrations given are approximate and are recalculated from the actual weights, potency and conversion factor.\n\n[[DESIGN]]\n",
+     "status": "generated",
+     "regulatoryReferences": []
+    },
+    {
+     "id": "sec_4_acceptance",
+     "sectionNumber": "7.0",
+     "title": "Validation Parameters: Procedure and Acceptance Criteria",
+     "contentMarkdown": "Perform each parameter as described below and evaluate the results against the acceptance criteria in the table at the end of this section.\n\n#### System suitability / system precision\n- Solutions: STD-1, STD-2.\n- Inject the diluent blank, then the standard preparations: the first standard six times (%RSD of area), the others in duplicate (similarity factor). Proceed only when system suitability complies.\n#### Specificity\n- Solutions: PLACEBO, IMP-1, IMP-2, SPEC-SPK.\n- Inject blank, placebo and the specificity solutions. Check that no peak interferes with any active and record peak purity.\n#### Linearity\n- Solutions: LIN-1 to LIN-7 (7 solutions).\n- Inject each level in duplicate. Plot mean area against concentration for each active; report slope, intercept, correlation coefficient and residuals.\n#### Method precision\n- Solutions: MP-1, MP-2.\n- Assay each preparation (duplicate injections) against the working standard; report the assay of each and the %RSD.\n#### Intermediate precision\n- Solutions: IP.\n- A second analyst, on a different day and instrument, repeats the preparations; compare with method precision.\n#### Accuracy (recovery)\n- Solutions: ACC-1, ACC-2, ACC-3.\n- Inject each spiked preparation in duplicate; calculate % recovery of each active at each level.\n#### Range\n- Solutions: RNG-50, RNG-150.\n- Confirm precision at the lowest and highest levels of the range.\n#### Robustness\n- Solutions: ROB.\n- Inject the solution under each deliberately changed condition (flow, temperature, pH, organic ratio as per the test method); record assay and system suitability.\n#### Filter study\n- Solutions: FILT.\n- Compare the centrifuged solution with each filter (after discarding the stated volume); report the difference.\n#### Solution stability\n- Solutions: STAB.\n- Store the standard and test solutions at bench / refrigerated conditions and inject initially and at each time point.\n",
+     "status": "generated",
+     "regulatoryReferences": [
+      "ICH Q2(R2)"
+     ]
+    },
+    {
+     "id": "sec_6_sequence",
+     "sectionNumber": "8.0",
+     "title": "Injection Sequence",
+     "contentMarkdown": "Inject the solutions in the order given below. Check system suitability before the validation solutions are evaluated, and inject the bracketing standard as per the test method.\n",
+     "status": "generated",
+     "regulatoryReferences": []
+    },
+    {
+     "id": "sec_7_calculations",
+     "sectionNumber": "9.0",
+     "title": "Calculations",
+     "contentMarkdown": "- **Mean, SD and %RSD:** %RSD = (standard deviation / mean) \u00d7 100, with the standard deviation on n \u2212 1 degrees of freedom.\n- **Linearity:** least-squares regression y = mx + c of mean area (y) against concentration (x); report slope, intercept, correlation coefficient (r) and the y-intercept as a percentage of the response at 100% level.\n- **Recovery (%):** (amount found / amount added) \u00d7 100.\n",
+     "status": "generated",
+     "regulatoryReferences": [
+      "ICH Q2(R2)"
+     ]
+    },
+    {
+     "id": "sec_8_contingency",
+     "sectionNumber": "10.0",
+     "title": "Deviations",
+     "contentMarkdown": "- If system suitability fails, the run is invalid. Find and correct the cause, record it, and repeat the run.\n- A result that fails an acceptance criterion is investigated as per the laboratory investigation procedure before any repeat analysis.\n- Any departure from this protocol is recorded as a deviation and assessed before the validation report is approved.\n",
+     "status": "generated",
+     "regulatoryReferences": []
+    },
+    {
+     "id": "sec_9_references",
+     "sectionNumber": "11.0",
+     "title": "References",
+     "contentMarkdown": "- ICH Q2(R2) Validation of Analytical Procedures\n- ICH Q14 Analytical Procedure Development\n- USP <1225> Validation of Compendial Procedures\n- USP <621> Chromatography\n- USP <41> Balances",
+     "status": "generated",
+     "regulatoryReferences": []
+    }
+   ],
+   "acceptanceCriteria": [
+    {
+     "id": "assay_sst_tailing_plates",
+     "parameter": "System Suitability (SST)",
+     "metric": "USP Tailing Factor (T) & Theoretical Plate Count (N)",
+     "specification": "USP Tailing factor (T) <= 2.0 from first injection of standard; Theoretical plates (N) >= 2000 (or >= 5000 for standard column lengths)",
+     "regulatoryBasis": "USP <621>",
+     "mandatory": true
+    },
+    {
+     "id": "assay_sst_precision",
+     "parameter": "System Precision (SST)",
+     "metric": "Peak Area %RSD of 5 or 6 replicate standard injections",
+     "specification": "%RSD for peak area of active substance from five/six replicate injections of standard solution should be not more than 2.0%",
+     "regulatoryBasis": "USP <621> / ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_sst_similarity",
+     "parameter": "Standard Agreement / Check Standard",
+     "metric": "Similarity factor between Standard-1 and Standard-2 (Check standard)",
+     "specification": "Similarity factor / recovery between Standard Solution-1 and Standard Solution-2 / Check standard must be within 0.98 to 1.02 (98.0% - 102.0%)",
+     "regulatoryBasis": "Typical practice \u2014 adjust to your SOP",
+     "mandatory": true
+    },
+    {
+     "id": "assay_spec_blank_placebo",
+     "parameter": "Specificity (Blank & Placebo)",
+     "metric": "Interference at analyte retention time",
+     "specification": "The chromatograms of Blank and Placebo preparations should not show any peak at the retention time of active analyte (interference < 0.1% of target)",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_spec_spiked",
+     "parameter": "Specificity (Spiked vs Unspiked)",
+     "metric": "Absolute assay difference & Peak Purity Angle",
+     "specification": "The absolute assay difference between spiked and unspiked samples should be not more than +/- 2.0%; Spectral Purity Angle must be less than Purity Threshold (no co-eluting peaks)",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_lin_corr_intercept",
+     "parameter": "Linearity & Range",
+     "metric": "Range 50% to 150% (7 levels), Correlation (r), and % Y-Intercept bias",
+     "specification": "Correlation coefficient (r) not less than 0.999 (or r >= 0.99); % Y-intercept bias should not be more than +/- 2.0% of response of 100% standard solution; Residuals randomly distributed",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_method_precision",
+     "parameter": "Method Precision (Repeatability)",
+     "metric": "6 independent sample preparations at 100% test level",
+     "specification": "%RSD for assay values obtained from six independent determinations should be not more than 2.0%; Calculate 95% Confidence Interval (CI)",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_intermediate_precision",
+     "parameter": "Intermediate Precision (Ruggedness)",
+     "metric": "6 preparations by different analyst / column / day / system",
+     "specification": "%RSD of 6 determinations NMT 2.0%; Absolute difference between mean assay of Method Precision and Intermediate Precision <= 2.0%; Cumulative %RSD of 12 determinations <= 2.0%",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_accuracy_recovery",
+     "parameter": "Accuracy (Recovery by Spiked Placebo)",
+     "metric": "Mean Recovery (%) across 3 spike levels (e.g. 50%, 100%, 150% or 80%, 100%, 120%) in triplicate (N=9)",
+     "specification": "Mean recovery at each spike level between 98.0% and 102.0%; %RSD for triplicate at each level <= 2.0%; Overall %RSD across all spike levels <= 2.0%; Calculate 95% CI",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_robustness",
+     "parameter": "Robustness (Deliberate Variations)",
+     "metric": "Flow rate (+/-10%), Wavelength (+/-2nm), Temp (+/-5\u00b0C), pH (+/-0.2), Organic (+/-10% rel)",
+     "specification": "System suitability criteria met across all varied conditions; Absolute difference between mean assay of nominal condition and robust condition <= +/- 2.0%",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_solution_stability",
+     "parameter": "Solution Stability (Room Temp ~25\u00b0C & Cooler ~5\u00b0C)",
+     "metric": "Standard & Sample stability at 0, 12, 24, 48, 72 hours",
+     "specification": "Absolute difference in % Assay value of Standard Solution <= 2.0% from initial T=0 reading; Absolute difference in % Assay of Sample Solution <= 2.0% from initial T=0 reading",
+     "regulatoryBasis": "ICH Q2(R2)",
+     "mandatory": true
+    },
+    {
+     "id": "assay_mobile_phase_stability",
+     "parameter": "Mobile Phase Shelf Life",
+     "metric": "Monitoring mobile phase over periodic timepoints",
+     "specification": "System suitability must meet criteria; No visual particles or haziness observed; % Assay results at each interval within specification limits",
+     "regulatoryBasis": "Typical practice \u2014 adjust to your SOP",
+     "mandatory": true
+    }
+   ],
+   "injectionSequence": [
+    {
+     "sequenceOrder": 1,
+     "vialId": "BLANK",
+     "sampleDescription": "Diluent blank",
+     "injectionsCount": 1,
+     "purpose": "Baseline / interference check"
+    },
+    {
+     "sequenceOrder": 2,
+     "vialId": "STD-1",
+     "sampleDescription": "Standard Solution 1 (6 injections each)",
+     "injectionsCount": 6,
+     "purpose": "System suitability / system precision"
+    },
+    {
+     "sequenceOrder": 3,
+     "vialId": "STD-2",
+     "sampleDescription": "Standard Solution 2 (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "System suitability / system precision"
+    },
+    {
+     "sequenceOrder": 4,
+     "vialId": "PLACEBO",
+     "sampleDescription": "Placebo Blank (100/25 mg) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Specificity"
+    },
+    {
+     "sequenceOrder": 5,
+     "vialId": "IMP-1",
+     "sampleDescription": "Losartan related impurity Specificity (1%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Specificity"
+    },
+    {
+     "sequenceOrder": 6,
+     "vialId": "IMP-2",
+     "sampleDescription": "Chlorothiazide (HCTZ Imp A) Specificity (1%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Specificity"
+    },
+    {
+     "sequenceOrder": 7,
+     "vialId": "SPEC-SPK",
+     "sampleDescription": "Spiked Sample (1%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Specificity"
+    },
+    {
+     "sequenceOrder": 8,
+     "vialId": "LIN-1",
+     "sampleDescription": "Linearity Level 1 (50%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Linearity"
+    },
+    {
+     "sequenceOrder": 9,
+     "vialId": "LIN-2",
+     "sampleDescription": "Linearity Level 2 (80%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Linearity"
+    },
+    {
+     "sequenceOrder": 10,
+     "vialId": "LIN-3",
+     "sampleDescription": "Linearity Level 3 (90%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Linearity"
+    },
+    {
+     "sequenceOrder": 11,
+     "vialId": "LIN-4",
+     "sampleDescription": "Linearity Level 4 (100%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Linearity"
+    },
+    {
+     "sequenceOrder": 12,
+     "vialId": "LIN-5",
+     "sampleDescription": "Linearity Level 5 (110%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Linearity"
+    },
+    {
+     "sequenceOrder": 13,
+     "vialId": "LIN-6",
+     "sampleDescription": "Linearity Level 6 (120%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Linearity"
+    },
+    {
+     "sequenceOrder": 14,
+     "vialId": "LIN-7",
+     "sampleDescription": "Linearity Level 7 (150%) (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Linearity"
+    },
+    {
+     "sequenceOrder": 15,
+     "vialId": "MP-1",
+     "sampleDescription": "Method Precision \u2014 50/12.5 mg (6 preps) (6 preparations \u00d7 2 injections each)",
+     "injectionsCount": 12,
+     "purpose": "Method precision"
+    },
+    {
+     "sequenceOrder": 16,
+     "vialId": "MP-2",
+     "sampleDescription": "Method Precision \u2014 100/25 mg (6 preps) (6 preparations \u00d7 2 injections each)",
+     "injectionsCount": 12,
+     "purpose": "Method precision"
+    },
+    {
+     "sequenceOrder": 17,
+     "vialId": "IP",
+     "sampleDescription": "Intermediate Precision \u2014 100/25 mg (6 preps) (6 preparations \u00d7 2 injections each)",
+     "injectionsCount": 12,
+     "purpose": "Intermediate precision"
+    },
+    {
+     "sequenceOrder": 18,
+     "vialId": "ACC-1",
+     "sampleDescription": "Accuracy 50% (3 preps) (3 preparations \u00d7 2 injections each)",
+     "injectionsCount": 6,
+     "purpose": "Accuracy (recovery)"
+    },
+    {
+     "sequenceOrder": 19,
+     "vialId": "ACC-2",
+     "sampleDescription": "Accuracy 100% (3 preps) (3 preparations \u00d7 2 injections each)",
+     "injectionsCount": 6,
+     "purpose": "Accuracy (recovery)"
+    },
+    {
+     "sequenceOrder": 20,
+     "vialId": "ACC-3",
+     "sampleDescription": "Accuracy 150% (3 preps) (3 preparations \u00d7 2 injections each)",
+     "injectionsCount": 6,
+     "purpose": "Accuracy (recovery)"
+    },
+    {
+     "sequenceOrder": 21,
+     "vialId": "RNG-50",
+     "sampleDescription": "Range 50% (6 preps) (6 preparations \u00d7 2 injections each)",
+     "injectionsCount": 12,
+     "purpose": "Range"
+    },
+    {
+     "sequenceOrder": 22,
+     "vialId": "RNG-150",
+     "sampleDescription": "Range 150% (6 preps) (6 preparations \u00d7 2 injections each)",
+     "injectionsCount": 12,
+     "purpose": "Range"
+    },
+    {
+     "sequenceOrder": 23,
+     "vialId": "ROB",
+     "sampleDescription": "Robustness (6 preps) (6 preparations \u00d7 2 injections each)",
+     "injectionsCount": 12,
+     "purpose": "Robustness"
+    },
+    {
+     "sequenceOrder": 24,
+     "vialId": "FILT",
+     "sampleDescription": "Filter Study (3 filters + centrifuged) (4 preparations \u00d7 2 injections each)",
+     "injectionsCount": 8,
+     "purpose": "Filter study"
+    },
+    {
+     "sequenceOrder": 25,
+     "vialId": "STAB",
+     "sampleDescription": "Solution Stability Sample (2 injections each)",
+     "injectionsCount": 2,
+     "purpose": "Solution stability"
+    },
+    {
+     "sequenceOrder": 26,
+     "vialId": "STD",
+     "sampleDescription": "Bracketing standard",
+     "injectionsCount": 1,
+     "purpose": "Response drift check"
+    }
+   ],
+   "preApprovalSignoffs": [
+    {
+     "role": "Prepared By (Analytical Chemist)",
+     "name": "",
+     "designation": "",
+     "department": "Analytical Development",
+     "date": "",
+     "status": "Pending"
+    },
+    {
+     "role": "Reviewed By (QC / AD Lead)",
+     "name": "",
+     "designation": "",
+     "department": "Quality Control",
+     "date": "",
+     "status": "Pending"
+    },
+    {
+     "role": "Approved By (QA)",
+     "name": "",
+     "designation": "",
+     "department": "Quality Assurance",
+     "date": "",
+     "status": "Pending"
+    }
+   ],
+   "postApprovalSignoffs": [
+    {
+     "role": "Executed By (Analyst)",
+     "name": "",
+     "designation": "",
+     "department": "Quality Control",
+     "date": "",
+     "status": "Pending"
+    },
+    {
+     "role": "Verified By (Reviewer)",
+     "name": "",
+     "designation": "",
+     "department": "Quality Control",
+     "date": "",
+     "status": "Pending"
+    },
+    {
+     "role": "Authorized By (QA)",
+     "name": "",
+     "designation": "",
+     "department": "Quality Assurance",
+     "date": "",
+     "status": "Pending"
+    }
+   ],
+   "calculationParameters": {
+    "totalSolutions": 29,
+    "validationStrength": "100/25 mg"
+   }
+  }
+ }
+}

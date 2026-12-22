@@ -1,0 +1,5548 @@
+[
+ {
+  "name": "Sodium Hydroxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "40.00",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "40.00",
+   "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "Potassium Hydroxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "56.11",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "56.11",
+   "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "Hydrochloric Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2.65"
+   },
+   "0.005": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13.25"
+   },
+   "0.01": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "26.50"
+   },
+   "0.02": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "52.99"
+   },
+   "0.025": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "66.24"
+   },
+   "0.05": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "132.49"
+   },
+   "0.1": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "264.97"
+   },
+   "0.2": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "529.95"
+   },
+   "0.25": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "662.44"
+   },
+   "0.5": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "1324.88"
+   },
+   "1": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2649.75"
+   },
+   "2": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "5299.50"
+   },
+   "3": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "7949.25"
+   },
+   "5": {
+    "mw": "36.46",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13248.75"
+   }
+  },
+  "base": {
+   "mw": "36.46",
+   "primaryName": "Sodium Carbonate (Na₂CO₃)",
+   "primaryFactor": "105.99"
+  }
+ },
+ {
+  "name": "Sulfuric Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2.65"
+   },
+   "0.005": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13.25"
+   },
+   "0.01": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "26.50"
+   },
+   "0.02": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "52.99"
+   },
+   "0.025": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "66.24"
+   },
+   "0.05": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "132.49"
+   },
+   "0.1": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "264.97"
+   },
+   "0.2": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "529.95"
+   },
+   "0.25": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "662.44"
+   },
+   "0.5": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "1324.88"
+   },
+   "1": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2649.75"
+   },
+   "2": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "5299.50"
+   },
+   "3": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "7949.25"
+   },
+   "5": {
+    "mw": "98.08",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13248.75"
+   }
+  },
+  "base": {
+   "mw": "98.08",
+   "primaryName": "Sodium Carbonate (Na₂CO₃)",
+   "primaryFactor": "105.99"
+  }
+ },
+ {
+  "name": "Perchloric Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "100.46",
+   "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "Potassium Permanganate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "3.35"
+   },
+   "0.005": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "16.75"
+   },
+   "0.01": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "33.50"
+   },
+   "0.02": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "67.00"
+   },
+   "0.025": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "83.75"
+   },
+   "0.05": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "167.50"
+   },
+   "0.1": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "335.00"
+   },
+   "0.2": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "670.00"
+   },
+   "0.25": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "837.50"
+   },
+   "0.5": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "1675.00"
+   },
+   "1": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "3350.00"
+   },
+   "2": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "6700.00"
+   },
+   "3": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "10050.00"
+   },
+   "5": {
+    "mw": "158.04",
+    "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+    "primaryFactor": "134.00",
+    "primaryWt": "16750.00"
+   }
+  },
+  "base": {
+   "mw": "158.04",
+   "primaryName": "Sodium Oxalate (Na₂C₂O₄)",
+   "primaryFactor": "134.00"
+  }
+ },
+ {
+  "name": "Silver Nitrate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "1.46"
+   },
+   "0.005": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "7.30"
+   },
+   "0.01": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "14.61"
+   },
+   "0.02": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "29.22"
+   },
+   "0.025": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "36.52"
+   },
+   "0.05": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "73.05"
+   },
+   "0.1": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "146.10"
+   },
+   "0.2": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "292.20"
+   },
+   "0.25": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "365.25"
+   },
+   "0.5": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "730.50"
+   },
+   "1": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "1461.00"
+   },
+   "2": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "2922.00"
+   },
+   "3": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "4383.00"
+   },
+   "5": {
+    "mw": "169.87",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "7305.00"
+   }
+  },
+  "base": {
+   "mw": "169.87",
+   "primaryName": "Sodium Chloride (NaCl)",
+   "primaryFactor": "58.44"
+  }
+ },
+ {
+  "name": "Sodium Carbonate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "2.65"
+   },
+   "0.005": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "13.25"
+   },
+   "0.01": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "26.50"
+   },
+   "0.02": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "52.99"
+   },
+   "0.025": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "66.24"
+   },
+   "0.05": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "132.49"
+   },
+   "0.1": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "264.97"
+   },
+   "0.2": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "529.95"
+   },
+   "0.25": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "662.44"
+   },
+   "0.5": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "1324.88"
+   },
+   "1": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "2649.75"
+   },
+   "2": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "5299.50"
+   },
+   "3": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "7949.25"
+   },
+   "5": {
+    "mw": "105.99",
+    "primaryName": "Sodium Carbonate is a Primary Standard",
+    "primaryFactor": "105.99",
+    "primaryWt": "13248.75"
+   }
+  },
+  "base": {
+   "mw": "105.99",
+   "primaryName": "Sodium Carbonate is a Primary Standard",
+   "primaryFactor": "105.99"
+  }
+ },
+ {
+  "name": "Potassium Hydrogen Phthalate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "204.22",
+    "primaryName": "KHP",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "204.22",
+   "primaryName": "KHP",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "EDTA",
+  "byMolarity": {
+   "0.001": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "4.04"
+   },
+   "0.005": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "20.18"
+   },
+   "0.01": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "40.37"
+   },
+   "0.02": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "80.73"
+   },
+   "0.025": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "100.92"
+   },
+   "0.05": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "201.84"
+   },
+   "0.1": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "403.68"
+   },
+   "0.2": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "807.35"
+   },
+   "0.25": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "1009.19"
+   },
+   "0.5": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "2018.38"
+   },
+   "1": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "4036.75"
+   },
+   "2": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "8073.50"
+   },
+   "3": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "12110.25"
+   },
+   "5": {
+    "mw": "372.24",
+    "primaryName": "Zinc Sulfate (ZnSO₄)",
+    "primaryFactor": "161.47",
+    "primaryWt": "20183.75"
+   }
+  },
+  "base": {
+   "mw": "372.24",
+   "primaryName": "Zinc Sulfate (ZnSO₄)",
+   "primaryFactor": "161.47"
+  }
+ },
+ {
+  "name": "Oxalic Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "2.25"
+   },
+   "0.005": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "11.25"
+   },
+   "0.01": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "22.51"
+   },
+   "0.02": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "45.02"
+   },
+   "0.025": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "56.27"
+   },
+   "0.05": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "112.54"
+   },
+   "0.1": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "225.07"
+   },
+   "0.2": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "450.15"
+   },
+   "0.25": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "562.69"
+   },
+   "0.5": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "1125.38"
+   },
+   "1": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "2250.75"
+   },
+   "2": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "4501.50"
+   },
+   "3": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "6752.25"
+   },
+   "5": {
+    "mw": "90.03",
+    "primaryName": "Oxalic Acid",
+    "primaryFactor": "90.03",
+    "primaryWt": "11253.75"
+   }
+  },
+  "base": {
+   "mw": "90.03",
+   "primaryName": "Oxalic Acid",
+   "primaryFactor": "90.03"
+  }
+ },
+ {
+  "name": "Nitric Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2.65"
+   },
+   "0.005": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13.25"
+   },
+   "0.01": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "26.50"
+   },
+   "0.02": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "52.99"
+   },
+   "0.025": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "66.24"
+   },
+   "0.05": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "132.49"
+   },
+   "0.1": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "264.97"
+   },
+   "0.2": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "529.95"
+   },
+   "0.25": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "662.44"
+   },
+   "0.5": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "1324.88"
+   },
+   "1": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2649.75"
+   },
+   "2": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "5299.50"
+   },
+   "3": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "7949.25"
+   },
+   "5": {
+    "mw": "63.01",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13248.75"
+   }
+  },
+  "base": {
+   "mw": "63.01",
+   "primaryName": "Sodium Carbonate (Na₂CO₃)",
+   "primaryFactor": "105.99"
+  }
+ },
+ {
+  "name": "Acetic Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2.65"
+   },
+   "0.005": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13.25"
+   },
+   "0.01": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "26.50"
+   },
+   "0.02": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "52.99"
+   },
+   "0.025": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "66.24"
+   },
+   "0.05": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "132.49"
+   },
+   "0.1": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "264.97"
+   },
+   "0.2": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "529.95"
+   },
+   "0.25": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "662.44"
+   },
+   "0.5": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "1324.88"
+   },
+   "1": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "2649.75"
+   },
+   "2": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "5299.50"
+   },
+   "3": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "7949.25"
+   },
+   "5": {
+    "mw": "60.05",
+    "primaryName": "Sodium Carbonate (Na₂CO₃)",
+    "primaryFactor": "105.99",
+    "primaryWt": "13248.75"
+   }
+  },
+  "base": {
+   "mw": "60.05",
+   "primaryName": "Sodium Carbonate (Na₂CO₃)",
+   "primaryFactor": "105.99"
+  }
+ },
+ {
+  "name": "Ammonium Hydroxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "35.05",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "35.05",
+   "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "Calcium Hydroxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "74.09",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "74.09",
+   "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "Sodium Thiosulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "7.35"
+   },
+   "0.005": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "36.77"
+   },
+   "0.01": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "73.55"
+   },
+   "0.02": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "147.09"
+   },
+   "0.025": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "183.86"
+   },
+   "0.05": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "367.73"
+   },
+   "0.1": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "735.45"
+   },
+   "0.2": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "1470.90"
+   },
+   "0.25": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "1838.63"
+   },
+   "0.5": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "3677.25"
+   },
+   "1": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "7354.50"
+   },
+   "2": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "14709.00"
+   },
+   "3": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "22063.50"
+   },
+   "5": {
+    "mw": "158.11",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "36772.50"
+   }
+  },
+  "base": {
+   "mw": "158.11",
+   "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+   "primaryFactor": "294.18"
+  }
+ },
+ {
+  "name": "Barium Chloride",
+  "byMolarity": {
+   "0.001": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "3.55"
+   },
+   "0.005": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "17.75"
+   },
+   "0.01": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "35.51"
+   },
+   "0.02": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "71.02"
+   },
+   "0.025": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "88.77"
+   },
+   "0.05": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "177.55"
+   },
+   "0.1": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "355.10"
+   },
+   "0.2": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "710.20"
+   },
+   "0.25": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "887.75"
+   },
+   "0.5": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "1775.50"
+   },
+   "1": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "3551.00"
+   },
+   "2": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "7102.00"
+   },
+   "3": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "10653.00"
+   },
+   "5": {
+    "mw": "208.23",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "17755.00"
+   }
+  },
+  "base": {
+   "mw": "208.23",
+   "primaryName": "Sodium Sulfate (Na₂SO₄)",
+   "primaryFactor": "142.04"
+  }
+ },
+ {
+  "name": "Zinc Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9.31"
+   },
+   "0.005": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46.53"
+   },
+   "0.01": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "93.06"
+   },
+   "0.02": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "186.12"
+   },
+   "0.025": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "232.65"
+   },
+   "0.05": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "465.30"
+   },
+   "0.1": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "930.60"
+   },
+   "0.2": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "1861.20"
+   },
+   "0.25": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "2326.50"
+   },
+   "0.5": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "4653.00"
+   },
+   "1": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9306.00"
+   },
+   "2": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "18612.00"
+   },
+   "3": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "27918.00"
+   },
+   "5": {
+    "mw": "161.47",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46530.00"
+   }
+  },
+  "base": {
+   "mw": "161.47",
+   "primaryName": "EDTA",
+   "primaryFactor": "372.24"
+  }
+ },
+ {
+  "name": "Copper Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19.76"
+   },
+   "0.01": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "39.53"
+   },
+   "0.02": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "79.06"
+   },
+   "0.025": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "98.82"
+   },
+   "0.05": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "197.64"
+   },
+   "0.1": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "395.28"
+   },
+   "0.2": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "790.55"
+   },
+   "0.25": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "988.19"
+   },
+   "0.5": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "1976.38"
+   },
+   "1": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3952.75"
+   },
+   "2": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "7905.50"
+   },
+   "3": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "11858.25"
+   },
+   "5": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19763.75"
+   }
+  },
+  "base": {
+   "mw": "159.61",
+   "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+   "primaryFactor": "158.11"
+  }
+ },
+ {
+  "name": "Sodium Chloride",
+  "byMolarity": {
+   "0.001": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "4.25"
+   },
+   "0.005": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "21.23"
+   },
+   "0.01": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "42.47"
+   },
+   "0.02": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "84.94"
+   },
+   "0.025": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "106.17"
+   },
+   "0.05": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "212.34"
+   },
+   "0.1": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "424.68"
+   },
+   "0.2": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "849.35"
+   },
+   "0.25": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "1061.69"
+   },
+   "0.5": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "2123.38"
+   },
+   "1": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "4246.75"
+   },
+   "2": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "8493.50"
+   },
+   "3": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "12740.25"
+   },
+   "5": {
+    "mw": "58.44",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "21233.75"
+   }
+  },
+  "base": {
+   "mw": "58.44",
+   "primaryName": "Silver Nitrate (AgNO₃)",
+   "primaryFactor": "169.87"
+  }
+ },
+ {
+  "name": "Iodine",
+  "byMolarity": {
+   "0.001": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "4.95"
+   },
+   "0.005": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "24.73"
+   },
+   "0.01": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "49.46"
+   },
+   "0.02": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "98.92"
+   },
+   "0.025": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "123.65"
+   },
+   "0.05": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "247.30"
+   },
+   "0.1": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "494.60"
+   },
+   "0.2": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "989.20"
+   },
+   "0.25": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "1236.50"
+   },
+   "0.5": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "2473.00"
+   },
+   "1": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "4946.00"
+   },
+   "2": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "9892.00"
+   },
+   "3": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "14838.00"
+   },
+   "5": {
+    "mw": "253.81",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "24730.00"
+   }
+  },
+  "base": {
+   "mw": "253.81",
+   "primaryName": "Arsenic Trioxide (As₂O₃)",
+   "primaryFactor": "197.84"
+  }
+ },
+ {
+  "name": "Ceric Ammonium Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "4.95"
+   },
+   "0.005": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "24.73"
+   },
+   "0.01": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "49.46"
+   },
+   "0.02": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "98.92"
+   },
+   "0.025": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "123.65"
+   },
+   "0.05": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "247.30"
+   },
+   "0.1": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "494.60"
+   },
+   "0.2": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "989.20"
+   },
+   "0.25": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "1236.50"
+   },
+   "0.5": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "2473.00"
+   },
+   "1": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "4946.00"
+   },
+   "2": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "9892.00"
+   },
+   "3": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "14838.00"
+   },
+   "5": {
+    "mw": "632.55",
+    "primaryName": "Arsenic Trioxide (As₂O₃)",
+    "primaryFactor": "197.84",
+    "primaryWt": "24730.00"
+   }
+  },
+  "base": {
+   "mw": "632.55",
+   "primaryName": "Arsenic Trioxide (As₂O₃)",
+   "primaryFactor": "197.84"
+  }
+ },
+ {
+  "name": "Ferrous Ammonium Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "7.35"
+   },
+   "0.005": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "36.77"
+   },
+   "0.01": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "73.55"
+   },
+   "0.02": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "147.09"
+   },
+   "0.025": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "183.86"
+   },
+   "0.05": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "367.73"
+   },
+   "0.1": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "735.45"
+   },
+   "0.2": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "1470.90"
+   },
+   "0.25": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "1838.63"
+   },
+   "0.5": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "3677.25"
+   },
+   "1": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "7354.50"
+   },
+   "2": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "14709.00"
+   },
+   "3": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "22063.50"
+   },
+   "5": {
+    "mw": "392.14",
+    "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "36772.50"
+   }
+  },
+  "base": {
+   "mw": "392.14",
+   "primaryName": "Potassium Dichromate (K₂Cr₂O₇)",
+   "primaryFactor": "294.18"
+  }
+ },
+ {
+  "name": "Sodium Methoxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3.05"
+   },
+   "0.005": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15.27"
+   },
+   "0.01": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "30.53"
+   },
+   "0.02": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "61.06"
+   },
+   "0.025": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "76.33"
+   },
+   "0.05": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "152.65"
+   },
+   "0.1": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "305.30"
+   },
+   "0.2": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "610.60"
+   },
+   "0.25": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "763.25"
+   },
+   "0.5": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "1526.50"
+   },
+   "1": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3053.00"
+   },
+   "2": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "6106.00"
+   },
+   "3": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "9159.00"
+   },
+   "5": {
+    "mw": "54.02",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15265.00"
+   }
+  },
+  "base": {
+   "mw": "54.02",
+   "primaryName": "Benzoic Acid",
+   "primaryFactor": "122.12"
+  }
+ },
+ {
+  "name": "Tetrabutylammonium Hydroxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3.05"
+   },
+   "0.005": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15.27"
+   },
+   "0.01": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "30.53"
+   },
+   "0.02": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "61.06"
+   },
+   "0.025": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "76.33"
+   },
+   "0.05": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "152.65"
+   },
+   "0.1": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "305.30"
+   },
+   "0.2": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "610.60"
+   },
+   "0.25": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "763.25"
+   },
+   "0.5": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "1526.50"
+   },
+   "1": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3053.00"
+   },
+   "2": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "6106.00"
+   },
+   "3": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "9159.00"
+   },
+   "5": {
+    "mw": "259.47",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15265.00"
+   }
+  },
+  "base": {
+   "mw": "259.47",
+   "primaryName": "Benzoic Acid",
+   "primaryFactor": "122.12"
+  }
+ },
+ {
+  "name": "Perchloric Acid (in GAA)",
+  "byMolarity": {
+   "0.001": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "100.46",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "100.46",
+   "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "Lead Nitrate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "3.55"
+   },
+   "0.005": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "17.75"
+   },
+   "0.01": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "35.51"
+   },
+   "0.02": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "71.02"
+   },
+   "0.025": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "88.77"
+   },
+   "0.05": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "177.55"
+   },
+   "0.1": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "355.10"
+   },
+   "0.2": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "710.20"
+   },
+   "0.25": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "887.75"
+   },
+   "0.5": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "1775.50"
+   },
+   "1": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "3551.00"
+   },
+   "2": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "7102.00"
+   },
+   "3": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "10653.00"
+   },
+   "5": {
+    "mw": "331.21",
+    "primaryName": "Sodium Sulfate (Na₂SO₄)",
+    "primaryFactor": "142.04",
+    "primaryWt": "17755.00"
+   }
+  },
+  "base": {
+   "mw": "331.21",
+   "primaryName": "Sodium Sulfate (Na₂SO₄)",
+   "primaryFactor": "142.04"
+  }
+ },
+ {
+  "name": "Ammonium Thiocyanate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "4.25"
+   },
+   "0.005": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "21.23"
+   },
+   "0.01": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "42.47"
+   },
+   "0.02": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "84.94"
+   },
+   "0.025": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "106.17"
+   },
+   "0.05": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "212.34"
+   },
+   "0.1": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "424.68"
+   },
+   "0.2": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "849.35"
+   },
+   "0.25": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "1061.69"
+   },
+   "0.5": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "2123.38"
+   },
+   "1": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "4246.75"
+   },
+   "2": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "8493.50"
+   },
+   "3": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "12740.25"
+   },
+   "5": {
+    "mw": "76.12",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "21233.75"
+   }
+  },
+  "base": {
+   "mw": "76.12",
+   "primaryName": "Silver Nitrate (AgNO₃)",
+   "primaryFactor": "169.87"
+  }
+ },
+ {
+  "name": "Potassium Thiocyanate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "4.25"
+   },
+   "0.005": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "21.23"
+   },
+   "0.01": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "42.47"
+   },
+   "0.02": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "84.94"
+   },
+   "0.025": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "106.17"
+   },
+   "0.05": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "212.34"
+   },
+   "0.1": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "424.68"
+   },
+   "0.2": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "849.35"
+   },
+   "0.25": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "1061.69"
+   },
+   "0.5": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "2123.38"
+   },
+   "1": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "4246.75"
+   },
+   "2": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "8493.50"
+   },
+   "3": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "12740.25"
+   },
+   "5": {
+    "mw": "97.18",
+    "primaryName": "Silver Nitrate (AgNO₃)",
+    "primaryFactor": "169.87",
+    "primaryWt": "21233.75"
+   }
+  },
+  "base": {
+   "mw": "97.18",
+   "primaryName": "Silver Nitrate (AgNO₃)",
+   "primaryFactor": "169.87"
+  }
+ },
+ {
+  "name": "Sodium Nitrite",
+  "byMolarity": {
+   "0.001": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "4.31"
+   },
+   "0.005": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "21.53"
+   },
+   "0.01": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "43.05"
+   },
+   "0.02": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "86.11"
+   },
+   "0.025": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "107.63"
+   },
+   "0.05": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "215.26"
+   },
+   "0.1": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "430.53"
+   },
+   "0.2": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "861.05"
+   },
+   "0.25": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "1076.31"
+   },
+   "0.5": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "2152.63"
+   },
+   "1": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "4305.25"
+   },
+   "2": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "8610.50"
+   },
+   "3": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "12915.75"
+   },
+   "5": {
+    "mw": "69.00",
+    "primaryName": "Sulfanilamide",
+    "primaryFactor": "172.21",
+    "primaryWt": "21526.25"
+   }
+  },
+  "base": {
+   "mw": "69.00",
+   "primaryName": "Sulfanilamide",
+   "primaryFactor": "172.21"
+  }
+ },
+ {
+  "name": "Lithium Methoxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3.05"
+   },
+   "0.005": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15.27"
+   },
+   "0.01": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "30.53"
+   },
+   "0.02": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "61.06"
+   },
+   "0.025": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "76.33"
+   },
+   "0.05": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "152.65"
+   },
+   "0.1": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "305.30"
+   },
+   "0.2": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "610.60"
+   },
+   "0.25": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "763.25"
+   },
+   "0.5": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "1526.50"
+   },
+   "1": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3053.00"
+   },
+   "2": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "6106.00"
+   },
+   "3": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "9159.00"
+   },
+   "5": {
+    "mw": "37.97",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15265.00"
+   }
+  },
+  "base": {
+   "mw": "37.97",
+   "primaryName": "Benzoic Acid",
+   "primaryFactor": "122.12"
+  }
+ },
+ {
+  "name": "Potassium Dichromate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "7.35"
+   },
+   "0.005": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "36.77"
+   },
+   "0.01": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "73.55"
+   },
+   "0.02": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "147.09"
+   },
+   "0.025": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "183.86"
+   },
+   "0.05": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "367.73"
+   },
+   "0.1": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "735.45"
+   },
+   "0.2": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "1470.90"
+   },
+   "0.25": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "1838.63"
+   },
+   "0.5": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "3677.25"
+   },
+   "1": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "7354.50"
+   },
+   "2": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "14709.00"
+   },
+   "3": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "22063.50"
+   },
+   "5": {
+    "mw": "294.18",
+    "primaryName": "Primary Standard (K₂Cr₂O₇)",
+    "primaryFactor": "294.18",
+    "primaryWt": "36772.50"
+   }
+  },
+  "base": {
+   "mw": "294.18",
+   "primaryName": "Primary Standard (K₂Cr₂O₇)",
+   "primaryFactor": "294.18"
+  }
+ },
+ {
+  "name": "Potassium Bromate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19.76"
+   },
+   "0.01": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "39.53"
+   },
+   "0.02": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "79.06"
+   },
+   "0.025": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "98.82"
+   },
+   "0.05": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "197.64"
+   },
+   "0.1": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "395.28"
+   },
+   "0.2": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "790.55"
+   },
+   "0.25": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "988.19"
+   },
+   "0.5": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "1976.38"
+   },
+   "1": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3952.75"
+   },
+   "2": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "7905.50"
+   },
+   "3": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "11858.25"
+   },
+   "5": {
+    "mw": "167.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19763.75"
+   }
+  },
+  "base": {
+   "mw": "167.00",
+   "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+   "primaryFactor": "158.11"
+  }
+ },
+ {
+  "name": "Potassium Iodate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19.76"
+   },
+   "0.01": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "39.53"
+   },
+   "0.02": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "79.06"
+   },
+   "0.025": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "98.82"
+   },
+   "0.05": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "197.64"
+   },
+   "0.1": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "395.28"
+   },
+   "0.2": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "790.55"
+   },
+   "0.25": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "988.19"
+   },
+   "0.5": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "1976.38"
+   },
+   "1": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3952.75"
+   },
+   "2": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "7905.50"
+   },
+   "3": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "11858.25"
+   },
+   "5": {
+    "mw": "214.00",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19763.75"
+   }
+  },
+  "base": {
+   "mw": "214.00",
+   "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+   "primaryFactor": "158.11"
+  }
+ },
+ {
+  "name": "Sodium Arsenite",
+  "byMolarity": {
+   "0.001": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "6.35"
+   },
+   "0.005": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "31.73"
+   },
+   "0.01": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "63.45"
+   },
+   "0.02": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "126.91"
+   },
+   "0.025": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "158.63"
+   },
+   "0.05": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "317.26"
+   },
+   "0.1": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "634.52"
+   },
+   "0.2": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "1269.05"
+   },
+   "0.25": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "1586.31"
+   },
+   "0.5": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "3172.63"
+   },
+   "1": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "6345.25"
+   },
+   "2": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "12690.50"
+   },
+   "3": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "19035.75"
+   },
+   "5": {
+    "mw": "129.91",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "31726.25"
+   }
+  },
+  "base": {
+   "mw": "129.91",
+   "primaryName": "Iodine (I₂)",
+   "primaryFactor": "253.81"
+  }
+ },
+ {
+  "name": "Titanous Chloride",
+  "byMolarity": {
+   "0.001": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "12.06"
+   },
+   "0.005": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "60.28"
+   },
+   "0.01": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "120.56"
+   },
+   "0.02": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "241.13"
+   },
+   "0.025": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "301.41"
+   },
+   "0.05": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "602.81"
+   },
+   "0.1": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "1205.63"
+   },
+   "0.2": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "2411.25"
+   },
+   "0.25": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "3014.06"
+   },
+   "0.5": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "6028.13"
+   },
+   "1": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "12056.25"
+   },
+   "2": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "24112.50"
+   },
+   "3": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "36168.75"
+   },
+   "5": {
+    "mw": "154.23",
+    "primaryName": "Ferric Ammonium Sulfate",
+    "primaryFactor": "482.25",
+    "primaryWt": "60281.25"
+   }
+  },
+  "base": {
+   "mw": "154.23",
+   "primaryName": "Ferric Ammonium Sulfate",
+   "primaryFactor": "482.25"
+  }
+ },
+ {
+  "name": "Sodium Tetraphenylborate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "7.50"
+   },
+   "0.005": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "37.50"
+   },
+   "0.01": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "75.00"
+   },
+   "0.02": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "150.00"
+   },
+   "0.025": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "187.50"
+   },
+   "0.05": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "375.00"
+   },
+   "0.1": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "750.00"
+   },
+   "0.2": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "1500.00"
+   },
+   "0.25": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "1875.00"
+   },
+   "0.5": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "3750.00"
+   },
+   "1": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "7500.00"
+   },
+   "2": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "15000.00"
+   },
+   "3": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "22500.00"
+   },
+   "5": {
+    "mw": "342.22",
+    "primaryName": "Quaternary Ammonium Salt",
+    "primaryFactor": "300.00",
+    "primaryWt": "37500.00"
+   }
+  },
+  "base": {
+   "mw": "342.22",
+   "primaryName": "Quaternary Ammonium Salt",
+   "primaryFactor": "300.00"
+  }
+ },
+ {
+  "name": "Magnesium Chloride",
+  "byMolarity": {
+   "0.001": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9.31"
+   },
+   "0.005": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46.53"
+   },
+   "0.01": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "93.06"
+   },
+   "0.02": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "186.12"
+   },
+   "0.025": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "232.65"
+   },
+   "0.05": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "465.30"
+   },
+   "0.1": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "930.60"
+   },
+   "0.2": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "1861.20"
+   },
+   "0.25": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "2326.50"
+   },
+   "0.5": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "4653.00"
+   },
+   "1": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9306.00"
+   },
+   "2": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "18612.00"
+   },
+   "3": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "27918.00"
+   },
+   "5": {
+    "mw": "95.21",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46530.00"
+   }
+  },
+  "base": {
+   "mw": "95.21",
+   "primaryName": "EDTA",
+   "primaryFactor": "372.24"
+  }
+ },
+ {
+  "name": "Calcium Chloride",
+  "byMolarity": {
+   "0.001": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9.31"
+   },
+   "0.005": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46.53"
+   },
+   "0.01": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "93.06"
+   },
+   "0.02": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "186.12"
+   },
+   "0.025": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "232.65"
+   },
+   "0.05": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "465.30"
+   },
+   "0.1": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "930.60"
+   },
+   "0.2": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "1861.20"
+   },
+   "0.25": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "2326.50"
+   },
+   "0.5": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "4653.00"
+   },
+   "1": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9306.00"
+   },
+   "2": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "18612.00"
+   },
+   "3": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "27918.00"
+   },
+   "5": {
+    "mw": "110.98",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46530.00"
+   }
+  },
+  "base": {
+   "mw": "110.98",
+   "primaryName": "EDTA",
+   "primaryFactor": "372.24"
+  }
+ },
+ {
+  "name": "Phosphoric Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "1.00"
+   },
+   "0.005": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "5.00"
+   },
+   "0.01": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "10.00"
+   },
+   "0.02": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "20.00"
+   },
+   "0.025": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "25.00"
+   },
+   "0.05": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "50.00"
+   },
+   "0.1": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "100.00"
+   },
+   "0.2": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "200.00"
+   },
+   "0.25": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "250.00"
+   },
+   "0.5": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "500.00"
+   },
+   "1": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "1000.00"
+   },
+   "2": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "2000.00"
+   },
+   "3": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "3000.00"
+   },
+   "5": {
+    "mw": "98.00",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "5000.00"
+   }
+  },
+  "base": {
+   "mw": "98.00",
+   "primaryName": "Sodium Hydroxide (NaOH)",
+   "primaryFactor": "40.00"
+  }
+ },
+ {
+  "name": "Ferrous Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "19.75"
+   },
+   "0.01": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "39.51"
+   },
+   "0.02": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "79.02"
+   },
+   "0.025": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "98.77"
+   },
+   "0.05": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "197.55"
+   },
+   "0.1": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "395.10"
+   },
+   "0.2": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "790.20"
+   },
+   "0.25": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "987.75"
+   },
+   "0.5": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "1975.50"
+   },
+   "1": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "3951.00"
+   },
+   "2": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "7902.00"
+   },
+   "3": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "11853.00"
+   },
+   "5": {
+    "mw": "278.02",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "19755.00"
+   }
+  },
+  "base": {
+   "mw": "278.02",
+   "primaryName": "Potassium Permanganate (KMnO₄)",
+   "primaryFactor": "158.04"
+  }
+ },
+ {
+  "name": "Zinc Chloride",
+  "byMolarity": {
+   "0.001": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9.31"
+   },
+   "0.005": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46.53"
+   },
+   "0.01": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "93.06"
+   },
+   "0.02": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "186.12"
+   },
+   "0.025": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "232.65"
+   },
+   "0.05": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "465.30"
+   },
+   "0.1": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "930.60"
+   },
+   "0.2": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "1861.20"
+   },
+   "0.25": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "2326.50"
+   },
+   "0.5": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "4653.00"
+   },
+   "1": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9306.00"
+   },
+   "2": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "18612.00"
+   },
+   "3": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "27918.00"
+   },
+   "5": {
+    "mw": "136.29",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46530.00"
+   }
+  },
+  "base": {
+   "mw": "136.29",
+   "primaryName": "EDTA",
+   "primaryFactor": "372.24"
+  }
+ },
+ {
+  "name": "Cupric Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19.76"
+   },
+   "0.01": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "39.53"
+   },
+   "0.02": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "79.06"
+   },
+   "0.025": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "98.82"
+   },
+   "0.05": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "197.64"
+   },
+   "0.1": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "395.28"
+   },
+   "0.2": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "790.55"
+   },
+   "0.25": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "988.19"
+   },
+   "0.5": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "1976.38"
+   },
+   "1": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3952.75"
+   },
+   "2": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "7905.50"
+   },
+   "3": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "11858.25"
+   },
+   "5": {
+    "mw": "159.61",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19763.75"
+   }
+  },
+  "base": {
+   "mw": "159.61",
+   "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+   "primaryFactor": "158.11"
+  }
+ },
+ {
+  "name": "Barium Hydroxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5.11"
+   },
+   "0.005": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25.53"
+   },
+   "0.01": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "51.05"
+   },
+   "0.02": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "102.11"
+   },
+   "0.025": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "127.64"
+   },
+   "0.05": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "255.28"
+   },
+   "0.1": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "510.55"
+   },
+   "0.2": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1021.10"
+   },
+   "0.25": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "1276.38"
+   },
+   "0.5": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "2552.75"
+   },
+   "1": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "5105.50"
+   },
+   "2": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "10211.00"
+   },
+   "3": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "15316.50"
+   },
+   "5": {
+    "mw": "171.34",
+    "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+    "primaryFactor": "204.22",
+    "primaryWt": "25527.50"
+   }
+  },
+  "base": {
+   "mw": "171.34",
+   "primaryName": "Potassium Hydrogen Phthalate (KHP)",
+   "primaryFactor": "204.22"
+  }
+ },
+ {
+  "name": "Sodium Bicarbonate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "0.91"
+   },
+   "0.005": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "4.56"
+   },
+   "0.01": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "9.12"
+   },
+   "0.02": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "18.23"
+   },
+   "0.025": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "22.79"
+   },
+   "0.05": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "45.58"
+   },
+   "0.1": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "91.15"
+   },
+   "0.2": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "182.30"
+   },
+   "0.25": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "227.88"
+   },
+   "0.5": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "455.75"
+   },
+   "1": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "911.50"
+   },
+   "2": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "1823.00"
+   },
+   "3": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "2734.50"
+   },
+   "5": {
+    "mw": "84.01",
+    "primaryName": "Hydrochloric Acid (HCl)",
+    "primaryFactor": "36.46",
+    "primaryWt": "4557.50"
+   }
+  },
+  "base": {
+   "mw": "84.01",
+   "primaryName": "Hydrochloric Acid (HCl)",
+   "primaryFactor": "36.46"
+  }
+ },
+ {
+  "name": "Arsenic Trioxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "6.35"
+   },
+   "0.005": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "31.73"
+   },
+   "0.01": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "63.45"
+   },
+   "0.02": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "126.91"
+   },
+   "0.025": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "158.63"
+   },
+   "0.05": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "317.26"
+   },
+   "0.1": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "634.52"
+   },
+   "0.2": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "1269.05"
+   },
+   "0.25": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "1586.31"
+   },
+   "0.5": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "3172.63"
+   },
+   "1": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "6345.25"
+   },
+   "2": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "12690.50"
+   },
+   "3": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "19035.75"
+   },
+   "5": {
+    "mw": "197.84",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "31726.25"
+   }
+  },
+  "base": {
+   "mw": "197.84",
+   "primaryName": "Iodine (I₂)",
+   "primaryFactor": "253.81"
+  }
+ },
+ {
+  "name": "Bromine",
+  "byMolarity": {
+   "0.001": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19.76"
+   },
+   "0.01": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "39.53"
+   },
+   "0.02": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "79.06"
+   },
+   "0.025": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "98.82"
+   },
+   "0.05": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "197.64"
+   },
+   "0.1": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "395.28"
+   },
+   "0.2": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "790.55"
+   },
+   "0.25": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "988.19"
+   },
+   "0.5": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "1976.38"
+   },
+   "1": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3952.75"
+   },
+   "2": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "7905.50"
+   },
+   "3": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "11858.25"
+   },
+   "5": {
+    "mw": "159.81",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19763.75"
+   }
+  },
+  "base": {
+   "mw": "159.81",
+   "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+   "primaryFactor": "158.11"
+  }
+ },
+ {
+  "name": "Magnesium Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9.31"
+   },
+   "0.005": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46.53"
+   },
+   "0.01": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "93.06"
+   },
+   "0.02": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "186.12"
+   },
+   "0.025": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "232.65"
+   },
+   "0.05": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "465.30"
+   },
+   "0.1": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "930.60"
+   },
+   "0.2": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "1861.20"
+   },
+   "0.25": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "2326.50"
+   },
+   "0.5": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "4653.00"
+   },
+   "1": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "9306.00"
+   },
+   "2": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "18612.00"
+   },
+   "3": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "27918.00"
+   },
+   "5": {
+    "mw": "120.37",
+    "primaryName": "EDTA",
+    "primaryFactor": "372.24",
+    "primaryWt": "46530.00"
+   }
+  },
+  "base": {
+   "mw": "120.37",
+   "primaryName": "EDTA",
+   "primaryFactor": "372.24"
+  }
+ },
+ {
+  "name": "Mercuric Nitrate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "1.46"
+   },
+   "0.005": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "7.30"
+   },
+   "0.01": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "14.61"
+   },
+   "0.02": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "29.22"
+   },
+   "0.025": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "36.52"
+   },
+   "0.05": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "73.05"
+   },
+   "0.1": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "146.10"
+   },
+   "0.2": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "292.20"
+   },
+   "0.25": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "365.25"
+   },
+   "0.5": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "730.50"
+   },
+   "1": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "1461.00"
+   },
+   "2": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "2922.00"
+   },
+   "3": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "4383.00"
+   },
+   "5": {
+    "mw": "324.60",
+    "primaryName": "Sodium Chloride (NaCl)",
+    "primaryFactor": "58.44",
+    "primaryWt": "7305.00"
+   }
+  },
+  "base": {
+   "mw": "324.60",
+   "primaryName": "Sodium Chloride (NaCl)",
+   "primaryFactor": "58.44"
+  }
+ },
+ {
+  "name": "Sodium Lauryl Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "11.20"
+   },
+   "0.005": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "56.01"
+   },
+   "0.01": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "112.02"
+   },
+   "0.02": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "224.04"
+   },
+   "0.025": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "280.05"
+   },
+   "0.05": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "560.10"
+   },
+   "0.1": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "1120.20"
+   },
+   "0.2": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "2240.40"
+   },
+   "0.25": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "2800.50"
+   },
+   "0.5": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "5601.00"
+   },
+   "1": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "11202.00"
+   },
+   "2": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "22404.00"
+   },
+   "3": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "33606.00"
+   },
+   "5": {
+    "mw": "288.37",
+    "primaryName": "Benzethonium Chloride",
+    "primaryFactor": "448.08",
+    "primaryWt": "56010.00"
+   }
+  },
+  "base": {
+   "mw": "288.37",
+   "primaryName": "Benzethonium Chloride",
+   "primaryFactor": "448.08"
+  }
+ },
+ {
+  "name": "Potassium Methoxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3.05"
+   },
+   "0.005": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15.27"
+   },
+   "0.01": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "30.53"
+   },
+   "0.02": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "61.06"
+   },
+   "0.025": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "76.33"
+   },
+   "0.05": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "152.65"
+   },
+   "0.1": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "305.30"
+   },
+   "0.2": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "610.60"
+   },
+   "0.25": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "763.25"
+   },
+   "0.5": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "1526.50"
+   },
+   "1": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "3053.00"
+   },
+   "2": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "6106.00"
+   },
+   "3": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "9159.00"
+   },
+   "5": {
+    "mw": "70.13",
+    "primaryName": "Benzoic Acid",
+    "primaryFactor": "122.12",
+    "primaryWt": "15265.00"
+   }
+  },
+  "base": {
+   "mw": "70.13",
+   "primaryName": "Benzoic Acid",
+   "primaryFactor": "122.12"
+  }
+ },
+ {
+  "name": "Trifluoroacetic Acid",
+  "byMolarity": {
+   "0.001": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "1.00"
+   },
+   "0.005": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "5.00"
+   },
+   "0.01": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "10.00"
+   },
+   "0.02": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "20.00"
+   },
+   "0.025": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "25.00"
+   },
+   "0.05": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "50.00"
+   },
+   "0.1": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "100.00"
+   },
+   "0.2": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "200.00"
+   },
+   "0.25": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "250.00"
+   },
+   "0.5": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "500.00"
+   },
+   "1": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "1000.00"
+   },
+   "2": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "2000.00"
+   },
+   "3": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "3000.00"
+   },
+   "5": {
+    "mw": "114.02",
+    "primaryName": "Sodium Hydroxide (NaOH)",
+    "primaryFactor": "40.00",
+    "primaryWt": "5000.00"
+   }
+  },
+  "base": {
+   "mw": "114.02",
+   "primaryName": "Sodium Hydroxide (NaOH)",
+   "primaryFactor": "40.00"
+  }
+ },
+ {
+  "name": "Pyridine",
+  "byMolarity": {
+   "0.001": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "2.51"
+   },
+   "0.005": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "12.56"
+   },
+   "0.01": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "25.11"
+   },
+   "0.02": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "50.23"
+   },
+   "0.025": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "62.79"
+   },
+   "0.05": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "125.57"
+   },
+   "0.1": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "251.15"
+   },
+   "0.2": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "502.30"
+   },
+   "0.25": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "627.88"
+   },
+   "0.5": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "1255.75"
+   },
+   "1": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "2511.50"
+   },
+   "2": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "5023.00"
+   },
+   "3": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "7534.50"
+   },
+   "5": {
+    "mw": "79.10",
+    "primaryName": "Perchloric Acid",
+    "primaryFactor": "100.46",
+    "primaryWt": "12557.50"
+   }
+  },
+  "base": {
+   "mw": "79.10",
+   "primaryName": "Perchloric Acid",
+   "primaryFactor": "100.46"
+  }
+ },
+ {
+  "name": "Hydrazine Sulfate",
+  "byMolarity": {
+   "0.001": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "6.35"
+   },
+   "0.005": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "31.73"
+   },
+   "0.01": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "63.45"
+   },
+   "0.02": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "126.91"
+   },
+   "0.025": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "158.63"
+   },
+   "0.05": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "317.26"
+   },
+   "0.1": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "634.52"
+   },
+   "0.2": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "1269.05"
+   },
+   "0.25": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "1586.31"
+   },
+   "0.5": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "3172.63"
+   },
+   "1": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "6345.25"
+   },
+   "2": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "12690.50"
+   },
+   "3": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "19035.75"
+   },
+   "5": {
+    "mw": "130.12",
+    "primaryName": "Iodine (I₂)",
+    "primaryFactor": "253.81",
+    "primaryWt": "31726.25"
+   }
+  },
+  "base": {
+   "mw": "130.12",
+   "primaryName": "Iodine (I₂)",
+   "primaryFactor": "253.81"
+  }
+ },
+ {
+  "name": "Hydrogen Peroxide",
+  "byMolarity": {
+   "0.001": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "19.75"
+   },
+   "0.01": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "39.51"
+   },
+   "0.02": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "79.02"
+   },
+   "0.025": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "98.77"
+   },
+   "0.05": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "197.55"
+   },
+   "0.1": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "395.10"
+   },
+   "0.2": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "790.20"
+   },
+   "0.25": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "987.75"
+   },
+   "0.5": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "1975.50"
+   },
+   "1": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "3951.00"
+   },
+   "2": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "7902.00"
+   },
+   "3": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "11853.00"
+   },
+   "5": {
+    "mw": "34.01",
+    "primaryName": "Potassium Permanganate (KMnO₄)",
+    "primaryFactor": "158.04",
+    "primaryWt": "19755.00"
+   }
+  },
+  "base": {
+   "mw": "34.01",
+   "primaryName": "Potassium Permanganate (KMnO₄)",
+   "primaryFactor": "158.04"
+  }
+ },
+ {
+  "name": "Chloramine-T",
+  "byMolarity": {
+   "0.001": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3.95"
+   },
+   "0.005": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19.76"
+   },
+   "0.01": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "39.53"
+   },
+   "0.02": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "79.06"
+   },
+   "0.025": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "98.82"
+   },
+   "0.05": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "197.64"
+   },
+   "0.1": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "395.28"
+   },
+   "0.2": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "790.55"
+   },
+   "0.25": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "988.19"
+   },
+   "0.5": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "1976.38"
+   },
+   "1": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "3952.75"
+   },
+   "2": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "7905.50"
+   },
+   "3": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "11858.25"
+   },
+   "5": {
+    "mw": "227.64",
+    "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+    "primaryFactor": "158.11",
+    "primaryWt": "19763.75"
+   }
+  },
+  "base": {
+   "mw": "227.64",
+   "primaryName": "Sodium Thiosulfate (Na₂S₂O₃)",
+   "primaryFactor": "158.11"
+  }
+ },
+ {
+  "name": "Bromocresol Green",
+  "byMolarity": {
+   "0.001": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.005": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.01": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.02": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.025": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.05": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.1": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.2": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.25": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.5": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "1": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "2": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "3": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "5": {
+    "mw": "698.02",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   }
+  },
+  "base": {
+   "mw": "698.02",
+   "primaryName": "N/A (Indicator)",
+   "primaryFactor": "0.00"
+  }
+ },
+ {
+  "name": "Bromothymol Blue",
+  "byMolarity": {
+   "0.001": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.005": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.01": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.02": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.025": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.05": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.1": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.2": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.25": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.5": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "1": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "2": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "3": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "5": {
+    "mw": "624.38",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   }
+  },
+  "base": {
+   "mw": "624.38",
+   "primaryName": "N/A (Indicator)",
+   "primaryFactor": "0.00"
+  }
+ },
+ {
+  "name": "Phenolphthalein",
+  "byMolarity": {
+   "0.001": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.005": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.01": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.02": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.025": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.05": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.1": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.2": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.25": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "0.5": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "1": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "2": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "3": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   },
+   "5": {
+    "mw": "318.33",
+    "primaryName": "N/A (Indicator)",
+    "primaryFactor": "0.00",
+    "primaryWt": "0.00"
+   }
+  },
+  "base": {
+   "mw": "318.33",
+   "primaryName": "N/A (Indicator)",
+   "primaryFactor": "0.00"
+  }
+ }
+]

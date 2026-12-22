@@ -1,0 +1,717 @@
+[
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "10.02",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10029",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.03"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "100",
+   "blank": "0",
+   "factor": "204.22",
+   "mass": [
+    "204.3"
+   ],
+   "vol": [
+    "10.0"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10004",
+     "",
+     ""
+    ],
+    "avg": "0.10004",
+    "rsd": "0.00"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "10.02",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10034",
+     "0.10040",
+     "0.10033"
+    ],
+    "avg": "0.10036",
+    "rsd": "0.03"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "10.02",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.09979",
+     "0.09984",
+     "0.09978"
+    ],
+    "avg": "0.09981",
+    "rsd": "0.03"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "",
+   "mass": [
+    "204.3"
+   ],
+   "vol": [
+    "10.02"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "",
+     ""
+    ],
+    "avg": "",
+    "rsd": ""
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "",
+    "204.9"
+   ],
+   "vol": [
+    "10.02",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10029",
+     "",
+     "0.10028"
+    ],
+    "avg": "0.10029",
+    "rsd": "0.01"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8"
+   ],
+   "vol": [
+    "10.02"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10029",
+     "",
+     ""
+    ],
+    "avg": "0.10029",
+    "rsd": "0.00"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [],
+   "vol": []
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "",
+     ""
+    ],
+    "avg": "",
+    "rsd": ""
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "0.05",
+    "0.05",
+    "0.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "",
+     ""
+    ],
+    "avg": "",
+    "rsd": ""
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "0.01",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "-24.99729",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "-8.26555",
+    "rsd": "-175.31"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "0",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3"
+   ],
+   "vol": [
+    "10.02"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.00000",
+     "",
+     ""
+    ],
+    "avg": "0.00000",
+    "rsd": "0.00"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "150",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3"
+   ],
+   "vol": [
+    "10.02"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.15051",
+     "",
+     ""
+    ],
+    "avg": "0.15051",
+    "rsd": "0.00"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": 99.95,
+   "blank": 0.05,
+   "factor": 204.22,
+   "mass": [
+    204.3,
+    203.8,
+    204.9
+   ],
+   "vol": [
+    10.02,
+    9.99,
+    10.05
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10029",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.03"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "-204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "10.02",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.04"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "0",
+   "mass": [
+    "204.3"
+   ],
+   "vol": [
+    "10.02"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "",
+     ""
+    ],
+    "avg": "",
+    "rsd": ""
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "0",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "10.02",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.04"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.04"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "0",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.04"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9"
+   ],
+   "vol": [
+    "-10",
+    "9.99",
+    "10.05"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.04"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "-204.22",
+   "mass": [
+    "204.3",
+    "203.8"
+   ],
+   "vol": [
+    "10.02",
+    "9.99"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "",
+     "",
+     ""
+    ],
+    "avg": "",
+    "rsd": ""
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "abc",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8"
+   ],
+   "vol": [
+    "10.02",
+    "9.99"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.09979",
+     "0.09984",
+     ""
+    ],
+    "avg": "0.09982",
+    "rsd": "0.04"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "abc",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8"
+   ],
+   "vol": [
+    "10.02",
+    "9.99"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10034",
+     "0.10040",
+     ""
+    ],
+    "avg": "0.10037",
+    "rsd": "0.04"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "203.8",
+    "204.9",
+    "200"
+   ],
+   "vol": [
+    "10.02",
+    "9.99",
+    "10.05",
+    "10"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10029",
+     "0.10035",
+     "0.10028"
+    ],
+    "avg": "0.10031",
+    "rsd": "0.03"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "204.3",
+    "204.3",
+    "204.3"
+   ],
+   "vol": [
+    "10.02",
+    "10.02",
+    "10.02"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.10029",
+     "0.10029",
+     "0.10029"
+    ],
+    "avg": "0.10029",
+    "rsd": "0.00"
+   }
+  }
+ },
+ {
+  "endpoint": "solution_std",
+  "request": {
+   "purity": "99.95",
+   "blank": "0.05",
+   "factor": "204.22",
+   "mass": [
+    "1",
+    "2",
+    "3"
+   ],
+   "vol": [
+    "10",
+    "20",
+    "30"
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "molarities": [
+     "0.00049",
+     "0.00049",
+     "0.00049"
+    ],
+    "avg": "0.00049",
+    "rsd": "0.17"
+   }
+  }
+ }
+]

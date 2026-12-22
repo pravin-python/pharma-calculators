@@ -1,0 +1,672 @@
+product_card
+actives_card
+strengths_card
+test_prep_card
+std_prep_card
+impurities_card
+studies_card
+glassware_card
+a1
+Losartan Potassium
+a2
+Hydrochlorothiazide
+s1
+50/12.5 mg
+s2
+100/25 mg
+50
+12.5
+VAL-ASSAY-2026-001
+100
+i1
+Losartan related impurity
+i2
+Chlorothiazide (HCTZ Imp A)
+I<1,f>
+, 
+
+p.to!==$&&A.aL()
+p.to=new A.e(new A.v(s,B.t,B.r),q)
+s=p.p1
+r=s.Q
+r=r==null?null:B.e.j(r)
+if(r==null)r=
+az<2>
+API
+Loaded Paracetamol API assay example. Check Parameters and Glassware, then press Calculate.
+Loaded Losartan + Hydrochlorothiazide assay example. Check Parameters and Glassware, then press Calculate.
+protocol
+example
+mindmap
+clear
+Design \xb7 ICH Q2(R2) multi-active
+View protocol
+More
+Author ICH Q2(R2) protocol
+Load example
+Preparation flow
+Clear / reset all
+Export PDF
+Assay Validation
+Print / Export PDF
+More actions
+Assay validation
+assay
+productName
+protocolNumber
+methodId
+],t.N,t.z),i),$async$Cf)
+case 10:e.a=b
+p=2
+s=9
+break
+case 7:p=6
+f=o.pop()
+m=A.bi(f)
+g=n.c
+if(g==null){s=1
+break}g=g.af(t.I).f
+g.cd(A.fv(null,null,null,B.fd,null,B.ab,null,A.c(m instanceof A.lq?m.a:
+Formulation
+Potency (%)
+Conversion factor
+API / substance name
+Product name
+e.g. Paracetamol (API)
+e.g. Losartan Potassium + Hydrochlorothiazide Tablets 50/12.5 mg
+e.g. VAL-ASSAY-2026-001
+Protocol / reference no. (optional)
+Method type (Formulation or API) and identification
+Product & Protocol
+
+j=A.a([],q)
+for(i=a4.a2,g=a4.ab,f=a4.a6,e=0;e<m.length;e=d){d=e+1
+c=f.h(0,m[e].a)
+c.toString
+b=m.length>1?new A.b0s(a4,e):a5
+a=i.h(0,m[e].a)
+a.toString
+a0=g.h(0,m[e].a)
+a0.toString
+j.push(new A.nB(
++d,new A.pX(c,a5,b0,!1,
+,a5,new A.b0t(a4,e),!0,a5,a5,a5),a5,a5,a5,b,A.a([new A.eA(A.a([new A.hA(a7,a,b0,!0,a5,a5,new A.b0E(a4,e),a5),new A.hA(a8,a0,b0,!0,a5,a5,new A.b0P(a4,e),a5)],q),a5)],q),b0,!1,a5))}j.push(new A.pW(
+,new A.b0W(a4),a5))
+s=A.a([s,p,a4.IB(B.hL,
+,A.o(j,B.W,B.i,B.j),
++l+
++k,b0,
+Active Ingredients
+
+j=A.a([],q)
+for(e=0;e<p.length;++e)j.push(a4.aCa(e,b0))
+j.push(new A.pW(
+,new A.b0X(a4),a5))
+s.push(a4.IB(B.av6,
+Dosage Strengths & Validation Target
+Test Preparation (API sample)
+Test Preparation (as in method)
+Weigh API sample into a flask, then dilute
+Sample powder equivalent to the active into a flask, then dilute
+API sample weight (mg)
+Powder equiv. to (mg)
+Into flask (mL)
+av.E
+Equivalent of active
+25
+mg
+Into primary standard flask (mL)
+Working standard weight of each active, flask and dilution
+Standard Preparation (working standard)
+None
+ies
++k
+l=k}k=A.a([],q)
+if(p.length===0)k.push(B.bzj)
+for(j=a4.ad,i=a4.bN,g=a4.aV,f=t.Kk,c=A.R(m).i(
+),b=c.i(
+),e=0;e<p.length;e=d){d=e+1
+a=g.h(0,p[e].a)
+a.toString
+a0=A.a([],q)
+if(m.length!==0){a2=B.f.dv(m,new A.b0L(a4,e))?p[e].c:B.f.ga8(m).a
+a3=A.H(new A.I(m,new A.b0M(),c),b)
+a0.push(new A.xd(
+,a2,a3,new A.b0N(a4),new A.b0O(a4,e),b0,a5,f))}a0.push(B.ac)
+a2=j.h(0,p[e].a)
+a2.toString
+a3=i.h(0,p[e].a)
+a3.toString
+a0.push(new A.eA(A.a([new A.hA(a7,a2,b0,!0,a5,a5,new A.b0Q(a4,e),a5),new A.hA(a8,a3,b0,!0,a5,a5,new A.b0R(a4,e),a5)],q),a5))
+k.push(new A.nB(
++d,new A.pX(a,a5,b0,!1,
+,a5,new A.b0S(a4,e),!0,a5,a5,a5),a5,a5,a5,new A.b0T(a4,e),a0,b0,!1,a5))}k.push(new A.pW(
+,new A.b0U(a4),a5))
+s.push(a4.IB(B.jN,
+,A.o(k,B.W,B.i,B.j),l,b0,
+Impurities for Specificity (optional)
+Next: select parameters
+Strength (e.g. 50/12.5 mg)
+Target
+Avg unit weight (mg)
+Placebo per unit (mg)
+Levels (% of test conc.)
+Preparations
+auto
+Standard preparations for replicate injections (system suitability / system precision).
+Standard preps
+System Precision (SST)
+API sample spiked with impurities.
+Sample spiked with impurities, plus placebo.
+Impurity spike (% of assay)
+Individual impurity solutions
+Placebo preparation for each strength
+Specificity
+Prepared from
+Calibration levels around the nominal test concentration.
++j.length+
+,b),B.Y,A.Q7(
+,a4,
+,j,3,i)],o),B.W,B.i,B.j),l,B.t1,a4,new A.b1N(r,a2),
+,n)
+l=a2.y
+j=c.fr
+j===$&&A.b()
+j=A.a([A.bP(j,b,a4,!0,a0,new A.b1O(c,a2),b)],o)
+h=s?b:new A.kh(a2.Q,
+,b,new A.b1P(r,a2),a4,b)
+l=A.fT(
+,h,j,B.t_,a4,new A.b1n(r,a2),
+,l)
+j=a2.as
+h=c.fx
+h===$&&A.b()
+j=A.fT(
+,b,A.a([A.bP(h,b,a4,!0,a0,new A.b1o(c,a2),b)],o),B.rT,a4,new A.b1p(r,a2),
+,j)
+h=s?
+Recovery across the assay range from placebo matrix.
+Spiking mode
+Preps per level
++m.length+
+,m,2,i)],o)
+if(k&&c.z.length>1){m=a2.cy
+B.f.v(i,A.a([B.ac,new A.kh(m,
+Lowest strength at the lowest level and highest strength at the highest, each in its own placebo \u2014 the extreme excipient-to-API ratios.
+Accuracy (Recovery)
+Assay under deliberate chromatographic variations.
+Conditions
+Robustness
+Confirmation at the lowest and highest accuracy levels.
+Replicates
+Range
+Centrifuged vs filtered (membrane adsorption).
+Filters
+Filter Study
+Standard and unspiked test solution over time.
+Solution Stability
+Units
+First flask
+mL
+Aliquot
+Dilute to
+Single-unit assay preparations (optional).
+Content Uniformity (USP <905>)
+Next: glassware & weighing
+Volumetric pipettes available (mL, comma-separated)
+Volumetric flasks available (mL, comma-separated)
+Largest flask (mL)
+blank = smallest pipette
+Minimum pipette volume (mL)
+Allowed shift from target (%)
+Active stock min (mg)
+Active stock max (mg)
+Impurity stock min (mg)
+Impurity stock max (mg)
+e.g. 10.0
+Largest graduated pipette (mL)
+Correct standard weights for potency
+Available pipettes and flasks, weight ranges and balance limit
+Weighing & Glassware
+Enter preparations
+Select validation parameters
+Check glassware, then Calculate
+Go to Glassware
+dm<1>
+Nominal test concentration (API)
+Nominal test concentration (
+}else s=
+all
+All solutions
+Assay_Preparation_Flow.pdf
+Assay_Validation_
+)+
+),$async$Cd)
+case 6:case 1:return A.Y(q,r)}})
+return A.Z($async$Cd,r)}}
+A.b2o.prototype={
+$1(a){var s
+if(a==null)s=
+Paracetamol (API)
+VAL-ASSAY-API-001
+Paracetamol
+4-Aminophenol
+weigh
+1.0
+I<1,m>
+10
+2.0
+)
+r.x.su(
+)
+s=r.y
+B.f.S(s)
+s.push(new A.iv(
+API 1
+100 mg
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+
+p=
++q+
++p+
+
+q=p}else q=
++s.z.length+
+
+if(r)r=
+
+else{r=s.z
+r=
++(r.length!==0?B.f.f5(r,new A.b2p(s),new A.b2q(s)).b:
+)}if(s.H)p=
+
+else p=s.f?
+Calculate
++(r.length+1)
+r.push(new A.iv(
++q,
++q,100,1))
+s.EA()
+s.u8()
+s.cv()},
+$S:0}
+A.b0X.prototype={
+$0(){var s=this.a
+s.q(new A.b0f(s))},
+$S:0}
+A.b0f.prototype={
+$0(){var s=this.a,r=s.z,q=
++(r.length+1)
+r.push(A.F5(300,
++q,null,
++(r.length+1),p=s.y
+p=p.length!==0?B.f.ga8(p).a:
+
+r.push(new A.pm(
+stock
+Separate stock
+Standard stock
+Direct weighing
+Stock spiking
+),t.s),new A.b_V(),t.uG).nd(0,new A.b_W())
+s=A.oe(s,s.$ti.i(
+),t.i)
+s=A.H(s,A.q(s).i(
+))
+q.a=s
+r.cv()},
+$S:1}
+A.b_V.prototype={
+$1(a){return A.aa(B.l.J(a))},
+$S:62}
+A.b_W.prototype={
+$1(a){return a!=null&&a>0},
+$S:356}
+A.b_Y.prototype={
+$1(a){var s,r=this.a,q=r.p1
+q===$&&A.b()
+s=new A.I(A.a(a.split(
+),t.s),new A.b_T(),t.uG).nd(0,new A.b_U())
+s=A.oe(s,s.$ti.i(
+ \xb5g/mL
+buffer_mass
+conc
+volume
+mM
+molWt
+
+m=p.e.a.a
+if(m.length===0)m=
+
+l=p.f.a.a
+if(l.length===0)l=
+
+k=t.s
+j=A.a([
+Value
+Buffer Name
+Target pH
+Not specified
+Salt/Acid Used
+Molecular Weight
+ g/mol
+Desired Concentration
++n],k),A.a([
+,l+
+],k),A.a([
+,o+
+],k)],t.E)
+j=p.z.e
+i=h.a.a
+s=3
+return A.Q(A.ev(A.a([new A.ba(
+,null,k),new A.ba(
+,B.l.kU(j,
+,i.length===0?
+pH 
+Buffer Preparation Report
+desired pH
+Example
+Buffer salt
+optional
+Molecular weight
+\u2013
+Buffer
+
+m=A.T(B.A,k.e,!1,!0,j,
+,!0,new A.b3g(k),j,m,j)
+n=n?1:0
+g=A.a([p,A.ak(B.X,new A.aZ(A.a([m,new A.n(B.hJ,new A.dI(B.bhg,n,new A.b3h(k),!1,j),j),A.T(B.A,g,!1,!0,j,
+,!0,new A.b3i(k),j,
+,j)],q),4,16,14,j),j,j,j,!0,
+)],q)
+r=!r
+if(r)g.push(A.ak(B.X,A.aW(j,new A.b3j(h),B.bsU,14,j,!1,0,j,3,8,!0,j,!1),j,j,j,!1,
+))
+if(r&&k.as>0){r=h.d
+p=B.e.t(k.as,4)
+n=B.e.t(k.as,4)
+m=B.e.t(f*0.8,0)
+l=h.e
+o=o.a.a
+g.push(A.ak(B.X,A.o(A.a([new A.eu(
+,r,p+
+,B.cC,j),B.b0,new A.Ge(A.a([
++n+
++r+
++m+
+,B.l.kU(l,i,o.length===0?i:
++o),
++A.iz(f,2)+
+],t.s),j)],q),B.W,B.i,B.j),j,j,j,!0,
+))}return A.dY(s,new A.bO(g,20,j),j,
+,j,
+mass
+0.05
+1000
+6.8
+Buffer Preparation
+Export to PDF
+1. Select Buffer System
+Primary Salt/Acid
+Description
+2. Concentration & Volume Parameters
+Parameter
+Value & Units
+Target Concentration
+e.g. 0.05
+Final Buffer Volume (mL)
+e.g. 1000
+Target pH (Optional)
+e.g. 6.8
+Formula: Mass (g) = Molarity (mol/L) \xd7 Volume (L) \xd7 MW (g/mol)
+3. Preparation Recipe & Calculated Mass
+Required Salt Weight
+ g
+Weigh exactly 
+ g of 
+ and dissolve it in approximately 
+ mL of purified water.
+Dissolve Salt
+Adjust pH
+Transfer the solution to a volumetric flask and make up the volume to 
+ mL with purified water. Mix thoroughly.
+Make up Volume
+Select a buffer above to view the chemical details and preparation recipe.
+Search buffer (e.g. Phosphate, Acetate)...
+,s,s,s,s,A.d().$3$color$fontSize$fontWeight(r,12,B.u),s,s),s,s),A.be(A.c(
+,s,s,s,s,A.d().$3$color$fontSize$fontWeight(r,12,B.u),s,s),s,s)],t.p)},
+$S:767}
+A.b3w.prototype={
+$1(a){var s
+if(a!=null){s=this.a
+s.q(new A.b3o(s,a))}},
+$S:76}
+A.b3o.prototype={
+$0(){var s=this.a
+s.Q=this.b
+s.tt()},
+$S:0}
+A.b3d.prototype={
+$1(a){var s=a==null?null:a.a
+return s==null?
+:s},
+$S:768}
+A.b3e.prototype={
+$1(a){var s=this.a
+s.q(new A.b3c(s,a))
+s.tt()},
+$S:769}
+A.b3c.prototype={
+$0(){var s=this.a,r=s.z=this.b
+r=r==null?null:r.a
+if(r==null)r=
+spikes_card
+loq_lod_card
+weighing_card
+impurity_stocks_card
+Paracetamol Tablets 500 mg
+500
+0.10
+
+n.p(0,i,new A.e(new A.v(h,B.t,B.r),$.G()))}p.b9(i,new A.b9Z(g,j))
+o.b9(i,new A.ba_(g,j))
+if(!q.a5(i)){h=j.r
+if(h!=null)h=B.e.aE(h,1)===0?B.n.j(B.e.L(h)):B.e.j(h)
+else h=
+aY<2>
+API-1
+cG<1,2>
+Loaded Paracetamol tablets validation example.
+Loaded Paracetamol tablets example. Check Parameters and Approach, then press Calculate.
+[,;\\s]+
+aD<F.E>
+I<1,C?>
+F.E
+I<1,aB<f,ao>>
+drugName
+standardWeight
+standardDilution1
+standardVolTaken2
+standardDilution2
+sampleWeight
+sampleDilution1
+knownImpurities
+Related Substances Product
+rs
+activeName
+],t.N,t.z),i),$async$z8)
+case 10:e.a=b
+p=2
+s=9
+break
+case 7:p=6
+f=o.pop()
+m=A.bi(f)
+g=n.c
+if(g==null){s=1
+break}g=g.af(t.I).f
+g.cd(A.fv(null,null,null,B.fd,null,B.ab,null,A.c(m instanceof A.lq?m.a:
+RS Validation
+Design \xb7 ICH Q2(R2) & USP <41>
+Print / Export PDF Protocol
+More Actions
+b8<1>
+aD<1>
+Calculating\u2026
+Changes not applied
+Check inputs
+Up to date
+Not calculated
+Related substances by HPLC
+ICH Q2(R2)
+ \xb7 
+Export
+PDF report
+Validation protocol
+ICH Q2(R2) Protocol & SOP Author
+Send impurities to RS Calculator
+Recalculate
++h.b.a:j
+n=A.a([null,n,g?
+RS Validation Design
+No design yet
+Fill in the sample, impurities and parameters on the Design tab, then press Calculate.
+e.g. Paracetamol
+Active ingredient (API) name
+e.g. Paracetamol Tablets 500 mg
+Product / study name
+Drug substance and finished product
+Product
+Sample equivalent to API
+Primary flask
+ mg
+ mL
+Sample
+Test preparation
+ (
+ % of test)
+Standard weight
+Stock flask
+Standard potency
+,p),A.T(B.A,q.fx,!1,!0,p,
+,!0,o,p,
+,p)],r)
+l=B.l.J(l.a.a)
+s=B.l.J(s.a.a)
+return A.ak(B.X,A.o(A.a([new A.n(B.fW,new A.aZ(o,4,16,14,p),p),q.a98(m,l+
+,q.gEs(),s+
+Stock
+Standard preparation
+Add dilution step
+Unknown limit = standard level
+Add impurity
++(q+1),
+,o,!1,
+Injections
+)
+a0=t.p
+a1=A.o(A.a([new A.py(f5.ax,
+,f4,new A.b8_(s,f5),!1,f4),new A.py(f5.ch,
+,f4,new A.b87(s,f5),!1,f4)],a0),B.I,B.i,B.aj)
+if(f5.ax){a2=f3.ab
+a2===$&&A.b()
+a2=p.$2(a2,new A.b88(f3,f5))}else a2=r.$0()
+a3=r.$0()
+a4=k.$0()
+a5=f5.c
+a6=r.$0()
+a7=q.$1(
+)
+a8=o.$1(
+)
+a9=f3.aV
+a9===$&&A.b()
+a9=p.$2(a9,new A.b89(f3))
+b0=n.$1(
+)
+b1=k.$0()
+b2=f5.c?
+The levels
+)
+b6=r.$0()
+b7=r.$0()
+b8=f5.c?n.$1(
+):r.$0()
+b9=l.$2(f3.to.e,
+LOQ
+At least 1 recovery level is required.
+System precision
+Replicate injections of the standard
+Individual impurities and spiked test
+LOQ & LOD
+Every impurity and the API
+Linearity
+Method precision
+Independent spiked preparations
+Intermediate precision
+Another day, analyst or column
+Accuracy / recovery
+Preps per level, LOQ and each level
+Varied chromatographic conditions
+Solution stability
+Bench / autosampler, re-injected
+),new A.py(f5.go,
+,f4,new A.b83(s,f5),!1,f4),r.$0(),r.$0(),k.$0()])],t.B_)
+f1=new A.aD(f0,new A.b84(),t.pp).gI(0)
+a0=A.a([],a0)
+for(f2=0;f2<=m;++f2)a0.push(f2===0?r.$0():B.bX)
+f5=A.a([B.al4,B.akK,B.aii,B.aih,B.alV,B.alw,B.an8],t.a)
+for(f2=0;f2<m;){++f2
+f5.push(new A.u(
++f2+
+,64,1,B.G,!1))}f5.push(B.Is)
+return A.ak(B.X,A.aW(f4,new A.b85(f0,r,a0),f5,14,f4,!1,1180,f4,9,9,!0,new A.b86(f0),!1),f4,
++f1+
+,f4,!1,
+)},
+aIl(){var s,r,q=this,p=null,o=new A.b6S(q)
+if(q.bT){s=!$.a3().a.d
+r=s?B.b8:B.bd
+r=new A.dw(
+,r,s?B.co:B.cw,p)
+s=r}else{s=$.a3().a
+s=new A.dw(
+,s.ay,s.x,p)}r=t.p
+return A.ak(B.X,A.o(A.a([new A.Hi(A.D(A.a([o.$4(B.LH,
+Min. standard
+Saves expensive standard (about 3\u20135 mg), compact 10\u201325 mL flasks.
+Balanced
+Standard
+Routine weights (about 5\u201312 mg), 25\u201350 mL flasks, standard pipettes.
+Accurate
+Highest precision
+Robust weights (10\u201325 mg or more), bulb pipettes only, U below 1.0 %.
+Auto-size for the study (zero shortfall)
+Sizes raw stocks and the mix flask to cover every replicate run (recovery 3 \xd7 3, precision 6 \xd7, \u2026).
+How impurity stocks and spiking intermediates are designed
+Design approach
+Bulb (volumetric) pipettes, mL \u2014 sizes above the largest pipette volume are greyed
+Volumetric flasks, mL
+1, 2, 3, 4, 5, 10
+Other pipette sizes (type a list, mL)
+10, 25, 50, 100
+Other flask sizes (type a list, mL)
+Minimum pipette volume
+250
+Largest designed flask
+Largest pipette volume (all pipettes)
+Weights are adjusted to hit the target exactly.
+Weights are kept at rounded values.
+Allow graduated pipettes (0.1 mL steps)
+Fine-tune stock weights (0.1 mg steps)
+Each solution is designed by choosing the flask and the volumes together. Bulb pipettes are preferred; 0.1 mL graduated volumes are used when they hit the target more exactly. Pipetted volumes stay between 
+ mL and 
+ mL \u2014 below the minimum an intermediate dilution is added instead.
+Click a size to add or remove it \xb7 the design uses only these
+Glassware available
+Each stock is weighed within this range (the flask is chosen so the weight fits). The balance minimum weight (USP <41>) is checked against every weight, and the weighing uncertainty feeds the U (k=2) of each solution.
+Impurity weight, minimum
+Impurity weight, maximum
+Not checked
+Balance min. weight (USP <41>)

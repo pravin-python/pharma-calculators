@@ -1,0 +1,9746 @@
+[
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 150,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 37,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 5000,
+       "limitPpm": 5,
+       "foundPpm": 1,
+       "pct": 20,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 0.15,
+       "foundPpm": 50,
+       "pct": 33333.333333333336,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.037,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 0.15,
+       "foundPpm": 40,
+       "pct": 26666.666666666668,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "foundPpm": 100,
+       "pct": 10000000,
+       "pass": false
+      }
+     ],
+     "total": 10060020,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 100,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "40"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "limitPpb": 0.001,
+       "aiSplitPct": 100,
+       "specPpm": 1e-06,
+       "specPpb": 0.001
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.0265,
+       "limitPpb": 26.5,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 26.5,
+       "limitPpm": 0.0265,
+       "limitPpb": 26.5,
+       "aiSplitPct": 0.01,
+       "specPpm": 2.65e-06,
+       "specPpb": 0.00265
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 5,
+       "limitPpb": 5000,
+       "aiSplitPct": 40,
+       "specPpm": 2,
+       "specPpb": 2000
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.0265,
+       "limitPpb": 26.5,
+       "aiSplitPct": 50,
+       "specPpm": 0.01325,
+       "specPpb": 13.25
+      }
+     ],
+     "totalSplitPct": 190.01,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "limitPpb": 66.25,
+       "aiSplitPct": 0.01,
+       "specPpm": 6.625000000000001e-06,
+       "specPpb": 0.006625000000000001
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 1,
+       "limitPpb": 1000,
+       "aiSplitPct": 25,
+       "specPpm": 0.25,
+       "specPpb": 250
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "limitPpb": 66.25,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.24,
+       "limitPpb": 240,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.045,
+       "limitPpb": 45,
+       "aiSplitPct": 100,
+       "specPpm": 0.045,
+       "specPpb": 45
+      }
+     ],
+     "totalSplitPct": 125.01,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 96,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 1,
+     "limitPpm": 0.02,
+     "limitPpb": 20,
+     "compoundNames": [
+      "A",
+      "NDMA",
+      "A",
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 32,
+     "extra": "abc"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.00375,
+       "limitPpb": 3.75,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 0.001,
+       "limitPpm": 2.5e-06,
+       "limitPpb": 0.0025,
+       "aiSplitPct": 10,
+       "specPpm": 2.5000000000000004e-07,
+       "specPpb": 0.00025000000000000006
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.0925,
+       "limitPpb": 92.5,
+       "aiSplitPct": 50,
+       "specPpm": 0.04625,
+       "specPpb": 46.25
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "limitPpb": 80,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "limitPpb": 80,
+       "aiSplitPct": 50,
+       "specPpm": 0.04,
+       "specPpb": 40
+      }
+     ],
+     "totalSplitPct": 110,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 150,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.018,
+       "limitPpb": 18,
+       "aiSplitPct": 100,
+       "specPpm": 0.018,
+       "specPpb": 18
+      }
+     ],
+     "totalSplitPct": 100,
+     "splitsValid": true
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 0.001,
+     "limitPpm": 2.5e-06,
+     "limitPpb": 0.0025,
+     "compoundNames": [
+      "",
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 5000,
+       "limitPpm": 100,
+       "limitPpb": 100000,
+       "aiSplitPct": 50,
+       "specPpm": 50,
+       "specPpb": 50000
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 8,
+       "limitPpb": 8000,
+       "aiSplitPct": 50,
+       "specPpm": 4,
+       "specPpb": 4000
+      }
+     ],
+     "totalSplitPct": 100,
+     "splitsValid": true
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 37,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.265,
+       "limitPpb": 265,
+       "aiSplitPct": 25,
+       "specPpm": 0.06625,
+       "specPpb": 66.25
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "limitPpb": 180,
+       "aiSplitPct": 50,
+       "specPpm": 0.09,
+       "specPpb": 90
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.37,
+       "limitPpb": 370,
+       "aiSplitPct": 10,
+       "specPpm": 0.037,
+       "specPpb": 37
+      }
+     ],
+     "totalSplitPct": 85,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 15,
+       "limitPpb": 15000,
+       "aiSplitPct": 10,
+       "specPpm": 1.5,
+       "specPpb": 1500
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.01,
+       "limitPpb": 10,
+       "aiSplitPct": 10,
+       "specPpm": 0.001,
+       "specPpb": 1
+      }
+     ],
+     "totalSplitPct": 20,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 3,
+       "foundPpm": 25,
+       "pct": 833.3333333333334,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 100,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      }
+     ],
+     "total": 833.3333333333334,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 1,
+     "limitPpm": 0.0025,
+     "limitPpb": 2.5,
+     "compoundNames": [
+      "A",
+      "A",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "40"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.015,
+       "limitPpb": 15,
+       "aiSplitPct": 40,
+       "specPpm": 0.006,
+       "specPpb": 6
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": 0.01,
+       "specPpm": 0.00015000000000000001,
+       "specPpb": 0.15000000000000002
+      }
+     ],
+     "totalSplitPct": 40.01,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 26.5,
+     "limitPpm": 0.0265,
+     "limitPpb": 26.5,
+     "compoundNames": [
+      "",
+      "",
+      "NDMA",
+      "A",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 96,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "limitPpb": 96,
+       "aiSplitPct": 1,
+       "specPpm": 0.00096,
+       "specPpb": 0.9600000000000001
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 5,
+       "limitPpb": 5000,
+       "aiSplitPct": 25,
+       "specPpm": 1.25,
+       "specPpb": 1250
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "limitPpb": 1,
+       "aiSplitPct": 0.05,
+       "specPpm": 5e-07,
+       "specPpb": 0.0005
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "limitPpb": 1.5,
+       "aiSplitPct": 1,
+       "specPpm": 1.5e-05,
+       "specPpb": 0.015000000000000001
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "limitPpb": 0.001,
+       "aiSplitPct": 0.05,
+       "specPpm": 5e-10,
+       "specPpb": 5.000000000000001e-07
+      }
+     ],
+     "totalSplitPct": 27.1,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 96,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "X",
+     "potentAi": 18,
+     "limitPpm": 0.018,
+     "limitPpb": 18,
+     "compoundNames": [
+      "NDMA",
+      "A",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "foundPpm": 40,
+       "pct": 10000,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "foundPpm": 40,
+       "pct": 10000,
+       "pass": false
+      }
+     ],
+     "total": 20000,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 96,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 1,
+       "foundPpm": 0.01,
+       "pct": 1,
+       "pass": true
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "foundPpm": 100,
+       "pct": 2666.666666666667,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.24,
+       "foundPpm": 100,
+       "pct": 41666.66666666667,
+       "pass": false
+      }
+     ],
+     "total": 44334.333333333336,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 100,
+       "limitPpm": 1,
+       "foundPpm": 40,
+       "pct": 4000,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "foundPpm": 0.01,
+       "pct": 5.555555555555556,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.015,
+       "foundPpm": 25,
+       "pct": 166666.6666666667,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.37,
+       "foundPpm": 10,
+       "pct": 2702.702702702703,
+       "pass": false
+      }
+     ],
+     "total": 173374.92492492494,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 100,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 96,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 1.5,
+       "foundPpm": 0.01,
+       "pct": 0.6666666666666667,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 4,
+       "foundPpm": 0.05,
+       "pct": 1.25,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.37,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "foundPpm": 25,
+       "pct": 2604.166666666667,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 15,
+       "foundPpm": 60,
+       "pct": 400,
+       "pass": false
+      }
+     ],
+     "total": 3006.0833333333335,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 32,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": 60,
+       "specPpm": 0.8999999999999999,
+       "specPpb": 899.9999999999999
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.032,
+       "limitPpb": 32,
+       "aiSplitPct": 0.05,
+       "specPpm": 1.6e-05,
+       "specPpb": 0.016
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "limitPpb": 0.001,
+       "aiSplitPct": 60,
+       "specPpm": 6e-07,
+       "specPpb": 0.0006
+      }
+     ],
+     "totalSplitPct": 120.05,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 37,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 0.001,
+       "limitPpm": 1e-05,
+       "limitPpb": 0.01,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.32,
+       "limitPpb": 320,
+       "aiSplitPct": 1,
+       "specPpm": 0.0032,
+       "specPpb": 3.2
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "limitPpb": 960,
+       "aiSplitPct": 0.05,
+       "specPpm": 0.00048,
+       "specPpb": 0.48000000000000004
+      }
+     ],
+     "totalSplitPct": 1.05,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 1,
+       "limitPpb": 1000,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.0025,
+       "limitPpb": 2.5,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      }
+     ],
+     "totalSplitPct": 0,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 1.5,
+       "foundPpm": 40,
+       "pct": 2666.666666666667,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 4,
+       "foundPpm": 25,
+       "pct": 625,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 4,
+       "foundPpm": 0.01,
+       "pct": 0.25,
+       "pass": true
+      }
+     ],
+     "total": 3291.916666666667,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 100,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": ""
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 1,
+     "limitPpm": 0.001,
+     "limitPpb": 1,
+     "compoundNames": [
+      "NDMA",
+      "",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 400,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 0.15,
+       "foundPpm": 1,
+       "pct": 666.6666666666667,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "foundPpm": 25,
+       "pct": 6250,
+       "pass": false
+      }
+     ],
+     "total": 6916.666666666667,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "limitPpb": 180,
+       "aiSplitPct": 50,
+       "specPpm": 0.09,
+       "specPpb": 90
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "limitPpb": 180,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      }
+     ],
+     "totalSplitPct": 50,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 96,
+     "extra": ""
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1,
+     "extra": "100"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 400,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "limitPpb": 96,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 100,
+       "limitPpm": 0.1,
+       "limitPpb": 100,
+       "aiSplitPct": 0.05,
+       "specPpm": 5e-05,
+       "specPpb": 0.05
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "limitPpb": 1,
+       "aiSplitPct": 100,
+       "specPpm": 0.001,
+       "specPpb": 1
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "limitPpb": 400,
+       "aiSplitPct": 50,
+       "specPpm": 0.2,
+       "specPpb": 200
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "limitPpb": 400,
+       "aiSplitPct": 1,
+       "specPpm": 0.004,
+       "specPpb": 4
+      }
+     ],
+     "totalSplitPct": 151.05,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 1,
+     "limitPpm": 0.02,
+     "limitPpb": 20,
+     "compoundNames": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 5000,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 1,
+     "limitPpm": 0.01,
+     "limitPpb": 10,
+     "compoundNames": [
+      "A",
+      "A",
+      "NDMA",
+      "NDMA",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 400,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 8,
+       "foundPpm": 50,
+       "pct": 625,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.02,
+       "foundPpm": 0.05,
+       "pct": 250,
+       "pass": false
+      }
+     ],
+     "total": 875,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 100,
+     "extra": "abc"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 0.15,
+       "limitPpb": 150,
+       "aiSplitPct": 50,
+       "specPpm": 0.075,
+       "specPpb": 75
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.032,
+       "limitPpb": 32,
+       "aiSplitPct": 40,
+       "specPpm": 0.0128,
+       "specPpb": 12.8
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 0.1,
+       "limitPpb": 100,
+       "aiSplitPct": 25,
+       "specPpm": 0.025,
+       "specPpb": 25
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 0.1,
+       "limitPpb": 100,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": 60,
+       "specPpm": 0.8999999999999999,
+       "specPpb": 899.9999999999999
+      }
+     ],
+     "totalSplitPct": 175,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 96,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.24,
+       "limitPpb": 240,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "limitPpb": 66.25,
+       "aiSplitPct": 50,
+       "specPpm": 0.033125,
+       "specPpb": 33.125
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 0.375,
+       "limitPpb": 375,
+       "aiSplitPct": 0.05,
+       "specPpm": 0.0001875,
+       "specPpb": 0.1875
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "limitPpb": 3750,
+       "aiSplitPct": 40,
+       "specPpm": 1.5,
+       "specPpb": 1500
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 0.375,
+       "limitPpb": 375,
+       "aiSplitPct": 1,
+       "specPpm": 0.00375,
+       "specPpb": 3.75
+      }
+     ],
+     "totalSplitPct": 91.05,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 18,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 100,
+       "limitPpm": 2,
+       "limitPpb": 2000,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.36,
+       "limitPpb": 360,
+       "aiSplitPct": 60,
+       "specPpm": 0.216,
+       "specPpb": 216
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 3,
+       "limitPpb": 3000,
+       "aiSplitPct": 40,
+       "specPpm": 1.2000000000000002,
+       "specPpb": 1200.0000000000002
+      }
+     ],
+     "totalSplitPct": 100,
+     "splitsValid": true
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 26.5,
+       "limitPpm": 0.265,
+       "limitPpb": 265,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "limitPpb": 180,
+       "aiSplitPct": 40,
+       "specPpm": 0.072,
+       "specPpb": 72
+      }
+     ],
+     "totalSplitPct": 40,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 96,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.018,
+       "limitPpb": 18,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "limitPpb": 96,
+       "aiSplitPct": 25,
+       "specPpm": 0.024,
+       "specPpb": 24
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "limitPpb": 0.001,
+       "aiSplitPct": 50,
+       "specPpm": 5e-07,
+       "specPpb": 0.0005
+      }
+     ],
+     "totalSplitPct": 75,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.32,
+       "limitPpb": 320,
+       "aiSplitPct": 40,
+       "specPpm": 0.128,
+       "specPpb": 128
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.01,
+       "limitPpb": 10,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      }
+     ],
+     "totalSplitPct": 40,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": ""
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "limitPpb": 66.25,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "limitPpb": 3750,
+       "aiSplitPct": 25,
+       "specPpm": 0.9375,
+       "specPpb": 937.5
+      }
+     ],
+     "totalSplitPct": 25,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 32,
+     "extra": ""
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 32,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.24,
+       "foundPpm": 40,
+       "pct": 16666.666666666668,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "foundPpm": 100,
+       "pct": 125000,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.0025,
+       "foundPpm": 1,
+       "pct": 40000,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "foundPpm": 60,
+       "pct": 1600,
+       "pass": false
+      }
+     ],
+     "total": 183266.66666666666,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.265,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 1.5,
+       "foundPpm": 10,
+       "pct": 666.6666666666667,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 15,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "foundPpm": 100,
+       "pct": 10416.666666666668,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.015,
+       "foundPpm": 100,
+       "pct": 666666.6666666667,
+       "pass": false
+      }
+     ],
+     "total": 677750.0000000001,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 18,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.32,
+       "limitPpb": 320,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 5000,
+       "limitPpm": 50,
+       "limitPpb": 50000,
+       "aiSplitPct": 100,
+       "specPpm": 50,
+       "specPpb": 50000
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "limitPpb": 180,
+       "aiSplitPct": 25,
+       "specPpm": 0.045,
+       "specPpb": 45
+      }
+     ],
+     "totalSplitPct": 125,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 32,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "",
+     "potentAi": 18,
+     "limitPpm": 0.018,
+     "limitPpb": 18,
+     "compoundNames": [
+      "",
+      "",
+      "",
+      "NDMA",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "foundPpm": 1,
+       "pct": 104.16666666666667,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 15,
+       "foundPpm": 60,
+       "pct": 400,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      }
+     ],
+     "total": 504.1666666666667,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 26.5,
+     "limitPpm": 0.53,
+     "limitPpb": 530,
+     "compoundNames": [
+      "A",
+      "A",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "",
+     "potentAi": 26.5,
+     "limitPpm": 0.53,
+     "limitPpb": 530,
+     "compoundNames": [
+      "A",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 18,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 100,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.045,
+       "foundPpm": 0.01,
+       "pct": 22.222222222222225,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 0.25,
+       "foundPpm": 0.01,
+       "pct": 4,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "foundPpm": 0.01,
+       "pct": 15.09433962264151,
+       "pass": true
+      }
+     ],
+     "total": 41.316561844863735,
+     "pass": true
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "100"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": ""
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 37,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "X",
+     "potentAi": 32,
+     "limitPpm": 0.032,
+     "limitPpb": 32,
+     "compoundNames": [
+      "",
+      "",
+      "",
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 1,
+     "limitPpm": 0.001,
+     "limitPpb": 1,
+     "compoundNames": [
+      "",
+      "",
+      "",
+      "",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "X",
+     "potentAi": 1,
+     "limitPpm": 0.0025,
+     "limitPpb": 2.5,
+     "compoundNames": [
+      "A",
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "100"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "100"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": ""
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 18,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "",
+     "potentAi": 0.001,
+     "limitPpm": 1e-05,
+     "limitPpb": 0.01,
+     "compoundNames": [
+      "NDMA",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 100,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.02,
+       "limitPpb": 20,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.02,
+       "limitPpb": 20,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 1.92,
+       "limitPpb": 1920,
+       "aiSplitPct": 50,
+       "specPpm": 0.96,
+       "specPpb": 960
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 2,
+       "limitPpb": 2000,
+       "aiSplitPct": 1,
+       "specPpm": 0.02,
+       "specPpb": 20
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.74,
+       "limitPpb": 740,
+       "aiSplitPct": 1,
+       "specPpm": 0.0074,
+       "specPpb": 7.4
+      }
+     ],
+     "totalSplitPct": 52,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 0.001,
+     "limitPpm": 1e-06,
+     "limitPpb": 0.001,
+     "compoundNames": [
+      "",
+      "NDMA",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 4,
+       "limitPpb": 4000,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 5000,
+       "limitPpm": 50,
+       "limitPpb": 50000,
+       "aiSplitPct": 1,
+       "specPpm": 0.5,
+       "specPpb": 500
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 50,
+       "limitPpb": 50000,
+       "aiSplitPct": 0.05,
+       "specPpm": 0.025,
+       "specPpb": 25
+      }
+     ],
+     "totalSplitPct": 1.05,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 150,
+     "extra": "0.05"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0.05"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "foundPpm": 25,
+       "pct": 1666666.6666666667,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.037,
+       "foundPpm": 1,
+       "pct": 2702.702702702703,
+       "pass": false
+      }
+     ],
+     "total": 1669369.3693693695,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 26.5,
+       "limitPpm": 0.265,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.015,
+       "foundPpm": 60,
+       "pct": 400000,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 50,
+       "foundPpm": 10,
+       "pct": 20,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 4,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 1.5,
+       "foundPpm": 1,
+       "pct": 66.66666666666666,
+       "pass": true
+      }
+     ],
+     "total": 400086.6666666667,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 100,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 18,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "",
+     "potentAi": 18,
+     "limitPpm": 0.18,
+     "limitPpb": 180,
+     "compoundNames": [
+      "NDMA",
+      "",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "limitPpb": 80,
+       "aiSplitPct": 60,
+       "specPpm": 0.048,
+       "specPpb": 48
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "limitPpb": 3750,
+       "aiSplitPct": 10,
+       "specPpm": 0.375,
+       "specPpb": 375
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.045,
+       "limitPpb": 45,
+       "aiSplitPct": 0.01,
+       "specPpm": 4.5e-06,
+       "specPpb": 0.0045000000000000005
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "limitPpb": 66.25,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.0025,
+       "limitPpb": 2.5,
+       "aiSplitPct": 50,
+       "specPpm": 0.00125,
+       "specPpb": 1.25
+      }
+     ],
+     "totalSplitPct": 120.01,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 96,
+     "limitPpm": 0.96,
+     "limitPpb": 960,
+     "compoundNames": [
+      "",
+      "NDMA",
+      "NDMA",
+      "NDMA",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 400,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 400,
+     "limitPpm": 1,
+     "limitPpb": 1000,
+     "compoundNames": [
+      "A",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 100,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "40"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.018,
+       "limitPpb": 18,
+       "aiSplitPct": 60,
+       "specPpm": 0.010799999999999999,
+       "specPpb": 10.799999999999999
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.018,
+       "limitPpb": 18,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 0.1,
+       "limitPpb": 100,
+       "aiSplitPct": 25,
+       "specPpm": 0.025,
+       "specPpb": 25
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "limitPpb": 96,
+       "aiSplitPct": 40,
+       "specPpm": 0.038400000000000004,
+       "specPpb": 38.400000000000006
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.032,
+       "limitPpb": 32,
+       "aiSplitPct": 1,
+       "specPpm": 0.00032,
+       "specPpb": 0.32
+      }
+     ],
+     "totalSplitPct": 126,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.015,
+       "limitPpb": 15,
+       "aiSplitPct": 60,
+       "specPpm": 0.009,
+       "specPpb": 9
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.015,
+       "limitPpb": 15,
+       "aiSplitPct": 25,
+       "specPpm": 0.00375,
+       "specPpb": 3.75
+      }
+     ],
+     "totalSplitPct": 85,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "foundPpm": 10,
+       "pct": 12500,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.0925,
+       "foundPpm": 100,
+       "pct": 108108.1081081081,
+       "pass": false
+      }
+     ],
+     "total": 120608.1081081081,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.032,
+       "limitPpb": 32,
+       "aiSplitPct": 100,
+       "specPpm": 0.032,
+       "specPpb": 32
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "limitPpb": 0.001,
+       "aiSplitPct": 50,
+       "specPpm": 5e-07,
+       "specPpb": 0.0005
+      }
+     ],
+     "totalSplitPct": 150,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "0.05"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "",
+     "potentAi": 18,
+     "limitPpm": 0.045,
+     "limitPpb": 45,
+     "compoundNames": [
+      "",
+      "NDMA",
+      "NDMA",
+      "A",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "foundPpm": 1,
+       "pct": 66666.66666666666,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 5,
+       "foundPpm": 50,
+       "pct": 1000,
+       "pass": false
+      }
+     ],
+     "total": 67666.66666666666,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 400,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 1.5,
+     "limitPpm": 0.0015,
+     "limitPpb": 1.5,
+     "compoundNames": [
+      "",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 150,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 96,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 3,
+       "foundPpm": 60,
+       "pct": 2000,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 30,
+       "foundPpm": 0.01,
+       "pct": 0.03333333333333333,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 1.92,
+       "foundPpm": 0.01,
+       "pct": 0.5208333333333334,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.53,
+       "foundPpm": 25,
+       "pct": 4716.981132075472,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.02,
+       "foundPpm": 25,
+       "pct": 125000,
+       "pass": false
+      }
+     ],
+     "total": 131717.53529874215,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "",
+     "potentAi": 0.001,
+     "limitPpm": 1e-05,
+     "limitPpb": 0.01,
+     "compoundNames": [
+      "NDMA",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "",
+     "potentAi": 1,
+     "limitPpm": 0.001,
+     "limitPpb": 1,
+     "compoundNames": [
+      "A",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 0.15,
+       "foundPpm": 40,
+       "pct": 26666.666666666668,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "foundPpm": 60,
+       "pct": 4000000,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "foundPpm": 50,
+       "pct": 5000000,
+       "pass": false
+      }
+     ],
+     "total": 9026666.666666666,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "",
+     "potentAi": 1.5,
+     "limitPpm": 0.015,
+     "limitPpb": 15,
+     "compoundNames": [
+      "NDMA",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 96,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 400,
+     "extra": "0.05"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 100,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "foundPpm": 10,
+       "pct": 12500,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "foundPpm": 25,
+       "pct": 666.6666666666667,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 1,
+       "foundPpm": 0.05,
+       "pct": 5,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 0.25,
+       "foundPpm": 1,
+       "pct": 400,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 0.25,
+       "foundPpm": 10,
+       "pct": 4000,
+       "pass": false
+      }
+     ],
+     "total": 17571.666666666664,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0.05"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.032,
+       "foundPpm": 40,
+       "pct": 125000,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "foundPpm": 0.05,
+       "pct": 5000000.000000001,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      }
+     ],
+     "total": 5125000.000000001,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "0.05"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": "40"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 100,
+       "limitPpm": 0.1,
+       "foundPpm": 0.05,
+       "pct": 50,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 100,
+       "limitPpm": 0.1,
+       "foundPpm": 50,
+       "pct": 50000,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.037,
+       "foundPpm": 40,
+       "pct": 108108.1081081081,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "foundPpm": 100,
+       "pct": 25000,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.018,
+       "foundPpm": 40,
+       "pct": 222222.22222222222,
+       "pass": false
+      }
+     ],
+     "total": 405380.3303303303,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 400,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.64,
+       "limitPpb": 640,
+       "aiSplitPct": 40,
+       "specPpm": 0.256,
+       "specPpb": 256
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 5000,
+       "limitPpm": 100,
+       "limitPpb": 100000,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 8,
+       "limitPpb": 8000,
+       "aiSplitPct": 60,
+       "specPpm": 4.8,
+       "specPpb": 4800
+      }
+     ],
+     "totalSplitPct": 100,
+     "splitsValid": true
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 37,
+     "extra": ""
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 2.5e-06,
+       "limitPpb": 0.0025,
+       "aiSplitPct": 10,
+       "specPpm": 2.5000000000000004e-07,
+       "specPpb": 0.00025000000000000006
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "limitPpb": 3750,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.0925,
+       "limitPpb": 92.5,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "limitPpb": 3750,
+       "aiSplitPct": 40,
+       "specPpm": 1.5,
+       "specPpb": 1500
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 0.375,
+       "limitPpb": 375,
+       "aiSplitPct": 10,
+       "specPpm": 0.037500000000000006,
+       "specPpb": 37.50000000000001
+      }
+     ],
+     "totalSplitPct": 60,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 96,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "100"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "foundPpm": 0.01,
+       "pct": 10.416666666666668,
+       "pass": true
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.032,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.037,
+       "foundPpm": 100,
+       "pct": 270270.2702702703,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 1.5,
+       "foundPpm": 60,
+       "pct": 4000,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "foundPpm": 0.01,
+       "pct": 10.416666666666668,
+       "pass": true
+      }
+     ],
+     "total": 274291.10360360367,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "100"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "limitPpb": 400,
+       "aiSplitPct": 100,
+       "specPpm": 0.4,
+       "specPpb": 400
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "limitPpb": 1.5,
+       "aiSplitPct": 60,
+       "specPpm": 0.0009,
+       "specPpb": 0.9
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.037,
+       "limitPpb": 37,
+       "aiSplitPct": 40,
+       "specPpm": 0.0148,
+       "specPpb": 14.8
+      }
+     ],
+     "totalSplitPct": 200,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 3,
+       "limitPpb": 3000,
+       "aiSplitPct": 0.05,
+       "specPpm": 0.0015,
+       "specPpb": 1.5
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 1.92,
+       "limitPpb": 1920,
+       "aiSplitPct": 0.01,
+       "specPpm": 0.000192,
+       "specPpb": 0.192
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 8,
+       "limitPpb": 8000,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      }
+     ],
+     "totalSplitPct": 0.060000000000000005,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 150,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "X",
+     "potentAi": 0.001,
+     "limitPpm": 1e-05,
+     "limitPpb": 0.01,
+     "compoundNames": [
+      "A",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "foundPpm": 25,
+       "pct": 2604.166666666667,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.37,
+       "foundPpm": 1,
+       "pct": 270.27027027027026,
+       "pass": false
+      }
+     ],
+     "total": 2874.4369369369374,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 32,
+     "extra": "abc"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 100,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "foundPpm": 100,
+       "pct": 125000,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 100,
+       "limitPpm": 0.25,
+       "foundPpm": 0.05,
+       "pct": 20,
+       "pass": true
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 3.75,
+       "foundPpm": 0.05,
+       "pct": 1.3333333333333335,
+       "pass": true
+      }
+     ],
+     "total": 125021.33333333333,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 18,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.018,
+       "foundPpm": 25,
+       "pct": 138888.8888888889,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "foundPpm": 10,
+       "pct": 1000000,
+       "pass": false
+      }
+     ],
+     "total": 1138888.888888889,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "",
+     "potentAi": 0.001,
+     "limitPpm": 1e-06,
+     "limitPpb": 0.001,
+     "compoundNames": [
+      "NDMA",
+      "",
+      "NDMA",
+      "NDMA",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "40"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 37,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "limitPpb": 1,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "limitPpb": 400,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "limitPpb": 400,
+       "aiSplitPct": 40,
+       "specPpm": 0.16000000000000003,
+       "specPpb": 160.00000000000003
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "limitPpb": 1,
+       "aiSplitPct": 25,
+       "specPpm": 0.00025,
+       "specPpb": 0.25
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.037,
+       "limitPpb": 37,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      }
+     ],
+     "totalSplitPct": 65,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "abc"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "40"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 100,
+       "limitPpm": 1,
+       "limitPpb": 1000,
+       "aiSplitPct": 10,
+       "specPpm": 0.1,
+       "specPpb": 100
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 15,
+       "limitPpb": 15000,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "limitPpb": 960,
+       "aiSplitPct": 50,
+       "specPpm": 0.48,
+       "specPpb": 480
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.01,
+       "limitPpb": 10,
+       "aiSplitPct": 40,
+       "specPpm": 0.004,
+       "specPpb": 4
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "limitPpb": 180,
+       "aiSplitPct": 60,
+       "specPpm": 0.108,
+       "specPpb": 108
+      }
+     ],
+     "totalSplitPct": 160,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "100"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 26.5,
+     "limitPpm": 0.265,
+     "limitPpb": 265,
+     "compoundNames": [
+      "NDMA",
+      "A",
+      "A",
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "limitPpb": 1.5,
+       "aiSplitPct": 40,
+       "specPpm": 0.0006000000000000001,
+       "specPpb": 0.6000000000000001
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 0.15,
+       "limitPpb": 150,
+       "aiSplitPct": 0.01,
+       "specPpm": 1.5e-05,
+       "specPpb": 0.015000000000000001
+      }
+     ],
+     "totalSplitPct": 40.01,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.0265,
+       "limitPpb": 26.5,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": 1,
+       "specPpm": 0.015,
+       "specPpb": 15
+      }
+     ],
+     "totalSplitPct": 1,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "",
+     "potentAi": 0.001,
+     "limitPpm": 1e-05,
+     "limitPpb": 0.01,
+     "compoundNames": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 96,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "",
+     "potentAi": 96,
+     "limitPpm": 1.92,
+     "limitPpb": 1920,
+     "compoundNames": [
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "0.05"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": ""
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "limitPpb": 96,
+       "aiSplitPct": 0.01,
+       "specPpm": 9.600000000000001e-06,
+       "specPpb": 0.009600000000000001
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.032,
+       "limitPpb": 32,
+       "aiSplitPct": 25,
+       "specPpm": 0.008,
+       "specPpb": 8
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.096,
+       "limitPpb": 96,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.0265,
+       "limitPpb": 26.5,
+       "aiSplitPct": 100,
+       "specPpm": 0.0265,
+       "specPpb": 26.5
+      }
+     ],
+     "totalSplitPct": 125.01,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 32,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "limitPpb": 80,
+       "aiSplitPct": 1,
+       "specPpm": 0.0008,
+       "specPpb": 0.8
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 0.001,
+       "limitPpm": 2.5e-06,
+       "limitPpb": 0.0025,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      }
+     ],
+     "totalSplitPct": 1,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 150,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 400,
+     "extra": "40"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.05"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": ""
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 0.15,
+       "limitPpb": 150,
+       "aiSplitPct": 50,
+       "specPpm": 0.075,
+       "specPpb": 75
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 0.4,
+       "limitPpb": 400,
+       "aiSplitPct": 40,
+       "specPpm": 0.16000000000000003,
+       "specPpb": 160.00000000000003
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "limitPpb": 0.001,
+       "aiSplitPct": 0.05,
+       "specPpm": 5e-10,
+       "specPpb": 5.000000000000001e-07
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "limitPpb": 1,
+       "aiSplitPct": 10,
+       "specPpm": 0.0001,
+       "specPpb": 0.1
+      }
+     ],
+     "totalSplitPct": 100.05,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "10"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "X",
+     "potentAi": 0.001,
+     "limitPpm": 2.5e-06,
+     "limitPpb": 0.0025,
+     "compoundNames": [
+      "A",
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": ""
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "40"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 150,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "X",
+     "potentAi": 18,
+     "limitPpm": 0.045,
+     "limitPpb": 45,
+     "compoundNames": [
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 18,
+     "extra": ""
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "0.01"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.037,
+       "foundPpm": 0.01,
+       "pct": 27.027027027027028,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.001,
+       "foundPpm": 50,
+       "pct": 5000000,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.0015,
+       "foundPpm": 25,
+       "pct": 1666666.6666666667,
+       "pass": false
+      }
+     ],
+     "total": 6666693.693693694,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "abc"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "60"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 0.001,
+       "limitPpm": 1e-05,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "foundPpm": 50,
+       "pct": 27777.777777777777,
+       "pass": false
+      }
+     ],
+     "total": 27777.777777777777,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 18,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 1e-06,
+       "limitPpb": 0.001,
+       "aiSplitPct": 1,
+       "specPpm": 1e-08,
+       "specPpb": 1e-05
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.018,
+       "limitPpb": 18,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      }
+     ],
+     "totalSplitPct": 1,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 1,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 150,
+       "limitPpm": 1.5,
+       "limitPpb": 1500,
+       "aiSplitPct": 60,
+       "specPpm": 0.8999999999999999,
+       "specPpb": 899.9999999999999
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.01,
+       "limitPpb": 10,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      }
+     ],
+     "totalSplitPct": 60,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 100,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 32,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "X",
+     "potentAi": 1.5,
+     "limitPpm": 0.03,
+     "limitPpb": 30,
+     "compoundNames": [
+      "A",
+      "NDMA",
+      "",
+      "A",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 100,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "25"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "",
+     "potentAi": 0.001,
+     "limitPpm": 2.5e-06,
+     "limitPpb": 0.0025,
+     "compoundNames": [
+      "NDMA",
+      "",
+      "NDMA",
+      "",
+      "NDMA"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 400,
+     "extra": ""
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "0.01"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 2.5e-06,
+       "foundPpm": 10,
+       "pct": 399999999.99999994,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 150,
+       "limitPpm": 0.375,
+       "foundPpm": 1,
+       "pct": 266.66666666666663,
+       "pass": false
+      }
+     ],
+     "total": 400000266.6666666,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "40"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 96,
+       "limitPpm": 0.96,
+       "limitPpb": 960,
+       "aiSplitPct": 50,
+       "specPpm": 0.48,
+       "specPpb": 480
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "limitPpb": 180,
+       "aiSplitPct": 40,
+       "specPpm": 0.072,
+       "specPpb": 72
+      }
+     ],
+     "totalSplitPct": 90,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 0.001,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "foundPpm": 0.05,
+       "pct": 75.47169811320755,
+       "pass": true
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 0.001,
+       "limitPpm": 2.5e-06,
+       "foundPpm": 0.01,
+       "pct": 399999.99999999994,
+       "pass": false
+      }
+     ],
+     "total": 400075.47169811314,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 96,
+     "extra": ""
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "abc"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "",
+     "potentAi": 0.001,
+     "limitPpm": 2e-05,
+     "limitPpb": 0.02,
+     "compoundNames": [
+      "A",
+      "",
+      "A",
+      "",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 100,
+       "limitPpb": 100000,
+       "aiSplitPct": 10,
+       "specPpm": 10,
+       "specPpb": 10000
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 100,
+       "limitPpb": 100000,
+       "aiSplitPct": 1,
+       "specPpm": 1,
+       "specPpb": 1000
+      }
+     ],
+     "totalSplitPct": 11,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 100,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 1000,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 400,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "abc"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "10"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 150,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "",
+     "potentFullName": "X",
+     "potentAi": 18,
+     "limitPpm": 0.018,
+     "limitPpb": 18,
+     "compoundNames": [
+      "A",
+      "",
+      "",
+      "",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 1.5,
+     "extra": "60"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 5000,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "40"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "abc"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 1.5,
+       "limitPpm": 0.015,
+       "foundPpm": 60,
+       "pct": 400000,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 5000,
+       "limitPpm": 50,
+       "foundPpm": 1,
+       "pct": 2,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1500,
+       "limitPpm": 15,
+       "foundPpm": 40,
+       "pct": 266.66666666666663,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.265,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 4,
+       "foundPpm": 0.01,
+       "pct": 0.25,
+       "pass": true
+      }
+     ],
+     "total": 400268.9166666667,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 150,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "0"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "0.01"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "A",
+     "potentFullName": "X",
+     "potentAi": 18,
+     "limitPpm": 0.045,
+     "limitPpb": 45,
+     "compoundNames": [
+      "A",
+      "A",
+      "",
+      "NDMA",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0.01"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "0.05"
+    },
+    {
+     "name": "A",
+     "fullName": "X",
+     "ai": 18,
+     "extra": "1"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "25"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 0.001,
+       "limitPpm": 2e-05,
+       "foundPpm": 0.01,
+       "pct": 49999.99999999999,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 8,
+       "foundPpm": 0.05,
+       "pct": 0.625,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.74,
+       "foundPpm": 0.05,
+       "pct": 6.756756756756757,
+       "pass": true
+      },
+      {
+       "name": "A",
+       "fullName": "X",
+       "ai": 18,
+       "limitPpm": 0.36,
+       "foundPpm": 1,
+       "pct": 277.77777777777777,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 26.5,
+       "limitPpm": 0.53,
+       "foundPpm": 25,
+       "pct": 4716.981132075472,
+       "pass": false
+      }
+     ],
+     "total": 55002.14066661001,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 96,
+     "extra": "60"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 37,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "0"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 0,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": ""
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 0,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 150,
+     "extra": "50"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 0.001,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 26.5,
+     "extra": "100"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 37,
+     "extra": "50"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1500,
+     "extra": "10"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "potentName": "NDMA",
+     "potentFullName": "",
+     "potentAi": 0.001,
+     "limitPpm": 1e-05,
+     "limitPpb": 0.01,
+     "compoundNames": [
+      "NDMA",
+      "NDMA",
+      "",
+      "",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 37,
+     "extra": "0.05"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "0"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 1500,
+     "extra": "60"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.37,
+       "limitPpb": 370,
+       "aiSplitPct": 0.05,
+       "specPpm": 0.000185,
+       "specPpb": 0.185
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.37,
+       "limitPpb": 370,
+       "aiSplitPct": 0,
+       "specPpm": 0,
+       "specPpb": 0
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 1500,
+       "limitPpm": 15,
+       "limitPpb": 15000,
+       "aiSplitPct": 60,
+       "specPpm": 9,
+       "specPpb": 9000
+      }
+     ],
+     "totalSplitPct": 60.05,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 37,
+     "extra": "25"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": ""
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 100,
+     "extra": "100"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 37,
+       "limitPpm": 0.74,
+       "limitPpb": 740,
+       "aiSplitPct": 25,
+       "specPpm": 0.185,
+       "specPpb": 185
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.02,
+       "limitPpb": 20,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 100,
+       "limitPpm": 2,
+       "limitPpb": 2000,
+       "aiSplitPct": 100,
+       "specPpm": 2,
+       "specPpb": 2000
+      }
+     ],
+     "totalSplitPct": 125,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 100,
+   "rows": [
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 18,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 32,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.18,
+       "foundPpm": 50,
+       "pct": 27777.777777777777,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 32,
+       "limitPpm": 0.32,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      }
+     ],
+     "total": 27777.777777777777,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 50,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 400,
+     "extra": "10"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 32,
+     "extra": "1"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "X",
+     "ai": 37,
+     "extra": "abc"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 8,
+       "foundPpm": 10,
+       "pct": 125,
+       "pass": false
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.64,
+       "foundPpm": 1,
+       "pct": 156.25,
+       "pass": false
+      },
+      {
+       "name": "NDMA",
+       "fullName": "X",
+       "ai": 37,
+       "limitPpm": 0.74,
+       "foundPpm": 0,
+       "pct": 0,
+       "pass": true
+      }
+     ],
+     "total": 281.25,
+     "pass": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 1,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 32,
+     "extra": "50"
+    },
+    {
+     "name": "",
+     "fullName": "",
+     "ai": 5000,
+     "extra": "25"
+    },
+    {
+     "name": "",
+     "fullName": "X",
+     "ai": 26.5,
+     "extra": "abc"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1,
+     "extra": "100"
+    },
+    {
+     "name": "NDMA",
+     "fullName": "",
+     "ai": 400,
+     "extra": "50"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 32,
+       "limitPpm": 0.08,
+       "limitPpb": 80,
+       "aiSplitPct": 50,
+       "specPpm": 0.04,
+       "specPpb": 40
+      },
+      {
+       "name": "",
+       "fullName": "",
+       "ai": 5000,
+       "limitPpm": 12.5,
+       "limitPpb": 12500,
+       "aiSplitPct": 25,
+       "specPpm": 3.125,
+       "specPpb": 3125
+      },
+      {
+       "name": "",
+       "fullName": "X",
+       "ai": 26.5,
+       "limitPpm": 0.06625,
+       "limitPpb": 66.25,
+       "aiSplitPct": null,
+       "specPpm": null,
+       "specPpb": null
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1,
+       "limitPpm": 0.0025,
+       "limitPpb": 2.5,
+       "aiSplitPct": 100,
+       "specPpm": 0.0025,
+       "specPpb": 2.5
+      },
+      {
+       "name": "NDMA",
+       "fullName": "",
+       "ai": 400,
+       "limitPpm": 1,
+       "limitPpb": 1000,
+       "aiSplitPct": 50,
+       "specPpm": 0.5,
+       "specPpb": 500
+      }
+     ],
+     "totalSplitPct": 225,
+     "splitsValid": false
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_multi",
+  "request": {
+   "option": 2,
+   "mdd": 400,
+   "rows": [
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 18,
+     "extra": "1"
+    },
+    {
+     "name": "A",
+     "fullName": "",
+     "ai": 1.5,
+     "extra": "1"
+    }
+   ]
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "rows": [
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 18,
+       "limitPpm": 0.045,
+       "foundPpm": 1,
+       "pct": 2222.222222222222,
+       "pass": false
+      },
+      {
+       "name": "A",
+       "fullName": "",
+       "ai": 1.5,
+       "limitPpm": 0.00375,
+       "foundPpm": 1,
+       "pct": 26666.666666666668,
+       "pass": false
+      }
+     ],
+     "total": 28888.88888888889,
+     "pass": false
+    }
+   }
+  }
+ }
+]

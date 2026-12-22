@@ -1,0 +1,369 @@
+[
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": 1.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.022999999999999687,
+    "result": 0.3531941031940984,
+    "pass": true
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": "6.5120",
+   "w2": "6.4890",
+   "limit": "1.0"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.022999999999999687,
+    "result": 0.3531941031940984,
+    "pass": true
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": ""
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": null,
+   "w2": 6.489,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": null,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 0,
+   "w2": 6.489,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": -1,
+   "w2": 6.489,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.512,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0,
+    "result": 0,
+    "pass": true
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 7,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": -0.48800000000000043,
+    "result": -7.4938574938575,
+    "pass": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 0,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 6.512,
+    "result": 100,
+    "pass": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.022999999999999687,
+    "result": 0.3531941031940984,
+    "pass": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": 0.3532
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.022999999999999687,
+    "result": 0.3531941031940984,
+    "pass": true
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": 0.35
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.022999999999999687,
+    "result": 0.3531941031940984,
+    "pass": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 10,
+   "w2": 9.9,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.09999999999999964,
+    "result": 0.9999999999999963,
+    "pass": true
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 10,
+   "w2": 9.0,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 1,
+    "result": 10,
+    "pass": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 10,
+   "w2": 9.9,
+   "limit": 0.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.09999999999999964,
+    "result": 0.9999999999999963,
+    "pass": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": -1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.022999999999999687,
+    "result": 0.3531941031940984,
+    "pass": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": 6.489,
+   "limit": "abc"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 6.512,
+   "w2": -1,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 5,
+   "w2": 5,
+   "limit": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0,
+    "result": 0,
+    "pass": true
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 10,
+   "w2": 9.9,
+   "limit": 0.9999999999999963
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.09999999999999964,
+    "result": 0.9999999999999963,
+    "pass": true
+   }
+  }
+ },
+ {
+  "endpoint": "friability",
+  "request": {
+   "w1": 8,
+   "w2": 7.92,
+   "limit": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "loss": 0.08000000000000007,
+    "result": 1.0000000000000009,
+    "pass": false
+   }
+  }
+ }
+]

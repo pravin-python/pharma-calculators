@@ -1,0 +1,1473 @@
+,0,100))
+r.y.S(0)
+r.z.S(0)
+r.Q.S(0)
+r.as.S(0)
+r.at.S(0)
+r.Ez()
+r.hS()},
+aAQ(){this.q(new A.bMa(this,
++Date.now()))},
+aYF(a){if(this.x.length<=1)return
+this.q(new A.bNJ(this,a))},
+a5I(a,b){var s,r,q,p=this,o=p.x[a],n=o.b=b.a
+o.c=
+All solutions
+Residual Solvents Product
+],t.N,t.z),j),$async$DU)
+case 10:e.a=b
+p=2
+s=9
+break
+case 7:p=6
+f=o.pop()
+m=A.bi(f)
+h=n.c
+if(h==null){s=1
+break}h=h.af(t.I).f
+h.cd(A.fv(null,null,null,B.fd,null,B.ab,null,A.c(m instanceof A.lq?m.a:
+,null,null,null,null,null,null,null),null,B.bV,null,null,null,null,null,null,null,null,null,null))
+s=1
+break
+s=9
+break
+case 6:s=2
+break
+case 9:g=n.c
+if(g==null){s=1
+break}h=A.cN(new A.bNE(h),null,t.z)
+A.bD(g,!1).bB(h)
+case 1:return A.Y(q,r)
+case 2:return A.X(o.at(-1),r)}})
+return A.Z($async$DU,r)},
+adf(a,b){var s=B.l.nb(b.a.a,A.d8(
+,!0,!1)),r=t.To,q=A.H(new A.dE(new A.I(s,new A.bNy(),A.R(s).i(
+)),r),r.i(
+))
+if(new A.I(a,A.EJ(),A.R(a).i(
+)).aK(0,
+)!==new A.I(q,A.EJ(),A.R(q).i(
+)){B.f.S(a)
+B.f.v(a,q)}return a},
+DS(a){var s,r,q=this,p=null
+if(a===
+)q.DU()
+else if(a===
+){q.r.su(
+)
+q.w.su(
+)
+q.ax.su(
+)
+q.ay.su(
+)
+q.ch=
+
+q.CW.su(
+)
+q.cx.su(
+)
+s=q.x
+B.f.S(s)
+B.f.v(s,A.a([new A.iI(
+,3000,99.9),new A.iI(
+,5000,99.8),new A.iI(
+,600,99.9),new A.iI(
+,890,99.8)],t.qS))
+q.y.S(0)
+q.z.S(0)
+q.Q.S(0)
+q.as.S(0)
+q.at.S(0)
+q.Ez()
+q.fr=!1
+s=q.cy
+r=s.h(0,
+)
+if(r!=null)r.su(
+)
+r=s.h(0,
+)
+s=s.h(0,
+)
+if(s!=null)s.su(
+)
+q.db.su(
+)
+s=q.dx
+B.f.S(s)
+s.push(new A.fr(1,100))
+q.dy.su(
+)
+q.hS()
+s=q.c.af(t.I).f
+s.cd(A.fv(p,p,p,p,p,B.ab,p,A.c(q.e?
+:u.b,p,p,p,p,p,p,p),p,B.bV,p,p,p,p,p,p,p,p,p,p))}else if(a===
+){s=q.d
+s===$&&A.b()
+s.eu(4)}else if(a===
+)q.aGn()},
+P(a){var s,r,q,p,o,n,m=this,l=null,k=
+,j=A.a2(a).ax.a===B.an,i=$.a5().a,h=m.d
+h===$&&A.b()
+s=m.gaVA()
+r=m.gaaw()
+q=t.p
+p=A.a([A.bh(k,s,B.mk,!1,l),A.avr(
+,A.a([new A.ah(
+,new A.bNW(m)),new A.ah(
+,new A.bNX(m)),new A.ah(
+,new A.bNY(m)),new A.ah(
+,new A.bNZ(m))],t.yW)),A.dB(
+,r,B.bF,!1)],q)
+o=i.c
+n=A.cdo(
+Residual solvents \xb7 ICH Q2(R2) & Q3C
+Print / Export PDF
+More actions
+Residual solvents \xb7 ICH Q2(R2) and Q3C
+GC-HS validation
+Enter solvents and preparations
+Select validation parameters
+Check glassware, then Calculate
+Go to Glassware
+e.g. Paracetamol Tablets 500 mg
+Product name
+Protocol / reference no. (optional)
+Product & Protocol
+
+a=A.a([],f)
+for(a0=t.Kk,a1=b6.z,a2=b6.Q,a3=b6.as,a4=b6.at,a5=t.kK,a6=b6.y,a7=0;a7<r.length;a7=a9){a8=r[a7].a
+a9=a7+1
+b0=a6.h(0,a8)
+b0.toString
+b1=r.length>1?new A.bMn(b6,a7):b7
+b2=r[a7]
+b3=b2.c
+b2=a1.h(0,b2.a)
+b2.toString
+b4=a2.h(0,r[a7].a)
+b4.toString
+b4=A.a([new A.xd(
+,b3,B.aXn,new A.bMo(),new A.bMz(b6,a7),c0,b7,a0),new A.hA(
+,b2,c0,!0,b7,b7,new A.bMF(b6,a7),b7),new A.hA(
+,b4,c0,!0,b8,b7,new A.bMG(b6,a7),b7)],f)
+b2=a3.h(0,r[a7].a)
+b2.toString
+b3=a4.h(0,r[a7].a)
+b3.toString
+b3=A.a([new A.hA(
+,b2,c0,!0,
+,b7,new A.bMH(b6,a7),b7),new A.hA(
+,b3,c0,!0,
+,b7,new A.bMI(b6,a7),b7)],f)
+b2=r[a7]
+a.push(new A.nB(
++a9,new A.Q9(b0,c0,new A.bMJ(b6,a7),new A.bMK(b6,a7),b7),b7,b7,b7,b1,A.a([new A.eA(b4,b7),B.ac,new A.eA(b3,b7),new A.a6V(b2.b,b2.c,b2.d,c0,new A.bML(b6,a7),b7)],f),c0,!1,new A.ek(
++a8,a5)))}a.push(new A.pW(
+,b6.gaAP(),b7))
+c=b6.SK(
+,A.o(a,B.W,B.i,B.j),
++c+
++b,B.jN,c0,
+)
+n=A.a([new A.eA(A.a([A.bP(q,
+,c0,!0,
+,s,b7),A.bP(n,
+,s,b7)],f),b7),B.ac,A.HA(c0,new A.bMp(),B.bpp,
+,new A.bMq(b6),b6.ch,t.N)],f)
+if(b6.ch===
+)B.f.v(n,A.a([B.ac,new A.eA(A.a([A.bP(b6.CW,
+,s,b7),A.bP(b6.cx,
+,s,b7)],f),b7)],f))
+n.push(B.aV)
+q=b6.k1
+q===$&&A.b()
+n.push(new A.he(
+LOQ at 
+,b7))
+n.push(B.ai)
+q=A.a([],f)
+for(b=p.length,h=0;h<p.length;p.length===b||(0,A.i)(p),++h)q.push(new A.bMr(b6,m,p[h],o,c0).$0())
+n.push(new A.kO(q,c0,b7))
+q=b6.yV(
+,A.o(n,B.W,B.i,B.j),B.bS,c0,
+)
+n=b6.fr
+b=n?
+Off: all solvents weighed into one flask.
+Separate stock for each solvent, then mix
+,B.t,B.r),$.G())
+a0.p(0,a2,a8)}B.f.v(a4,A.a([new A.eA(A.a([new A.hA(
+,a6,c0,!0,b7,b7,new A.bMt(b6),b7),new A.hA(
+,a8,c0,!0,b7,b7,new A.bMu(b6),b7)],f),b7),B.ac],f))}a6=b6.fr?
+Weight in standard (mg)
+,b7,new A.bMv(b6),b7),new A.bMw(e,b5,m,o,c0).$0()],f),b7))
+b.push(new A.nB(b7,b7,a3,b7,b7,b7,a4,c0,!1,new A.ek(
++a2,a5)))}r=A.a([],f)
+if(b6.fr)r.push(A.bP(b6.go,b8,c0,!0,
+,new A.bMx(b6),b7))
+else r.push(A.bP(l,b8,c0,!0,
+,new A.bMy(b6),b7))
+r.push(A.bP(b6.dy,
+,s,b7))
+b.push(new A.eA(r,b7))
+b.push(B.aV)
+b.push(B.Xu)
+b.push(B.ai)
+b.push(A.aDm(new A.bMA(b6),j.length,c0,b6.gaAR(),b6.gyY(),b6.gaYH(),new A.bMB(b6),new A.bMC(b6),new A.bMD(b6)))
+return A.eU(A.a([i,d,c,q,b6.yV(
+,A.o(b,B.W,B.i,B.j),B.hL,c0,
+),new A.uB(
+,new A.bME(b6),b7)],f),B.dR,b7,!1)},
+b_c(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,c=null,b=
+,a=
+,a0=
+,a1=d.k1
+a1===$&&A.b()
+s=new A.bN1(d)
+r=new A.bNk(d)
+q=d.y1
+q===$&&A.b()
+p=d.adf(d.n,q)
+q=d.H
+q===$&&A.b()
+o=d.adf(d.m,q)
+q=a1.a
+n=d.RG
+n===$&&A.b()
+n=A.bP(n,c,a2,!0,
+,s,c)
+m=d.rx
+m===$&&A.b()
+l=t.p
+q=A.fT(
+,c,A.a([n,A.bP(m,c,a2,!0,
+,s,c)],l),B.Ap,a2,new A.bN2(r,a1),
+,q)
+m=a1.d
+n=d.ry
+n===$&&A.b()
+n=A.a([A.bP(n,c,a2,!0,
+,s,c)],l)
+m=A.fT(
+,new A.kh(a1.f,
+,c,new A.bN3(r,a1),a2,c),n,B.rY,a2,new A.bN4(r,a1),
+,m)
+n=a1.w
+k=d.to
+k===$&&A.b()
+k=A.bP(k,c,a2,!0,
+,s,c)
+j=d.x1
+j===$&&A.b()
+j=A.a([k,A.bP(j,c,a2,!0,
+,s,c)],l)
+k=d.x2
+k===$&&A.b()
+k=A.bP(k,c,a2,!0,
+,s,c)
+i=d.xr
+i===$&&A.b()
+n=A.fT(
+,new A.eA(A.a([k,A.bP(i,c,a2,!0,
+,s,c)],l),c),j,B.KU,a2,new A.bNc(r,a1),
+,n)
+j=a1.as
+i=d.y2
+i===$&&A.b()
+i=A.a([A.bP(i,c,a2,!0,
+,s,c),A.HA(a2,new A.bNd(),B.BT,
+,new A.bNe(r,a1),a1.ay,t.N)],l)
+j=A.fT(
+,A.o(A.a([new A.he(b,
++p.length+
+,c),B.Y,A.Q7(
+,p,3,new A.bNf(d,p))],l),B.W,B.i,B.j),i,B.t1,a2,new A.bNg(r,a1),
+,j)
+i=a1.ch
+k=d.ah
+k===$&&A.b()
+k=A.a([A.bP(k,c,a2,!0,a,s,c)],l)
+i=A.fT(
+,new A.kh(a1.cx,a0,c,new A.bNh(r,a1),a2,c),k,B.t_,a2,new A.bNi(r,a1),
+,i)
+k=a1.cy
+h=d.ag
+h===$&&A.b()
+h=A.a([A.bP(h,c,a2,!0,a,s,c)],l)
+k=A.fT(
+,new A.kh(a1.dx,a0,c,new A.bNj(r,a1),a2,c),h,B.rT,a2,new A.bN5(r,a1),
+,k)
+h=a1.dy
+g=d.V
+g===$&&A.b()
+g=A.a([A.bP(g,c,a2,!0,
+,s,c)],l)
+h=A.fT(
++o.length+
+,o,2,new A.bN6(d,o))],l),B.W,B.i,B.j),g,B.t2,a2,new A.bN7(r,a1),
+,h)
+g=a1.k1
+f=d.Z
+f===$&&A.b()
+f=A.bP(f,c,a2,!0,
+,s,c)
+e=d.Y
+e===$&&A.b()
+g=A.fT(
+,c,A.a([f,A.bP(e,c,a2,!0,
+,s,c)],l),B.kR,a2,new A.bN8(r,a1),
+,g)
+e=a1.go
+f=d.X
+f===$&&A.b()
+return A.eU(A.a([B.bvx,q,m,n,j,i,k,h,g,A.fT(
+,c,A.a([A.bP(f,c,a2,!0,
+,s,c)],l),B.ov,a2,new A.bN9(r,a1),
+,e),A.fT(
+,c,B.X,B.mn,a2,new A.bNa(r,a1),
+,a1.k4),new A.uB(
+,new A.bNb(d),c)],l),B.dR,c,!1)},
+aDo(a){var s,r,q,p,o=this,n=null,m=new A.bMg(o),l=o.k2
+l===$&&A.b()
+l=A.bP(l,n,a,!1,
+,m,n)
+s=o.k3
+s===$&&A.b()
+s=A.bP(s,n,a,!1,
+,m,n)
+r=o.k4
+r===$&&A.b()
+q=t.p
+r=A.a([A.bP(r,n,a,!0,
+,m,n),B.ba],q)
+p=o.id
+p===$&&A.b()
+p=A.a([l,B.ac,s,B.ac,new A.eA(r,n),B.ac,new A.kh(p.d,u.T,
+,new A.bMh(o),a,n)],q)
+if(o.id.d){l=o.ok
+l===$&&A.b()
+B.f.v(p,A.a([B.ac,new A.eA(A.a([A.bP(l,n,a,!0,
+,m,n),B.ba],q),n)],q))}p.push(B.ac)
+l=o.p1
+l===$&&A.b()
+l=A.bP(l,n,a,!0,
+,m,n)
+s=o.p2
+s===$&&A.b()
+p.push(new A.eA(A.a([l,A.bP(s,n,a,!0,
+,m,n)],q),n))
+p.push(B.ac)
+s=o.p3
+s===$&&A.b()
+p.push(A.bP(s,n,a,!0,u.v,m,n))
+p.push(B.ac)
+s=o.p4
+s===$&&A.b()
+s=A.bP(s,n,a,!0,
+,m,n)
+l=o.R8
+l===$&&A.b()
+p.push(new A.eA(A.a([s,A.bP(l,n,a,!0,
+,m,n)],q),n))
+return A.eU(A.a([B.Ch,o.yV(
+,A.o(p,B.W,B.i,B.j),B.jO,a,
+)],q),B.dR,n,!1)},
+aEH(b1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8=this,a9=null,b0=a8.a6
+if(b0==null||b0.gh6().length===0)return a8.ae3()
+s=A.eB()
+r=b0.ax
+q=b0.as
+p=b0.gh6()
+o=A.R(p).i(
+)
+n=A.H(new A.aD(p,new A.bNr(a8),o),o.i(
+))
+p=s.O(b1?0.06:0.14)
+o=A.l(12)
+m=A.ad(s.O(0.25),1)
+l=b0.gh6().length
+k=b0.w
+j=t.p
+o=A.a([A.z(a9,A.o(A.a([A.c(
++l+
++k.a+
+,a9,a9,a9,a9,A.bV().$3$color$fontSize$fontWeight(s,16,B.u),a9,a9),B.Y,new A.Qa(A.a([new A.fm(
+,B.e.t(r.c,2)+
+,a9),new A.fm(
++r.f,a9),new A.fm(
+,B.e.t(r.r,0)+
+,a9)],t.gE),a9)],j),B.W,B.i,B.j),B.x,a9,a9,new A.r(p,a9,m,o,a9,a9,B.B),a9,a9,a9,B.dA,B.bn,a9,a9,a9)],j)
+p=b0.z
+if(p.length!==0){m=A.a([],j)
+for(l=p.length,i=0;i<p.length;p.length===l||(0,A.i)(p),++i){h=p[i]
+g=A.d().$3$color$fontSize$height($.a5().a.w.A()>0.4?B.df:B.w,13.5,1.35)
+m.push(new A.n(B.bI,A.c(
++h,a9,a9,a9,a9,g.cJ(b1?B.i4:B.ha),a9,a9),a9))}o.push(new A.n(B.dA,new A.kO(m,b1,a9),a9))}p=k.a
+m=A.a([],j)
+for(l=new A.az(k,k.r,k.e,A.q(k).i(
+)),k=t.s;l.E();){g=l.d
+f=g.b
+e=g.d
+d=g.f
+c=A.as(d,3)
+b=g.x
+a=b>1
+a0=a?
++b:
+
+a1=A.a([],k)
+for(g=g.e,g=new A.lo(g,g.r,g.e,A.q(g).i(
+));g.E();){a2=g.d
+a3=A.as(a2.b,1)
+a4=b0.gvG()
+a5=a2.a
+a4=a4.h(0,a5)
+a4=a4==null?a9:a4.b
+if(a4==null)a4=a5
+a1.push(
++a3+
++a4+
+)}g=A.a([
++A.as(d,3)+
+],k)
+if(a)g.push(
++b+
+)
+m.push(new A.nB(f,a9,e,c+
++a0,a9,a9,A.a([new A.pY(a1,a9,B.BJ,g,b1,a9)],j),b1,!1,a9))}o.push(a8.SK(
+,A.o(m,B.W,B.i,B.j),
++p+
+))
+o.push(B.b3)
+p=t.ml
+p=A.H(new A.aD(B.Bz,new A.bNs(),p),p.i(
+))
+o.push(A.aDF(new A.bNt(a8),p,a8.bx))
+o.push(B.ai)
+o.push(new A.rx(new A.bNu(a8),new A.bNv(a8),a9))
+for(p=n.length,i=0;i<n.length;n.length===p||(0,A.i)(n),++i)o.push(new A.bNw(a8,n[i],b0,b1).$0())
+o.push(B.Y)
+p=A.a([],j)
+for(m=b0.at,l=m.length,i=0;i<m.length;m.length===l||(0,A.i)(m),++i){a6=m[i]
+p.push(new A.lr(a6.b,A.as(a6.f,1),
+,a6.c+
++A.as(a6.d,1)+
++a6.e,a9,a9,b1,a9))}o.push(a8.yV(
+,new A.kO(p,b1,a9),B.Ad,b1,
+))
+p=A.a([],j)
+for(m=q.length,i=0;i<q.length;q.length===m||(0,A.i)(q),++i){a7=q[i]
+l=a7.w
+k=B.e.t(l,1)
+j=a7.f
+g=B.e.t(j,1)
+f=B.e.t(a7.r,1)
+e=a7.x
+l=e?
++B.e.t(l-j,1)+
++a7.c,k,
+Made 
+ mL (\xd7
+)  \xb7  taken 
+ mL
+Stock Volume Check
+
+return new A.e(new A.v(s,B.t,B.r),$.G())},
+$S:30}
+A.bNT.prototype={
+$0(){var s=this.a.r
+s=s!=null?A.as(s,4):
+
+return new A.e(new A.v(s,B.t,B.r),$.G())},
+$S:30}
+A.bNU.prototype={
+$0(){return new A.e(new A.v(
+,B.t,B.r),$.G())},
+$S:30}
+A.bNV.prototype={
+$0(){return new A.e(new A.v(
+,0,100))
+s.Ez()},
+$S:0}
+A.bNJ.prototype={
+$0(){var s=this.a,r=B.f.by(s.x,this.b).a,q=t.Aq,p=A.H(new A.dE(A.a([s.y.U(0,r),s.z.U(0,r),s.Q.U(0,r),s.as.U(0,r),s.at.U(0,r),s.fx.U(0,r),s.fy.U(0,r),s.cy.U(0,r)],t.Cr),q),q.i(
+
+p=s.ax.a.a
+p=p.length!==0?p:
+
+o=s.ay.a.a
+o=o.length!==0?o:
+
+if(s.a2)n=
+
+else n=s.e?
+Sample: 
+ mg into 
++r+
++q)
+s=q}return s},
+$S:104}
+A.bND.prototype={
+$0(){return this.a.bx=
+:l)
+if(s==null)s=0
+if(n.fr){l=n.fx.h(0,m)
+l=l==null?null:l.a.a
+r=A.aa(l==null?
+:l)
+if(r==null)r=0
+m=n.fy.h(0,m)
+m=m==null?null:m.a.a
+q=A.aa(m==null?
+:m)
+if(q==null)q=0
+p=A.aa(n.go.a.a)
+if(p==null)p=0
+return r>0&&p>0?s*a.gB1()*1000/r*q/p*o.a.a:0}n=o.c
+return n>0?s*a.gB1()*1000/n*o.a.a:0},
+$S:1026}
+A.bMJ.prototype={
+$1(a){var s=this.a
+s.x[this.b].b=a
+s.hS()},
+$S:1}
+A.bMK.prototype={
+$1(a){return this.a.a5I(this.b,a)},
+$S:404}
+A.bMn.prototype={
+$0(){return this.a.aYF(this.b)},
+$S:0}
+A.bMo.prototype={
+$1(a){return a===
+Class 
+Volumetric flask
+Headspace vial (direct)
+Limit 
+ ppm\nLOQ 
+ ppm (
+ \xb5g/mL)  \xb7  LOD 
+ \xb5g/mL)
+\xb5g/mL
+% of limit
+\u2014
+Std conc. (\xb5g/mL) \xb7 
+Validation stock
+Standard stock
+Target 
+ \xb5g/mL
++f.gph()+
+1 prep
+  \xb7  
+ vials
+
+n=h.a.bf
+m=d.a
+m=A.a([B.Ci,B.Y,new A.pY(m[1],m[2],m[3],m[0],q,g)],c)
+if(b.length!==0)B.f.v(m,A.a([B.ai,B.bvB,B.ai,new A.kO(b,q,g)],c))
+return A.cdm(m,f.b,f.a+
++n,n,q,f.c,e+
++s+
+Point 
+Input Data
+Standard Deviation (SD)
+% RSD
+],o)
+k=q.ax
+k.toString
+k=A.a([
+,B.e.t(k,4)],o)
+j=q.ay
+j.toString
+j=A.a([
+,B.e.t(j,4)],o)
+i=q.ch
+i.toString
+h=A.a([p,m,l,k,j,A.a([
+,B.e.t(i,4)],o)],d)
+if(q.CW!=null){h.push(A.a([
+,A.t(q.y)+
+],o))
+p=q.CW
+p.toString
+h.push(A.a([
+,B.e.t(p,4)],o))
+p=q.cx
+p.toString
+h.push(A.a([
+,B.e.t(p,4)],o))
+p=q.cy
+p.toString
+h.push(A.a([
+,B.e.t(p,4)],o))}e.push(new A.ba(
+,null,h))
+p=q.db
+if(p.length!==0){g=A.a([A.a([
+BKT 
+ + All Points
+],o))}e.push(new A.ba(
+,null,g))}}s=2
+return A.Q(A.ev(e,
+),$async$M2)
+case 2:return A.Y(null,r)}})
+return A.Z($async$M2,r)},
+aO(){this.aZ()
+this.aSb()},
+Xm(a){var s=this
+return s.a1N(s.gb18(),
+,a,$.csY(),s.gXl(),$.cFY,s.gb1e(),
+
+b.push(
++l)}l=j.length
+if(l!==0){m.zY(B.n.ai(l,0,20))
+l=m.x
+n=0
+for(;;){s=j.length
+if(!(n<s&&n<l.length))break
+s=l[n]
+p=j[n]
+p=p===B.e.f2(p)?B.n.j(B.e.L(p)):B.e.j(p)
+s.B(s.a.a4(B.r,B.t,p));++n}l=s===1?
+\u2013
+
+s=A.a([new A.ah(
+,l),new A.ah(
+,k),new A.ah(
+,j),new A.ah(
+,m.$1(o.ax)),new A.ah(
+,m.$1(o.ay)),new A.ah(
+,m.$1(o.ch)),new A.ah(
++B.e.t(o.y,0)+
+,m.$1(o.CW)),new A.ah(
+,m.$1(o.cx)),new A.ah(
+,m.$1(o.cy))],t.Wy)
+m=t.p
+j=A.a([A.bh(
+,o.gb1g(),B.dT,!1,n),A.bh(
+,o.gai_(),B.hN,!1,n)],m)
+j.push(A.bh(
+,o.gXn(),B.ef,!1,n))
+j.push(A.bh(
+,o.Q==null?n:o.gahZ(),B.bF,!1,n))
+j.push(A.dB(
+,o.gXl(),B.ch,!1))
+l=A.c(
+,n,n,n,n,A.h8(),n,n)
+k=B.f.D(B.Bn,o.y)?B.f.dU(B.Bn,o.y):1
+k=A.a([l,B.bl,new A.dI(B.bt9,k,new A.c4v(o),!1,n),B.je],m)
+if(o.r===0)k.push(A.bh(
+,new A.c4w(o),B.ip,!0,n))
+l=A.ak(B.X,A.D(k,B.y,B.i,B.j,0),n,n,n,!0,
+)
+k=o.f
+r=o.w
+k=A.a([A.ak(B.X,A.aW(n,new A.c4x(o),B.biM,14,new A.hx(
+,new A.c4y(o),n),!1,0,n,r.length,8,!0,n,!1),
++k,
+,n,!1,
+)],m)
+q=o.r
+if(q>0)k.push(A.ak(B.X,A.aW(n,new A.c4z(o),B.bpL,14,new A.hx(
+,new A.c4A(o),n),!1,0,n,o.x.length,8,!0,n,!1),
++q,
+))
+q=A.a([A.aW(n,new A.c4B(s),B.bo6,14,n,!0,0,n,9,8,!0,n,!1)],m)
+if(o.at!=null){r=new A.aD(r,new A.c4C(),A.R(r).i(
+)).gI(0)
+p=o.at
+p.toString
+q.push(new A.n(B.eH,new A.eu(
+n = 
+,B.fU,n),n))}return A.dY(j,new A.bO(A.a([l,A.tV(new A.bO(k,20,n),A.ak(B.X,A.o(q,B.W,B.i,B.j),n,n,n,!1,
+),420)],m),20,n),n,
+Statistical Parameters
+Calculated Statistics:
+\u2022 Mean (Average)
+\u2022 Standard Deviation (SD)
+\u2022 Relative Standard Deviation (% RSD)
+\u2022 Validated Range (Min / Max)
+\u2022 Confidence Interval (CI)
+Data Points
+Confidence (%)
+Data Entry
+Bracketing (BKT) Injections
+Statistical Results
+Central Tendency & Dispersion
+Mean (Average)
+Measure of data spread from mean
+Relative SD (RSD %)
+SD as % of mean (precision indicator)
+Range Statistics
+Bracketing (BKT) with Points
+BKT-
+,o,a1?B.hG:B.jv)
+n=b[k].h(0,
+)
+n.toString
+n=B.e.t(n,2)
+m=a1?B.hG:B.jv
+B.f.v(a0,A.a([A.z(g,A.o(A.a([q,B.Y,p,o,h.IS(
+,n+
+,m,!0)],a),B.I,B.i,B.j),B.x,g,g,new A.r(s,g,new A.cc(j,j,j,j),new A.cM(r,r,r,r),g,g,B.B),g,g,g,B.dA,B.bn,g,g,g)],a))}B.f.v(l,a0)}l.push(B.IG)
+b=a1?B.Gu:A.aC(B.e.aL(76.5),B.qt.F()>>>16&255,B.qt.F()>>>8&255,B.qt.F()&255)
+a0=A.l(8)
+s=A.ad(a1?B.Hl:A.aC(B.e.aL(127.5),B.jA.F()>>>16&255,B.jA.F()>>>8&255,B.jA.F()&255),1)
+r=A.ar(B.KK,a1?B.iK:B.jt,g,g,20)
+q=B.e.t(h.y,0)
+r=A.D(A.a([r,B.a5,A.c(
++q+
+,g,g,g,g,A.aT(g,g,a1?B.iK:B.jt,g,g,g,g,g,g,g,g,15,g,g,B.u,g,g,!0,g,g,g,g,g,g,g,g),g,g)],a),B.y,B.i,B.j,0)
+q=B.e.t(h.y,0)
+l.push(A.z(g,A.o(A.a([r,B.Y,A.c(
+,g,g,g,g,A.aT(g,g,a1?B.iK:B.jt,g,g,g,g,g,g,g,g,14,g,g,B.u,g,g,!0,g,g,g,g,g,g,g,g),g,g),B.b3,A.c(
+,g,g,g,g,A.aT(g,g,A.aj(),g,g,g,g,g,g,g,g,11,B.cx,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g)],a),B.I,B.i,B.j),B.x,g,g,new A.r(b,g,s,a0,g,g,B.B),g,g,g,g,B.bn,g,g,g))
+l.push(B.b0)
+b=a1?B.xR:A.aC(B.e.aL(76.5),B.lG.F()>>>16&255,B.lG.F()>>>8&255,B.lG.F()&255)
+a0=A.l(8)
+s=A.ad(a1?B.xA:A.aC(B.e.aL(127.5),B.qO.F()>>>16&255,B.qO.F()>>>8&255,B.qO.F()&255),1)
+r=A.ar(B.auz,a1?B.jx:B.lO,g,g,20)
+r=A.D(A.a([r,B.a5,A.c(
+,g,g,g,g,A.aT(g,g,a1?B.jx:B.lO,g,g,g,g,g,g,g,g,15,g,g,B.u,g,g,!0,g,g,g,g,g,g,g,g),g,g)],a),B.y,B.i,B.j,0)
+q=A.c(
+,g,g,g,g,A.aT(g,g,A.aj(),g,g,g,g,g,g,g,g,11,B.cx,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g)
+p=h.cx
+p.toString
+p=B.e.t(p,4)
+p=h.IR(
+,p,a1?B.jx:B.lO)
+o=h.cy
+o.toString
+o=B.e.t(o,4)
+o=h.IR(
+,o,a1?B.jx:B.lO)
+n=h.CW
+n.toString
+n=B.e.t(n,4)
+m=a1?B.jx:B.lO
+l.push(A.z(g,A.o(A.a([r,B.Y,q,B.Y,p,o,h.IS(
+\xb1 
+),0)
+n.cx=A.aR(l.h(0,
+),0)
+n.cy=A.aR(l.h(0,
+),0)
+n=n.db
+B.f.S(n)
+l=A.a([],t.Yq)
+for(m=m.b7(
+),s=m.length,r=t.N,q=t.i,p=0;p<m.length;m.length===s||(0,A.i)(m),++p){o=m[p].a
+l.push(A.V([
+,A.aR(o.h(0,
+),0),
+),0)],r,q))}B.f.v(n,l)},
+$S:0}
+A.c4D.prototype={
+$2(a,b){return a==null?
+:B.e.t(a,b)},
+$1(a){return this.$2(a,4)},
+$S:1029}
+A.c4v.prototype={
+$1(a){var s=this.a
+return s.q(new A.c4u(s,a))},
+$S:5}
+A.c4u.prototype={
+$0(){var s=this.a
+s.y=B.Bn[this.b]
+if(s.Q!=null)s.M1()},
+$S:0}
+A.c4w.prototype={
+$0(){return this.a.zY(1)},
+$S:0}
+A.c4y.prototype={
+$0(){var s=this.a
+return s.zZ(s.f+1)},
+$S:0}
+A.c4x.prototype={
+$1(a){var s=null,r=A.c(
++(a+1),s,s,s,s,A.ag($.a3().a.ch,B.L),s,s),q=this.a,p=q.w,o=A.af(s,!1,p[a],s,!0,s,s,s)
+return A.a([r,o,p.length>1?A.hj(!1,s,B.cP,new A.c4t(q,a),15,
+):B.bX],t.p)},
+$S:2}
+A.c4t.prototype={
+$0(){return this.a.aYC(this.b)},
+$S:0}
+A.c4A.prototype={
+$0(){var s=this.a
+return s.zY(s.r+1)},
+$S:0}
+A.c4z.prototype={
+$1(a){var s,r,q,p,o=null,n=this.a,m=n.db,l=a<m.length?m[a]:o
+m=A.c(
++(a+1),o,o,o,o,A.ag($.a3().a.ch,B.L),o,o)
+s=A.af(o,!1,n.x[a],o,!0,o,o,o)
+r=l==null
+if(r)q=
+
+else{q=l.h(0,
+)
+q.toString
+q=B.e.t(q,4)}q=A.c(q,o,o,o,o,A.ag(o,B.L),o,o)
+if(r)p=
+
+else{p=l.h(0,
+)
+p.toString
+p=B.e.t(p,4)}p=A.c(p,o,o,o,o,A.ag(o,B.L),o,o)
+if(r)r=
+
+else{r=l.h(0,
+)
+r.toString
+r=B.e.t(r,2)+
+}return A.a([m,s,q,p,A.c(r,o,o,o,o,A.ag(o,B.D),o,o),A.hj(!1,o,B.cP,new A.c4s(n,a),15,
+)],t.p)},
+$S:2}
+A.c4s.prototype={
+$0(){return this.a.b1i(this.b)},
+$S:0}
+A.c4B.prototype={
+$1(a){var s=null,r=this.a
+return A.a([A.c(r[a].a,s,s,s,s,A.bv($.a3().a.ay,B.L),s,s),A.c(r[a].b,s,s,s,s,A.ag(s,B.D),s,s)],t.p)},
+$S:2}
+A.c4C.prototype={
+$1(a){return B.l.J(a.a.a).length!==0},
+$S:230}
+A.c4M.prototype={
+$3(a,b,c){var s=b.w.A(),r=this.a,q=r.qd$
+return new A.mA(r.b1a(b,s>0.4),new A.c4L(r),
+,!q,null)},
+$S:100}
+A.c4L.prototype={
+$1(a){return this.a.Xm(a)},
+$S:83}
+A.c4g.prototype={
+$2(a,b){var s=null,r=A.c(
+,s,s,s,s,A.bV().$3$color$fontSize$fontWeight(B.w,18,B.u),s,s),q=t.p,p=A.a([],q),o=this.a
+p.push(new A.cJ(!0,A.bY(s,s,s,B.ow,s,s,o.gai_(),s,s,s,
+,s),s))
+p.push(new A.cJ(!0,A.bY(s,s,s,A.ar(B.iZ,s,s,s,s),s,s,o.gahZ(),s,s,s,
+,s),s))
+p.push(new A.cJ(!0,A.bY(s,s,s,A.ar(B.rQ,s,s,s,s),s,s,o.gXn(),s,s,s,s,s),s))
+return A.a([A.ij(p,this.b.c,s,!1,s,!0,B.w,s,!1,!0,r,s,56)],q)},
+$S:27}
+A.c4i.prototype={
+$1(a){var s=null
+return A.lV(A.c(
++a+
+,s,s,s,s,A.aT(s,s,A.aH(),s,s,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s),a,t.S)},
+$S:86}
+A.c4j.prototype={
+$1(a){if(a!=null)this.a.zZ(a)},
+$S:19}
+A.c4k.prototype={
+$1(a){var s=null,r=a===0?
++a
+return A.lV(A.c(r,s,s,s,s,A.aT(s,s,A.aH(),s,s,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s),a,t.S)},
+$S:86}
+A.c4l.prototype={
+$1(a){if(a!=null)this.a.zY(a)},
+$S:19}
+A.c4m.prototype={
+$1(a){var s=null
+return A.lV(A.c(B.e.t(a,0)+
+\u2022
+:s,
+,100,1)},
+$S:107}
+A.arG.prototype={
+$0(){return this.a.length===0?
++this.b+
+the same flask
+ mL \u2192 
++A.t(this.a.$1(a.b))},
+$S:406}
+A.aru.prototype={
+$1(a){return a.a===this.a},
+$S:154}
+A.arv.prototype={
+$0(){return B.f.ga8(this.a)},
+$S:155}
+A.arw.prototype={
+$0(){return A.a([],t.kl)},
+$S:407}
+A.arC.prototype={
+$1(a){return new A.I(a,new A.arD(),A.R(a).i(
+)},
+$S:1038}
+A.arD.prototype={
+$1(a){return A.as(a.a,1)+
++A.as(a.b,3)+
+},
+$S:80}
+A.arx.prototype={
+$1(a){return A.as(a,3)+
+},
+$S:25}
+A.ary.prototype={
+$1(a){return A.as(a,3)+
+},
+$S:25}
+A.arz.prototype={
+$1(a){var s=a.b,r=this.a.e.h(0,a.a)
+return s+
++A.as(r==null?0:r,2)+
+},
+$S:141}
+A.arA.prototype={
+$1(a){var s=this.a.h(0,a.a)
+if(s==null)s=
+
+return s+
++a.b},
+$S:141}
+A.arB.prototype={
+$1(a){return a.b},
+$S:141}
+A.a1d.prototype={
+b_N(a){var s=this,r=null,q=new A.ar8(s,A.eB()),p=s.cx,o=p?B.aw:B.hH,n=A.l(10),m=A.ad(p?B.a9:B.N,1),l=s.d
+return A.z(r,A.D(A.a([q.$4(
+,B.L5,!l,new A.ar6(s)),q.$4(
+,B.rU,l,new A.ar7(s))],t.p),B.y,B.i,B.j,0),B.x,r,r,new A.r(o,r,m,n,r,r,B.B),r,r,r,B.dA,B.at,r,r,r)},
+P(a4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1=this,a2=null,a3=a1.c
+if(a3==null)return A.be(A.c(
+,a2,a2,a2,a2,A.d().$2$color$fontSize(A.aj(),14),a2,a2),a2,a2)
+s=A.y(t.N,t.HA)
+for(r=a3.a,q=r.length,p=0;p<r.length;r.length===q||(0,A.i)(r),++p){o=r[p]
+n=o.d
+n=B.pi.a5(n)?n:
+
+J.h4(s.b9(n,new A.ar9()),o)}q=t.p
+n=A.a([a1.b_N(a4)],q)
+m=a1.cx
+if(a1.d)n.push(A.cdk(B.XI,B.Rm,B.Cp,m,A.cbS(a3,a1.r),a1.ay))
+else{l=A.a([],q)
+for(k=a3.c,j=k.length,p=0;p<k.length;k.length===j||(0,A.i)(k),++p){i=k[p]
+h=B.e.t(i.b,1)
+g=B.e.t(i.c,0)
+f=i.e.length
+e=i.d
+d=e?
+mL needed
+Prepared 
+ mL  \xb7  
+ uses
+Bench preparation SOP
++r.length+
+,a2)],q)
+r.push(new A.rx(new A.ara(a1),new A.arb(a1),a2))
+for(l=a1.ch,k=l,p=0;p<12;++p){c=B.oZ[p]
+j=s.h(0,c)
+if(J.hu(j==null?B.BK:j)){j=B.pi.h(0,c)
+j.toString
+b=$.a5().a
+j=A.a([new A.n(B.IU,A.c(j,a2,a2,a2,a2,A.d().$3$color$fontSize$fontWeight(b.w.A()>0.4?b.c:b.r,13,B.u),a2,a2),a2)],q)
+h=s.h(0,c)
+h.toString
+h=J.bk(h)
+while(h.E()){g=h.gW()
+f=g.b
+e=g.c
+d=A.as(g.r,3)
+a=g.y
+a0=a>1
+if((a0?a:g.z)>1)a=
++(a0?a:g.z)+
+
+else a=
+
+j.push(new A.Bv(f,e,d+
++a,l,
++g.a+
+No design generated yet.
+\u2022 
+Design notes
++s.length+
+,c,c,c,c,A.bV().$3$color$fontSize$fontWeight(o,16,B.u),c,c)
+i=d.as?
+Validation strength: 
+, then 
+In the 
+ mL flask: 
++a0+
+Resulting concentration (as injected, after 
+Resulting concentration
++l,l,k,a1.c,c+
++m,!1)}}
+A.arn.prototype={
+$1(a){var s=this.a.e
+if(s===
+)return!0
+if(s===
+){s=a.d
+return s===
+||s===
+}if(s===
+}return a.d===s},
+$S:1041}
+A.arj.prototype={
+$1(a){return a.a===this.a.w},
+$S:154}
+A.ark.prototype={
+$0(){return B.f.ga8(this.a.r)},
+$S:155}
+A.arl.prototype={
+$0(){return this.a.z.$1(!0)},
+$S:0}
+A.arm.prototype={
+$0(){return this.a.z.$1(!1)},
+$S:0}
+A.arf.prototype={
+$2(a,b){var s=b.b
+return s>0?a*b.a/s:a},
+$S:405}
+A.arg.prototype={
+$1(a){return A.as(a.a,1)+
+},
+$S:80}
+A.arh.prototype={
+$1(a){return a.a===this.a.a},
+$S:85}
+A.ari.prototype={
+$0(){var s=this.a.a
+return new A.iv(s,s,100,1)},
+$S:107}
+A.Hy.prototype={
+T(){return
+Sign: ____________   Date: ___/___/______
+PREPARATION FLOW \u2014 
+Each card: source and amount taken, then make up to the flask volume with diluent.
+ \xb7 
+ \xb7 Page 
+ of 
+
+m=A.iw(j,A.cL(m,j,A.ei(j,B.h3,j,j,j,j,j,j,j,B.bj,j,j,7.6,j,B.bP,j,!0,j,j,j,j),j,j),B.YB,j,j,j,j,B.Jr,j)
+B.f.v(p,A.a([m,new A.ls(B.Jr,A.cL(n<f.length?f[n].b:
+,j,B.a3V,j,j))],h))}r.push(new A.vi(p,!1,j))}g.push(A.aQf(s,r,B.bwS,B.nD,B.a3u,B.n8))}for(i=i.e,f=i.length,l=0;l<i.length;i.length===f||(0,A.i)(i),++l){k=i[l]
+s=A.a([A.iw(j,A.cL(k.a+
+\u2022  
+\xd7
++f+
++o.b,m,m,m,m,A.d().$3$color$fontSize$fontWeight(B.a6,15,B.b9),m,m),B.x,m,m,B.a7L,m,m,m,B.apX,B.en,m,m,m)],j)
+B.f.v(n,this.aCr(o.c))
+B.f.v(l,n)}k=A.o(A.a([A.c(
+,m,m,m,m,A.bV().$2$fontSize$fontWeight(18,B.u),m,m),A.c(k.c,1,B.ak,m,m,A.d().$2$color$fontSize(B.aO,11.5),m,m)],j),B.I,B.i,B.aj)
+j=A.a([],j)
+j.push(A.bY(m,m,m,B.oA,m,m,this.d,m,m,m,
+Preparation Flow
+How much to take, from which solution, into which flask. Tap a card to trace it.
+Print this view
+Clear highlight
+No solutions in this group. Switch the study on first.
++(d+1)
+if(d===0)r=
+
+else r=d===1?
+Dilution level 
+Stage 
++(d+1),h,h,h,h,A.d().$3$color$fontSize$fontWeight(f,13,B.b9),h,h):A.ar(B.Am,f,h,h,16)
+e=A.z(B.aq,e,B.x,h,h,new A.r(g,h,h,h,h,h,B.cJ),h,28,h,h,h,h,h,28)
+s=t.p
+e=A.D(A.a([e,B.ay,A.K(A.c(q,h,h,h,h,A.d().$3$color$fontSize$fontWeight(this.a.r?B.V:B.w,14,B.u),h,h),1),A.c(
+,e.b))}for(i=a4.e,g=i.length,d=a4.f,f=0;f<i.length;i.length===g||(0,A.i)(i),++f){c=i[f]
+b=d.h(0,c)
+if(b==null)b=
+
+a=a5.h(0,c)
+a=a==null?a2:a.b
+if(a==null)a=
+
+a0=a5.h(0,c)
+a0=a0==null?a2:a0.c
+h.push(q.$3(b,a,a0==null?c:a0))}i=a4.w
+if(i!=null||a4.x!=null){g=j.O(a1.a.r?0.07:0.16)
+d=A.l(8)
+b=A.ar(B.L8,j,a2,a2,18)
+a=a4.x
+i=a==null?
++A.t(i)+
+:a
+i=A.a([b,B.a5,A.K(A.c(i,a2,a2,a2,a2,A.d().$3$color$fontSize$fontWeight(a1.a.r?B.V:B.w,13,B.u),a2,a2),1)],o)
+b=a4.y
+if(b>1)i.push(A.c(
++b,a2,a2,a2,a2,A.d().$3$color$fontSize$fontWeight(j,13,B.b9),a2,a2))
+h.push(new A.n(B.fy,A.z(a2,A.D(i,B.y,B.i,B.j,0),B.x,a2,a2,new A.r(g,a2,a2,d,a2,a2,B.B),a2,a2,a2,a2,B.en,a2,a2,a2),a2))}j=a4.z
+if(j!=null&&j.length!==0)h.push(new A.n(B.ic,A.c(j,a2,a2,a2,a2,r,a2,a2),a2))
+j=J.b0(a6)
+if(j.gcA(a6))h.push(new A.n(B.fy,A.D(A.a([A.ar(B.rW,A.aj(),a2,a2,16),B.bm,A.K(A.c(
++j.f1(a6,new A.bFy(a5),t.N).aK(0,
+Solvent name (type to search ICH Q3C)
+Not in the ICH Q3C list \u2014 enter class and limit manually.
++k||Math.abs(m.e-s.d)>0.000001
+q=A.cqq(k)
+k=q.O(m.f?0.07:0.16)
+p=A.l(8)
+o=A.ad(q.O(0.3),1)
+n=A.a([A.ar(B.ep,q,l,l,16),B.bm,A.K(A.c(
+Expand all
+Collapse all
+Not calculated yet
+
+g=A.a([A.c(g,2,B.ak,k,k,A.d().$3$color$fontSize$fontWeight(A.aH(),14,B.u),k,k)],r)
+p=l.f
+if(p!=null)B.f.v(g,A.a([B.bo,A.c(p,k,k,k,k,A.d().$3$color$fontSize$height(A.aj(),12.5,1.3),k,k)],r))
+g=A.o(g,B.I,B.i,B.j)}q.push(A.K(g,1))
+g=l.r
+if(g!=null)B.f.v(q,A.a([B.bm,g],r))
+if(i)q.push(A.bY(k,B.iE,k,B.ox,k,k,j,k,k,k,
++l,n,A.bY(i,B.iE,i,B.ox,i,i,new A.bFt(j,r,a,o),i,i,i,
+,i),new A.ri(i,new A.pX(k,i,q,!0,i,
+At least 
+ level(s) required.
++g,e,e,e,e,A.l3().$3$color$fontSize$fontWeight(r,13,B.b9),e,e),B.x,e,e,new A.r(i,e,e,new A.cM(h,h,h,h),e,e,B.B),e,e,e,e,B.lW,e,e,36),e),B.ay,new A.f2(1,B.cg,new A.hA(
+,o[m],s,!0,e,e,new A.bFg(f,m),e),e),new A.n(B.arm,A.ar(B.KZ,r,e,e,18),e),new A.f2(1,B.cg,new A.hA(
+,n[m],s,!0,e,e,new A.bFh(f,m),e),e),A.bY(e,B.iE,e,B.ox,e,e,new A.bFi(f,m),e,e,e,
+,e)],q),B.cq,B.i,B.j,0),B.x,e,e,new A.r(l,e,new A.cc(j,j,j,j),new A.cM(k,k,k,k),e,e,B.B),e,e,e,B.dr,B.IX,e,e,e))}p.push(new A.pW(
+  <-  
+PREPARATION FLOW - 
+Each card: volume <- source, then make up to the flask volume with diluent.
+Weighed stocks
+)},
+$S:1065}
+A.aLN.prototype={
+$1(a){return A.as(a,3)+
+},
+$S:25}
+A.aLR.prototype={
+$0(){var s,r,q,p,o,n=this,m=n.b,l=n.c,k=n.a.b.h(0,m[l].a)
+m=m[l].b
+s=k!=null
+r=s?n.d.$2(k.a,1):
+
+q=s?n.d.$2(k.b,0):
+
+p=s?A.as(k.c,2)+
++A.as(k.d,4):
+
+o=s?n.d.$2(k.gFl(),2):
+
+s=s?
++k.f:
+
+return A.a([
++(l+1),m+
++A.awx(a.b)},
+$S:406}
+A.awE.prototype={
+$0(){return A.a([],t.SJ)},
+$S:1068}
+A.awF.prototype={
+$1(a){return A.as(a.a,1)+
+},
+$S:80}
+A.awG.prototype={
+$1(a){return a.gpl()<0.99999},
+$S:115}
+A.awH.prototype={
+$1(a){return a.gpl()<0.99999},
+$S:115}
+A.awI.prototype={
+$1(a){var s,r=a.b,q=a.f
+q=A.as(q==null?0:q,3)
+s=a.r
+return r+
++A.as(s==null?0:s,3)+
+},
+$S:1069}
+A.awJ.prototype={
+$1(a){var s=this.a.a.h(0,a.a)
+return A.as(s==null?0:s,1)+
++a.b},
+$S:1070}
+A.awK.prototype={
+$1(a){return A.as(a.b,1)+
++A.ciW(a.a,this.a)},
+$S:233}
+A.awL.prototype={
+$0(){var s=this.b,r=this.a.a2C(s.gpU()),q=A.q(r).i(
+),p=q.i(
+),o=A.H(new A.aD(new A.cG(r,q),new A.awC(),p),p.i(
+))
+r=o.length
+if(r===0)return
+
+return r===1?A.awx(B.f.ga8(o).b):new A.I(o,new A.awD(s),A.R(o).i(
+)},
+$S:60}
+A.awC.prototype={
+$1(a){return a.b>0},
+$S:90}
+A.awD.prototype={
+$1(a){return A.ciW(a.a,this.a)+
++A.awx(a.b)},
+$S:233}
+A.qa.prototype={
+a7(){return new A.XY(new A.e(B.z,$.G()),null,null)}}
+A.XY.prototype={
+aO(){var s,r,q,p,o,n,m=this,l=
+,k=
+,j=
+,i=
+,h=
+
+m.aZ()
+m.d=A.nR(5,m)
+s=m.a.c
+if(s==null){s=B.f.ga8(new A.fO(Date.now(),0,!1).a1U().split(
+))
+r=A.a([],t.D6)
+q=A.a([],t.Zu)
+p=A.a([new A.ie(1,
+Diluent Blank
+Equilibration & Interference Check
+SST-01
+System Suitability Standard
+System Suitability Verification (%RSD, T, N)
+STD-01
+Working Reference Standard (Bracket 1)
+Standard Calibration
+PLC-01
+Excipient Placebo Preparation
+Specificity / Placebo Interference
+LIN-01
+Linearity Level 80%
+LIN-02
+Linearity Level 100%
+LIN-03
+Linearity Level 120%
+PREC-01
+Method Precision Prep 1 (100%)
+PREC-02
+Method Precision Prep 2 (100%)
+BRK-01
+Bracketing Standard
+Detector Response Drift Check (<= 1.0%)
+Author / Analytical Scientist
+Analytical Method Development
+,j),new A.jT(
+,j)],o)
+r=A.cnt(q,
+AM-HPLC-VAL-001
+Quantitative determination of Paracetamol and Caffeine in Finished Product tablets.
+Paracetamol, Caffeine
+Finished product tablet excipient blend.
+% of label claim
+80.0% to 120.0% of nominal concentration
++/- 1.5%
+<= 1.5%
+Pharmaceutical Quality Operations
+ANALYTICAL VALIDATION PROTOCOL PER ICH Q2(R2)
+Oral Tablet
+Analytical Development & QC Laboratory
+Executed By (QC Analyst)
+,j)],o),n,
+VAL-PROT-2026-001
+500 mg / 65 mg
+The protocol template could not be loaded.
+[^A-Za-z0-9._-]+
+Could not create the PDF: 
++s.b+
+**Protocol No:** 
+ | **Version:** 
+)+(
++s.e+
++s.f+
++s.x+
++s.z+
+## Analytical Target Profile (ATP)\n
+- Intended Purpose: 
++r.e+
++r.f+
++r.r+
+## Acceptance Criteria Matrix\n
+- **
+** (
+): `
+` [Ref: 
+}r+=
+
+for(q=s.ch,p=q.length,o=0;o<p;++o){m=q[o]
+r+=
++m.a+
++m.b+
++m.c+
++m.d+
++m.e+
+
+for(s=s.ax,q=s.length,o=0;o<q;++o){l=s[o]
+r+=
++l.b+
++l.c+
++l.d+
+}A.Nl(new A.zI(r.charCodeAt(0)==0?r:r))
+this.c.af(t.I).f.cd(B.bGS)},
+Ew(a){return this.b1C(a)},
+b1C(a){var s=0,r=A.a_(t.H),q,p=this,o
+var $async$Ew=A.a0(function(b,c){if(b===1)return A.X(c,r)
+for(;;)switch(s){case 0:o=p.e
+o===$&&A.b()
+p.q(new A.bM8(p,a,o.y))
+s=3
+return A.Q(p.DL(a),$async$Ew)
+case 3:if(!c||p.c==null){s=1
+break}p.c.af(t.I).f.cd(A.fv(null,null,null,null,null,B.ab,null,A.c(
++a.c,null,null,null,null,null,null,null),null,B.bV,null,null,null,null,null,null,null,null,null,null))
+case 1:return A.Y(q,r)}})
+return A.Z($async$Ew,r)},
+P(a){var s,r,q,p,o,n=this,m=null,l=A.a2(a).ax.a===B.an
+if(A.dQ(a))return n.aXn()
+s=A.c(
+,m,m,m,m,A.bV().$2$fontSize$fontWeight(16,B.u),m,m)
+r=n.e
+r===$&&A.b()
+q=r.a
+r=r.y
+p=t.p
+r=A.o(A.a([s,A.c(q+
++r.c,m,m,m,m,A.d().$2$color$fontSize(l?B.bU:B.aO,11),m,m)],p),B.I,B.i,B.j)
+q=A.a([A.bY(m,m,m,B.oy,m,m,n.gW7(),m,m,m,
+,m),A.bY(m,m,m,B.awv,m,m,n.ga8I(),m,m,m,
+,m),A.bY(m,m,m,B.awH,m,m,n.gWp(),m,m,m,
+Protocol number
+Document version
+Document title
+Drug product name
+Active substance(s)
+Strength / dose
+Method SOP ID
+Header information for cGMP document control
+Document identification
+Intended purpose
+Sample matrix
+Reportable unit
+Validation range
+Maximum tolerable bias
+Maximum precision (% RSD)
+Purpose, sample matrix, working range and performance envelope
+Analytical target profile (ICH Q14)
++p,u.aN,q,!1,
+)},
+aJm(){var s,r,q,p,o,n,m=null,l=this.e
+l===$&&A.b()
+s=l.db!=null
+l=s?
+This protocol was not created from a calculator design, so Section 6 has general text only. Open a validation calculator and choose More \u2192 Author ICH Q2(R2) protocol to include your preparations.
+Built from your design
+General text only
++o.c,m,n,m,B.X,this.adO(o.d),!0,m))}return new A.bO(l,20,m)},
+aIQ(){var s,r,q=null,p=this.e
+p===$&&A.b()
+s=p.ch
+r=B.f.hK(s,0,new A.bM_())
+p=s.length
+return A.ak(B.X,A.aW(q,new A.bM0(s),B.bov,14,q,!1,0,q,p,8,!0,q,!1),
++p,
+,q,!1,
+)},
+aJa(){var s,r,q,p,o,n,m=this,l=null,k=new A.bM4(),j=t.p,i=A.a([],j)
+for(s=0;s<4;++s){r=B.BM[s]
+q=m.e
+q===$&&A.b()
+i.push(new A.pA(r.c,q.y===r,new A.bM2(m,r),l))}i=A.ak(B.X,A.e6(B.bM,i,B.cc,6,6),l,
+,l,!0,
+)
+q=A.bv(l,B.L)
+p=$.a3()
+o=A.bv(p.a.CW,B.L)
+p=p.a
+n=p.f
+q=A.ak(B.X,A.o(A.a([A.cY(l,B.au,!1,l,!0,B.ab,l,A.d0(),m.at,l,l,l,l,l,2,A.cu(l,l,l,l,l,l,l,l,!0,new A.aP(4,A.l(6),new A.P(p.as,1,B.J,-1)),l,l,l,l,l,n,!0,l,l,l,l,new A.aP(4,A.l(6),new A.P(A.d6(),1.5,B.J,-1)),l,l,l,l,l,l,l,l,o,u.Z,l,l,l,l,l,!0,l,l,l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l),B.a8,!0,l,!0,l,!1,l,B.aZ,l,l,l,l,l,l,l,l,6,l,l,!1,
+,l,l,l,l,l,!1,l,l,!1,l,!0,l,B.aX,l,l,l,l,l,l,l,l,l,l,l,q,!0,B.A,l,B.bc,l,l,l,l),B.ac,new A.cI(B.c0,l,l,A.dB(
+,new A.bM3(m),B.KW,!1),l)],j),B.W,B.i,B.j),l,u.al,l,!0,
+)
+o=m.e
+o===$&&A.b()
+return new A.bO(A.a([i,q,k.$2(
+,o.CW),k.$2(
+,m.e.cx)],j),20,l)},
+aXn(){var s,r,q,p,o,n=this,m=null,l=n.d
+l===$&&A.b()
+s=l.d
+l=$.a3().a.e
+r=n.e
+r===$&&A.b()
+q=r.a
+r=r.y
+p=A.a([],t.p)
+o=n.c
+o.toString
+if(A.bD(o,!1).F7())p.push(A.bh(
+,new A.bLx(n),B.rV,!1,m))
+p.push(A.bh(
+,n.gW7(),B.mk,!1,m))
+p.push(A.bh(
+,n.ga8I(),B.Ak,!1,m))
+p.push(A.dB(
+,n.gWp(),B.bF,!1))
+A:{if(0===s){o=n.aIx()
+break A}if(1===s){o=n.aIo()
+break A}if(2===s){o=n.aJm()
+break A}if(3===s){o=n.aIQ()
+break A}o=n.aJa()
+break A}return A.eV(m,l,A.dY(p,o,m,q+
++r.c+
+,new A.jg(B.bme,m,s,new A.bLy(n),m),
+),m,m,m,m)},
+aDw(a){var s,r,q,p,o,n=this,m=null,l=
+Formal header information for cGMP document control
+Document Identification & Regulatory Metadata
+Intended Purpose
+Sample Matrix
+Reportable Unit
+Validation Range
+Max Tolerable Bias
+Max Acceptable Precision (%RSD)
+Purpose, sample matrix, working range & performance envelope
+Analytical Target Profile (ATP) per ICH Q14
+ICH Q2(R2) Numerical Acceptance Criteria Matrix
+Section 6 includes your calculator design: stocks, every validation solution and its step-by-step preparation, and the stock volume check.
+This protocol was not created from a calculator design, so Section 6 has general text only. Open a validation calculator and choose \u22ee \u2192 Author ICH Q2(R2) Protocol to include your preparations.
++n.c,B.f.aK(n.f,
+),m.adO(n.d),a,l),B.ac],p))}return A.eU(r,B.f8,l,!1)},
+aEz(a){var s,r=this,q=null,p=A.io(B.aF,a?B.ah:B.N,0.8),o=a?B.b2:B.a6,n=t.p
+o=A.a([new A.aE(new A.r(o,q,q,q,q,q,B.B),A.a([r.EB(
+),r.EB(
+)],n))],t.U)
+s=r.e
+s===$&&A.b()
+s=s.ch
+B.f.v(o,new A.I(s,new A.bLM(r),A.R(s).i(
+)))
+return A.eU(A.a([A.I1(A.cX(p,o,B.bwo,B.aP,B.d2),a,
+Autosampler Chromatographic Sequence & Injection Plan
+Select regulatory template framework to re-align criteria and narratives
+Reference Template Framework Selector
+Custom Protocol Reference Ingestion
+Pre-Approval Signoff Matrix:
+cGMP Pre-execution and post-validation approval controls
+Signoff Matrix & Governance
++q.a,s,s,s,s,A.ag(p.a.ch,B.L),s,s),A.c(r[a].b,s,s,s,s,A.l3().$3$color$fontSize$fontWeight(p.a.ax,12,B.u).cb(B.bf),s,s),A.c(r[a].c,s,s,s,s,A.bv(s,B.L),s,s),A.c(
++r[a].d,s,s,s,s,A.ag(s,B.D),s,s),A.c(r[a].e,s,s,s,s,A.bv(p.a.ay,B.L),s,s)],t.p)},
+$S:2}
+A.bM4.prototype={
+$2(a,b){var s=null
+return A.ak(B.X,A.aW(s,new A.bM5(b),B.bal,14,s,!1,0,s,b.length,8,!0,s,!1),s,s,s,!1,a)},
+$S:1073}
+A.bM5.prototype={
+$1(a){var s,r,q=null,p=this.a,o=A.c(p[a].a,q,q,q,q,A.bv(q,B.D),q,q),n=p[a],m=$.a3()
+n=A.c(n.d,q,q,q,q,A.bv(m.a.ay,B.L),q,q)
+s=p[a].b
+if(s.length===0)s=
+
+s=A.c(s,q,q,q,q,A.bv(q,B.L),q,q)
+r=p[a].e
+if(r.length===0)r=
+
+r=A.c(r,q,q,q,q,A.ag(q,B.L),q,q)
+p=p[a].f
+if(p===
+){p=!m.a.d
+m=p?B.b8:B.bd
+m=new A.dw(
+,m,p?B.co:B.cw,q)
+p=m}else{if(p.length===0)p=

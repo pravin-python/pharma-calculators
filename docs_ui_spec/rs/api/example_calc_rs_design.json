@@ -1,0 +1,1341 @@
+{
+ "url": "https://api.labquants.com/v1/rs/design",
+ "request": {
+  "apiName": "Paracetamol",
+  "productName": "Paracetamol Tablets 500 mg",
+  "testEquivMg": 100,
+  "testFlaskMl": 100,
+  "testDilutions": [],
+  "stdWeightMg": 25,
+  "stdFlaskMl": 50,
+  "stdPotencyPct": 100,
+  "stdConvFactor": 1,
+  "stdDilutions": [
+   {
+    "aliquotMl": 2,
+    "toVolumeMl": 100
+   },
+   {
+    "aliquotMl": 5,
+    "toVolumeMl": 50
+   }
+  ],
+  "designSpecPct": 0.1,
+  "impurities": [
+   {
+    "id": "imp_1",
+    "name": "4-Aminophenol (Imp K)",
+    "rrt": null,
+    "rrf": null,
+    "specLimit": 0.1,
+    "loqPct": 0.03,
+    "lodPct": null,
+    "purityPct": 100,
+    "convFactor": 1
+   },
+   {
+    "id": "imp_2",
+    "name": "4-Nitrophenol (Imp F)",
+    "rrt": null,
+    "rrf": null,
+    "specLimit": 0.05,
+    "loqPct": 0.015,
+    "lodPct": null,
+    "purityPct": 100,
+    "convFactor": 1
+   },
+   {
+    "id": "imp_3",
+    "name": "4-Hydroxyacetophenone (Imp E)",
+    "rrt": null,
+    "rrf": null,
+    "specLimit": 0.15,
+    "loqPct": 0.03,
+    "lodPct": null,
+    "purityPct": 100,
+    "convFactor": 1
+   },
+   {
+    "id": "imp_4",
+    "name": "Propanamide analogue (Imp B)",
+    "rrt": null,
+    "rrf": null,
+    "specLimit": 0.2,
+    "loqPct": 0.03,
+    "lodPct": null,
+    "purityPct": 100,
+    "convFactor": 1
+   },
+   {
+    "id": "imp_5",
+    "name": "4-Acetamidophenyl acetate (Imp H)",
+    "rrt": null,
+    "rrf": null,
+    "specLimit": 0.3,
+    "loqPct": 0.05,
+    "lodPct": null,
+    "purityPct": 100,
+    "convFactor": 1
+   }
+  ],
+  "glassware": {
+   "pipettes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "minPipetteMl": 1,
+   "flasks": [
+    10,
+    20,
+    25,
+    50,
+    100,
+    200,
+    250,
+    500
+   ],
+   "maxFlaskMl": 100,
+   "allowGrad": true,
+   "gradMaxMl": 10,
+   "tuneWeights": true,
+   "tolLoqPct": 10,
+   "tolLevelPct": 2,
+   "minWeightMg": 2.5,
+   "maxWeightMg": 25,
+   "balanceMinMg": null,
+   "balanceUMg": 0.02,
+   "maxUPct": 2
+  },
+  "studies": {
+   "sysPrecOn": true,
+   "sysPrecInj": 6,
+   "loqOn": true,
+   "linOn": true,
+   "linLevels": [
+    50,
+    80,
+    100,
+    120,
+    150
+   ],
+   "recLevels": [
+    50,
+    100,
+    150
+   ],
+   "recOn": true,
+   "recReps": 3,
+   "mpOn": true,
+   "mpReps": 6,
+   "mpPct": 100,
+   "loqPct": 0.05,
+   "lodRatio": 0.33,
+   "unknownLodPct": null,
+   "indivOn": false,
+   "indivPct": 100,
+   "specSpikeOn": false,
+   "specSpikePct": 100,
+   "ipOn": false,
+   "ipPct": 100,
+   "ipReps": 6,
+   "robOn": false,
+   "robPct": 100,
+   "robN": 6,
+   "stabOn": false,
+   "stabPct": 100,
+   "stabAsIs": false
+  },
+  "approach": "balanced",
+  "autoSizeForStudy": true,
+  "useSeparateApiStock": false,
+  "existingApiStock": null,
+  "existingStocks": {}
+ },
+ "response": {
+  "ok": true,
+  "result": {
+   "solutions": [
+    {
+     "id": "sol_loq_stock",
+     "name": "LOQ Stock (impurities)",
+     "role": "loqStock",
+     "level": "Stock",
+     "basis": "final",
+     "order": 1,
+     "finalVolume": 50,
+     "components": [
+      {
+       "parentId": "RAW_STOCK_imp_1",
+       "volume": 6,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_2",
+       "volume": 6,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_3",
+       "volume": 4,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_4",
+       "volume": 3,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_5",
+       "volume": 3.3,
+       "isGraduated": true
+      }
+     ],
+     "targets": {},
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "S1"
+    },
+    {
+     "id": "sol_api_loq_inter",
+     "name": "API Intermediate Dilution (for LOQ)",
+     "role": "apiInter",
+     "level": "Inter",
+     "basis": "final",
+     "order": 2,
+     "finalVolume": 50,
+     "components": [
+      {
+       "parentId": "RAW_API_STOCK",
+       "volume": 1,
+       "isGraduated": false
+      }
+     ],
+     "targets": {},
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "INT-API"
+    },
+    {
+     "id": "sol_loq_sol",
+     "name": "LOQ Solution",
+     "role": "loqSol",
+     "level": "LOQ",
+     "basis": "final",
+     "order": 3,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_loq_stock",
+       "volume": 2.5,
+       "isGraduated": true
+      },
+      {
+       "parentId": "sol_api_loq_inter",
+       "volume": 5,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.03,
+      "imp_2": 0.015,
+      "imp_3": 0.03,
+      "imp_4": 0.03,
+      "imp_5": 0.05,
+      "API": 0.05
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "LOQ"
+    },
+    {
+     "id": "sol_lod_sol",
+     "name": "LOD Solution",
+     "role": "lodSol",
+     "level": "LOD",
+     "basis": "final",
+     "order": 4,
+     "finalVolume": 25,
+     "components": [
+      {
+       "parentId": "sol_loq_sol",
+       "volume": 8.3,
+       "isGraduated": true
+      }
+     ],
+     "targets": {
+      "imp_5": 0.0165,
+      "imp_1": 0.0099,
+      "imp_2": 0.00495,
+      "imp_3": 0.0099,
+      "imp_4": 0.0099,
+      "API": 0.0165
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "LOD"
+    },
+    {
+     "id": "sol_lin_stock",
+     "name": "Linearity Stock",
+     "role": "linStock",
+     "level": "Stock",
+     "basis": "final",
+     "order": 5,
+     "finalVolume": 50,
+     "components": [
+      {
+       "parentId": "RAW_STOCK_imp_1",
+       "volume": 5,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_2",
+       "volume": 5,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_3",
+       "volume": 5,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_4",
+       "volume": 5,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_STOCK_imp_5",
+       "volume": 5,
+       "isGraduated": false
+      },
+      {
+       "parentId": "RAW_API_STOCK",
+       "volume": 1,
+       "isGraduated": false
+      }
+     ],
+     "targets": {},
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "S2"
+    },
+    {
+     "id": "sol_lin_1",
+     "name": "Linearity 50%",
+     "role": "linLevel",
+     "level": "50",
+     "basis": "final",
+     "order": 6,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_lin_stock",
+       "volume": 5,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.05,
+      "imp_2": 0.025,
+      "imp_3": 0.075,
+      "imp_4": 0.1,
+      "imp_5": 0.15,
+      "API": 0.05
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "L1"
+    },
+    {
+     "id": "sol_lin_2",
+     "name": "Linearity 80%",
+     "role": "linLevel",
+     "level": "80",
+     "basis": "final",
+     "order": 7,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_lin_stock",
+       "volume": 8,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.08000000000000002,
+      "imp_2": 0.04000000000000001,
+      "imp_3": 0.12,
+      "imp_4": 0.16000000000000003,
+      "imp_5": 0.24,
+      "API": 0.08000000000000002
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "L2"
+    },
+    {
+     "id": "sol_lin_3",
+     "name": "Linearity 100%",
+     "role": "linLevel",
+     "level": "100",
+     "basis": "final",
+     "order": 8,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_lin_stock",
+       "volume": 10,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.1,
+      "imp_2": 0.05,
+      "imp_3": 0.15,
+      "imp_4": 0.2,
+      "imp_5": 0.3,
+      "API": 0.1
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "L3"
+    },
+    {
+     "id": "sol_lin_4",
+     "name": "Linearity 120%",
+     "role": "linLevel",
+     "level": "120",
+     "basis": "final",
+     "order": 9,
+     "finalVolume": 50,
+     "components": [
+      {
+       "parentId": "sol_lin_stock",
+       "volume": 6,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.12,
+      "imp_2": 0.06,
+      "imp_3": 0.18,
+      "imp_4": 0.24,
+      "imp_5": 0.36,
+      "API": 0.12
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "L4"
+    },
+    {
+     "id": "sol_lin_5",
+     "name": "Linearity 150%",
+     "role": "linLevel",
+     "level": "150",
+     "basis": "final",
+     "order": 10,
+     "finalVolume": 50,
+     "components": [
+      {
+       "parentId": "sol_lin_stock",
+       "volume": 7.5,
+       "isGraduated": true
+      }
+     ],
+     "targets": {
+      "imp_1": 0.15000000000000002,
+      "imp_2": 0.07500000000000001,
+      "imp_3": 0.22499999999999998,
+      "imp_4": 0.30000000000000004,
+      "imp_5": 0.44999999999999996,
+      "API": 0.15000000000000002
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "L5"
+    },
+    {
+     "id": "sol_mix_stock",
+     "name": "Impurity Mix Stock",
+     "role": "mixStock",
+     "level": "Stock",
+     "basis": "final",
+     "order": 11,
+     "finalVolume": 200,
+     "components": [
+      {
+       "parentId": "RAW_STOCK_imp_1",
+       "volume": 20,
+       "isGraduated": true
+      },
+      {
+       "parentId": "RAW_STOCK_imp_2",
+       "volume": 20,
+       "isGraduated": true
+      },
+      {
+       "parentId": "RAW_STOCK_imp_3",
+       "volume": 20,
+       "isGraduated": true
+      },
+      {
+       "parentId": "RAW_STOCK_imp_4",
+       "volume": 20,
+       "isGraduated": true
+      },
+      {
+       "parentId": "RAW_STOCK_imp_5",
+       "volume": 20,
+       "isGraduated": true
+      }
+     ],
+     "targets": {},
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "S3"
+    },
+    {
+     "id": "sol_rec_loq",
+     "name": "Recovery LOQ (spiked sample)",
+     "role": "recLevel",
+     "level": "LOQ",
+     "basis": "final",
+     "order": 12,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_loq_stock",
+       "volume": 2.5,
+       "isGraduated": true
+      }
+     ],
+     "targets": {
+      "imp_1": 0.03,
+      "imp_2": 0.015,
+      "imp_3": 0.03,
+      "imp_4": 0.03,
+      "imp_5": 0.05
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "R0"
+    },
+    {
+     "id": "sol_rec_1",
+     "name": "Recovery 50% (spiked sample)",
+     "role": "recLevel",
+     "level": "50",
+     "basis": "final",
+     "order": 13,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_mix_stock",
+       "volume": 5,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.05,
+      "imp_2": 0.025,
+      "imp_3": 0.075,
+      "imp_4": 0.1,
+      "imp_5": 0.15
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "R1"
+    },
+    {
+     "id": "sol_rec_2",
+     "name": "Recovery 100% (spiked sample)",
+     "role": "recLevel",
+     "level": "100",
+     "basis": "final",
+     "order": 14,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_mix_stock",
+       "volume": 10,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.1,
+      "imp_2": 0.05,
+      "imp_3": 0.15,
+      "imp_4": 0.2,
+      "imp_5": 0.3
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "R2"
+    },
+    {
+     "id": "sol_rec_3",
+     "name": "Recovery 150% (spiked sample)",
+     "role": "recLevel",
+     "level": "150",
+     "basis": "final",
+     "order": 15,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_mix_stock",
+       "volume": 15,
+       "isGraduated": true
+      }
+     ],
+     "targets": {
+      "imp_1": 0.15000000000000002,
+      "imp_2": 0.07500000000000001,
+      "imp_3": 0.22499999999999998,
+      "imp_4": 0.30000000000000004,
+      "imp_5": 0.44999999999999996
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "R3"
+    },
+    {
+     "id": "sol_method_precision_spike",
+     "name": "Method Precision \u2014 Spiked Test (100%)",
+     "role": "spike",
+     "level": "100",
+     "basis": "final",
+     "order": 16,
+     "finalVolume": 100,
+     "components": [
+      {
+       "parentId": "sol_mix_stock",
+       "volume": 10,
+       "isGraduated": false
+      }
+     ],
+     "targets": {
+      "imp_1": 0.1,
+      "imp_2": 0.05,
+      "imp_3": 0.15,
+      "imp_4": 0.2,
+      "imp_5": 0.3
+     },
+     "isLocked": false,
+     "lockedBy": null,
+     "makeTimes": 1,
+     "code": "MP"
+    }
+   ],
+   "updatedImpurityStocks": {
+    "imp_1": {
+     "weightMg": 5,
+     "volumeMl": 50,
+     "potencyPct": 100,
+     "convFactor": 1,
+     "isAutoDesigned": true,
+     "makeTimes": 1
+    },
+    "imp_2": {
+     "weightMg": 5,
+     "volumeMl": 100,
+     "potencyPct": 100,
+     "convFactor": 1,
+     "isAutoDesigned": true,
+     "makeTimes": 1
+    },
+    "imp_3": {
+     "weightMg": 7.5,
+     "volumeMl": 50,
+     "potencyPct": 100,
+     "convFactor": 1,
+     "isAutoDesigned": true,
+     "makeTimes": 1
+    },
+    "imp_4": {
+     "weightMg": 10,
+     "volumeMl": 50,
+     "potencyPct": 100,
+     "convFactor": 1,
+     "isAutoDesigned": true,
+     "makeTimes": 1
+    },
+    "imp_5": {
+     "weightMg": 15,
+     "volumeMl": 50,
+     "potencyPct": 100,
+     "convFactor": 1,
+     "isAutoDesigned": true,
+     "makeTimes": 1
+    }
+   },
+   "updatedApiStock": null,
+   "resolvedConcentrations": {
+    "RAW_API_STOCK": {
+     "API": 500
+    },
+    "RAW_STD_SOLUTION": {
+     "API": 1
+    },
+    "RAW_STOCK_imp_1": {
+     "imp_1": 100
+    },
+    "RAW_STOCK_imp_2": {
+     "imp_2": 50
+    },
+    "RAW_STOCK_imp_3": {
+     "imp_3": 150
+    },
+    "RAW_STOCK_imp_4": {
+     "imp_4": 200
+    },
+    "RAW_STOCK_imp_5": {
+     "imp_5": 300
+    },
+    "sol_loq_stock": {
+     "API": 0,
+     "imp_1": 12,
+     "imp_2": 6,
+     "imp_3": 12,
+     "imp_4": 12,
+     "imp_5": 19.8
+    },
+    "sol_api_loq_inter": {
+     "API": 10,
+     "imp_1": 0,
+     "imp_2": 0,
+     "imp_3": 0,
+     "imp_4": 0,
+     "imp_5": 0
+    },
+    "sol_loq_sol": {
+     "API": 0.5,
+     "imp_1": 0.3,
+     "imp_2": 0.15,
+     "imp_3": 0.3,
+     "imp_4": 0.3,
+     "imp_5": 0.495
+    },
+    "sol_lod_sol": {
+     "API": 0.166,
+     "imp_1": 0.09960000000000001,
+     "imp_2": 0.049800000000000004,
+     "imp_3": 0.09960000000000001,
+     "imp_4": 0.09960000000000001,
+     "imp_5": 0.16434
+    },
+    "sol_lin_stock": {
+     "API": 10,
+     "imp_1": 10,
+     "imp_2": 5,
+     "imp_3": 15,
+     "imp_4": 20,
+     "imp_5": 30
+    },
+    "sol_lin_1": {
+     "API": 0.5,
+     "imp_1": 0.5,
+     "imp_2": 0.25,
+     "imp_3": 0.75,
+     "imp_4": 1,
+     "imp_5": 1.5
+    },
+    "sol_lin_2": {
+     "API": 0.8,
+     "imp_1": 0.8,
+     "imp_2": 0.4,
+     "imp_3": 1.2,
+     "imp_4": 1.6,
+     "imp_5": 2.4
+    },
+    "sol_lin_3": {
+     "API": 1,
+     "imp_1": 1,
+     "imp_2": 0.5,
+     "imp_3": 1.5,
+     "imp_4": 2,
+     "imp_5": 3
+    },
+    "sol_lin_4": {
+     "API": 1.2,
+     "imp_1": 1.2,
+     "imp_2": 0.6,
+     "imp_3": 1.8,
+     "imp_4": 2.4,
+     "imp_5": 3.6
+    },
+    "sol_lin_5": {
+     "API": 1.5,
+     "imp_1": 1.5,
+     "imp_2": 0.75,
+     "imp_3": 2.25,
+     "imp_4": 3,
+     "imp_5": 4.5
+    },
+    "sol_mix_stock": {
+     "API": 0,
+     "imp_1": 10,
+     "imp_2": 5,
+     "imp_3": 15,
+     "imp_4": 20,
+     "imp_5": 30
+    },
+    "sol_rec_loq": {
+     "API": 0,
+     "imp_1": 0.3,
+     "imp_2": 0.15,
+     "imp_3": 0.3,
+     "imp_4": 0.3,
+     "imp_5": 0.495
+    },
+    "sol_rec_1": {
+     "API": 0,
+     "imp_1": 0.5,
+     "imp_2": 0.25,
+     "imp_3": 0.75,
+     "imp_4": 1,
+     "imp_5": 1.5
+    },
+    "sol_rec_2": {
+     "API": 0,
+     "imp_1": 1,
+     "imp_2": 0.5,
+     "imp_3": 1.5,
+     "imp_4": 2,
+     "imp_5": 3
+    },
+    "sol_rec_3": {
+     "API": 0,
+     "imp_1": 1.5,
+     "imp_2": 0.75,
+     "imp_3": 2.25,
+     "imp_4": 3,
+     "imp_5": 4.5
+    },
+    "sol_method_precision_spike": {
+     "API": 0,
+     "imp_1": 1,
+     "imp_2": 0.5,
+     "imp_3": 1.5,
+     "imp_4": 2,
+     "imp_5": 3
+    }
+   },
+   "uncertainties": {
+    "RAW_API_STOCK": {
+     "API": 0.0010583005244258362
+    },
+    "RAW_STD_SOLUTION": {
+     "API": 0.003642343567906063
+    },
+    "RAW_STOCK_imp_1": {
+     "imp_1": 0.004059556626036888
+    },
+    "RAW_STOCK_imp_2": {
+     "imp_2": 0.00404145188432738
+    },
+    "RAW_STOCK_imp_3": {
+     "imp_3": 0.00275519710930291
+    },
+    "RAW_STOCK_imp_4": {
+     "imp_4": 0.0021166010488516723
+    },
+    "RAW_STOCK_imp_5": {
+     "imp_5": 0.0015025903559446193
+    },
+    "sol_loq_stock": {
+     "imp_1": 0.004545734671502914,
+     "imp_2": 0.004529573604329334,
+     "imp_3": 0.00357191980748604,
+     "imp_4": 0.0029434170115197242,
+     "imp_5": 0.005503270586130484
+    },
+    "sol_api_loq_inter": {
+     "API": 0.0047888759989514595
+    },
+    "sol_loq_sol": {
+     "API": 0.005125101625008686,
+     "imp_1": 0.008306445511591409,
+     "imp_2": 0.00829761232948192,
+     "imp_3": 0.007816133599449568,
+     "imp_4": 0.007549638205704763,
+     "imp_5": 0.00886675366058527
+    },
+    "sol_lod_sol": {
+     "API": 0.00626231419584119,
+     "imp_1": 0.009052455438045772,
+     "imp_2": 0.009044350877267964,
+     "imp_3": 0.00860475780398332,
+     "imp_4": 0.008363429288145171,
+     "imp_5": 0.009569181412130805
+    },
+    "sol_lin_stock": {
+     "API": 0.0047888759989514595,
+     "imp_1": 0.004467661580737735,
+     "imp_2": 0.00445121706203296,
+     "imp_3": 0.0033273279235914084,
+     "imp_4": 0.002821347195933177,
+     "imp_5": 0.0023953658964295577
+    },
+    "sol_lin_1": {
+     "API": 0.005125101625008686,
+     "imp_1": 0.004826316746063537,
+     "imp_2": 0.004811098280711658,
+     "imp_3": 0.003795318753997409,
+     "imp_4": 0.003360555509634283,
+     "imp_5": 0.003011828532820405
+    },
+    "sol_lin_2": {
+     "API": 0.005034878350069643,
+     "imp_1": 0.004730398150966435,
+     "imp_2": 0.004714870093650514,
+     "imp_3": 0.0036725710037762076,
+     "imp_4": 0.0032212833881337835,
+     "imp_5": 0.0028555987891236484
+    },
+    "sol_lin_3": {
+     "API": 0.004959838707054898,
+     "imp_1": 0.004650448007092077,
+     "imp_2": 0.004634652090502587,
+     "imp_3": 0.0035690023504864467,
+     "imp_4": 0.003102687007525359,
+     "imp_5": 0.0027211108842611405
+    },
+    "sol_lin_4": {
+     "API": 0.0052074021389784215,
+     "imp_1": 0.004913624294113634,
+     "imp_2": 0.004898677070091173,
+     "imp_3": 0.0039057412631682115,
+     "imp_4": 0.003484781729707573,
+     "imp_5": 0.0031498383262449333
+    },
+    "sol_lin_5": {
+     "API": 0.006182891568525859,
+     "imp_1": 0.0059375765102282945,
+     "imp_2": 0.005925212920068624,
+     "imp_3": 0.005134776132016461,
+     "imp_4": 0.004822324627688892,
+     "imp_5": 0.0045861304596132675
+    },
+    "sol_mix_stock": {
+     "imp_1": 0.005000083332638901,
+     "imp_2": 0.004985395337048675,
+     "imp_3": 0.004013968665104954,
+     "imp_4": 0.0036056668361529654,
+     "imp_5": 0.003283079516416121
+    },
+    "sol_rec_loq": {
+     "imp_1": 0.008306445511591409,
+     "imp_2": 0.00829761232948192,
+     "imp_3": 0.007816133599449568,
+     "imp_4": 0.007549638205704763,
+     "imp_5": 0.00886675366058527
+    },
+    "sol_rec_1": {
+     "imp_1": 0.005322984751684591,
+     "imp_2": 0.005309190145398826,
+     "imp_3": 0.004409680008546854,
+     "imp_4": 0.0040415549812747404,
+     "imp_5": 0.0037565868077876815
+    },
+    "sol_rec_2": {
+     "imp_1": 0.00516405848146591,
+     "imp_2": 0.005149838185160125,
+     "imp_3": 0.004216469033576686,
+     "imp_4": 0.003829817228014935,
+     "imp_5": 0.0035277865266733163
+    },
+    "sol_rec_3": {
+     "imp_1": 0.006336322394061202,
+     "imp_2": 0.006324738319868642,
+     "imp_3": 0.005591072579800105,
+     "imp_4": 0.005305561372888027,
+     "imp_5": 0.005091832603224429
+    },
+    "sol_method_precision_spike": {
+     "imp_1": 0.00516405848146591,
+     "imp_2": 0.005149838185160125,
+     "imp_3": 0.004216469033576686,
+     "imp_4": 0.003829817228014935,
+     "imp_5": 0.0035277865266733163
+    }
+   },
+   "materialRequirements": [
+    {
+     "id": "RAW_API_STOCK",
+     "code": "STD",
+     "name": "Standard Stock Solution",
+     "kind": "raw_stock",
+     "totalVolumeNeeded": 2,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "API Intermediate Dilution (for LOQ) (1.0 mL \u00d7 1)",
+      "Linearity Stock (1.0 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "RAW_STOCK_imp_1",
+     "code": "IMP",
+     "name": "Impurity Stock (imp_1)",
+     "kind": "raw_stock",
+     "totalVolumeNeeded": 31,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "LOQ Stock (impurities) (6.0 mL \u00d7 1)",
+      "Linearity Stock (5.0 mL \u00d7 1)",
+      "Impurity Mix Stock (20.0 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "RAW_STOCK_imp_2",
+     "code": "IMP",
+     "name": "Impurity Stock (imp_2)",
+     "kind": "raw_stock",
+     "totalVolumeNeeded": 31,
+     "flaskVolume": 100,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "LOQ Stock (impurities) (6.0 mL \u00d7 1)",
+      "Linearity Stock (5.0 mL \u00d7 1)",
+      "Impurity Mix Stock (20.0 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "RAW_STOCK_imp_3",
+     "code": "IMP",
+     "name": "Impurity Stock (imp_3)",
+     "kind": "raw_stock",
+     "totalVolumeNeeded": 29,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "LOQ Stock (impurities) (4.0 mL \u00d7 1)",
+      "Linearity Stock (5.0 mL \u00d7 1)",
+      "Impurity Mix Stock (20.0 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "RAW_STOCK_imp_4",
+     "code": "IMP",
+     "name": "Impurity Stock (imp_4)",
+     "kind": "raw_stock",
+     "totalVolumeNeeded": 28,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "LOQ Stock (impurities) (3.0 mL \u00d7 1)",
+      "Linearity Stock (5.0 mL \u00d7 1)",
+      "Impurity Mix Stock (20.0 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "RAW_STOCK_imp_5",
+     "code": "IMP",
+     "name": "Impurity Stock (imp_5)",
+     "kind": "raw_stock",
+     "totalVolumeNeeded": 28.3,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "LOQ Stock (impurities) (3.3 mL \u00d7 1)",
+      "Linearity Stock (5.0 mL \u00d7 1)",
+      "Impurity Mix Stock (20.0 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "sol_loq_stock",
+     "code": "S1",
+     "name": "LOQ Stock (impurities)",
+     "kind": "intermediate_stock",
+     "totalVolumeNeeded": 10,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "LOQ Solution (2.5 mL \u00d7 1)",
+      "Recovery LOQ (spiked sample) (2.5 mL \u00d7 3)"
+     ]
+    },
+    {
+     "id": "sol_api_loq_inter",
+     "code": "INT-API",
+     "name": "API Intermediate Dilution (for LOQ)",
+     "kind": "intermediate_stock",
+     "totalVolumeNeeded": 5,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "LOQ Solution (5.0 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "sol_lin_stock",
+     "code": "S2",
+     "name": "Linearity Stock",
+     "kind": "intermediate_stock",
+     "totalVolumeNeeded": 36.5,
+     "flaskVolume": 50,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "Linearity 50% (5.0 mL \u00d7 1)",
+      "Linearity 80% (8.0 mL \u00d7 1)",
+      "Linearity 100% (10.0 mL \u00d7 1)",
+      "Linearity 120% (6.0 mL \u00d7 1)",
+      "Linearity 150% (7.5 mL \u00d7 1)"
+     ]
+    },
+    {
+     "id": "sol_mix_stock",
+     "code": "S3",
+     "name": "Impurity Mix Stock",
+     "kind": "intermediate_stock",
+     "totalVolumeNeeded": 150,
+     "flaskVolume": 200,
+     "makeTimes": 1,
+     "isShortfall": false,
+     "usedInSolutions": [
+      "Recovery 50% (spiked sample) (5.0 mL \u00d7 3)",
+      "Recovery 100% (spiked sample) (10.0 mL \u00d7 3)",
+      "Recovery 150% (spiked sample) (15.0 mL \u00d7 3)",
+      "Method Precision \u2014 Spiked Test (100%) (10.0 mL \u00d7 6)"
+     ]
+    }
+   ],
+   "benchInstructions": [
+    {
+     "solutionName": "LOQ Stock (impurities)",
+     "code": "S1",
+     "flaskMl": 50,
+     "steps": [
+      "Pipette 6.0 mL of 4-Aminophenol (Imp K) Stock Solution into a 50 mL flask.",
+      "Pipette 6.0 mL of 4-Nitrophenol (Imp F) Stock Solution into the same flask.",
+      "Pipette 4.0 mL of 4-Hydroxyacetophenone (Imp E) Stock Solution into the same flask.",
+      "Pipette 3.0 mL of Propanamide analogue (Imp B) Stock Solution into the same flask.",
+      "Pipette 3.3 mL of 4-Acetamidophenyl acetate (Imp H) Stock Solution into the same flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "4-Aminophenol (Imp K): 12.000 \u00b5g/mL | 4-Nitrophenol (Imp F): 6.000 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 12.000 \u00b5g/mL | Propanamide analogue (Imp B): 12.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 19.800 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.1006541172260969
+    },
+    {
+     "solutionName": "API Intermediate Dilution (for LOQ)",
+     "code": "INT-API",
+     "flaskMl": 50,
+     "steps": [
+      "Pipette 1.0 mL of Standard Stock Solution into a 50 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 10.000 \u00b5g/mL",
+     "expandedUncertaintyPct": 0.9577751997902919
+    },
+    {
+     "solutionName": "LOQ Solution",
+     "code": "LOQ",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 2.5 mL of LOQ Stock (impurities) into a 100 mL flask.",
+      "Pipette 5.0 mL of API Intermediate Dilution (for LOQ) into the same flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 0.500 \u00b5g/mL | 4-Aminophenol (Imp K): 0.300 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.150 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 0.300 \u00b5g/mL | Propanamide analogue (Imp B): 0.300 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 0.495 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.773350732117054
+    },
+    {
+     "solutionName": "LOD Solution",
+     "code": "LOD",
+     "flaskMl": 25,
+     "steps": [
+      "Pipette 8.3 mL of LOQ Solution into a 25 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 0.166 \u00b5g/mL | 4-Aminophenol (Imp K): 0.100 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.050 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 0.100 \u00b5g/mL | Propanamide analogue (Imp B): 0.100 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 0.164 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.913836282426161
+    },
+    {
+     "solutionName": "Linearity Stock",
+     "code": "S2",
+     "flaskMl": 50,
+     "steps": [
+      "Pipette 5.0 mL of 4-Aminophenol (Imp K) Stock Solution into a 50 mL flask.",
+      "Pipette 5.0 mL of 4-Nitrophenol (Imp F) Stock Solution into the same flask.",
+      "Pipette 5.0 mL of 4-Hydroxyacetophenone (Imp E) Stock Solution into the same flask.",
+      "Pipette 5.0 mL of Propanamide analogue (Imp B) Stock Solution into the same flask.",
+      "Pipette 5.0 mL of 4-Acetamidophenyl acetate (Imp H) Stock Solution into the same flask.",
+      "Pipette 1.0 mL of Standard Stock Solution into the same flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 10.000 \u00b5g/mL | 4-Aminophenol (Imp K): 10.000 \u00b5g/mL | 4-Nitrophenol (Imp F): 5.000 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 15.000 \u00b5g/mL | Propanamide analogue (Imp B): 20.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 30.000 \u00b5g/mL",
+     "expandedUncertaintyPct": 0.9577751997902919
+    },
+    {
+     "solutionName": "Linearity 50%",
+     "code": "L1",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 5.0 mL of Linearity Stock into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 0.500 \u00b5g/mL | 4-Aminophenol (Imp K): 0.500 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.250 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 0.750 \u00b5g/mL | Propanamide analogue (Imp B): 1.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 1.500 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.0250203250017373
+    },
+    {
+     "solutionName": "Linearity 80%",
+     "code": "L2",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 8.0 mL of Linearity Stock into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 0.800 \u00b5g/mL | 4-Aminophenol (Imp K): 0.800 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.400 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 1.200 \u00b5g/mL | Propanamide analogue (Imp B): 1.600 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 2.400 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.0069756700139285
+    },
+    {
+     "solutionName": "Linearity 100%",
+     "code": "L3",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 10.0 mL of Linearity Stock into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 1.000 \u00b5g/mL | 4-Aminophenol (Imp K): 1.000 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.500 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 1.500 \u00b5g/mL | Propanamide analogue (Imp B): 2.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 3.000 \u00b5g/mL",
+     "expandedUncertaintyPct": 0.9919677414109797
+    },
+    {
+     "solutionName": "Linearity 120%",
+     "code": "L4",
+     "flaskMl": 50,
+     "steps": [
+      "Pipette 6.0 mL of Linearity Stock into a 50 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 1.200 \u00b5g/mL | 4-Aminophenol (Imp K): 1.200 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.600 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 1.800 \u00b5g/mL | Propanamide analogue (Imp B): 2.400 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 3.600 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.0414804277956844
+    },
+    {
+     "solutionName": "Linearity 150%",
+     "code": "L5",
+     "flaskMl": 50,
+     "steps": [
+      "Pipette 7.5 mL of Linearity Stock into a 50 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "API: 1.500 \u00b5g/mL | 4-Aminophenol (Imp K): 1.500 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.750 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 2.250 \u00b5g/mL | Propanamide analogue (Imp B): 3.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 4.500 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.2365783137051718
+    },
+    {
+     "solutionName": "Impurity Mix Stock",
+     "code": "S3",
+     "flaskMl": 200,
+     "steps": [
+      "Pipette 20.0 mL of 4-Aminophenol (Imp K) Stock Solution into a 200 mL flask.",
+      "Pipette 20.0 mL of 4-Nitrophenol (Imp F) Stock Solution into the same flask.",
+      "Pipette 20.0 mL of 4-Hydroxyacetophenone (Imp E) Stock Solution into the same flask.",
+      "Pipette 20.0 mL of Propanamide analogue (Imp B) Stock Solution into the same flask.",
+      "Pipette 20.0 mL of 4-Acetamidophenyl acetate (Imp H) Stock Solution into the same flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "4-Aminophenol (Imp K): 10.000 \u00b5g/mL | 4-Nitrophenol (Imp F): 5.000 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 15.000 \u00b5g/mL | Propanamide analogue (Imp B): 20.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 30.000 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.00001666652778
+    },
+    {
+     "solutionName": "Recovery LOQ (spiked sample)",
+     "code": "R0",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 2.5 mL of LOQ Stock (impurities) into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "4-Aminophenol (Imp K): 0.300 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.150 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 0.300 \u00b5g/mL | Propanamide analogue (Imp B): 0.300 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 0.495 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.773350732117054
+    },
+    {
+     "solutionName": "Recovery 50% (spiked sample)",
+     "code": "R1",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 5.0 mL of Impurity Mix Stock into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "4-Aminophenol (Imp K): 0.500 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.250 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 0.750 \u00b5g/mL | Propanamide analogue (Imp B): 1.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 1.500 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.0645969503369181
+    },
+    {
+     "solutionName": "Recovery 100% (spiked sample)",
+     "code": "R2",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 10.0 mL of Impurity Mix Stock into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "4-Aminophenol (Imp K): 1.000 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.500 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 1.500 \u00b5g/mL | Propanamide analogue (Imp B): 2.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 3.000 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.032811696293182
+    },
+    {
+     "solutionName": "Recovery 150% (spiked sample)",
+     "code": "R3",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 15.0 mL of Impurity Mix Stock into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "4-Aminophenol (Imp K): 1.500 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.750 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 2.250 \u00b5g/mL | Propanamide analogue (Imp B): 3.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 4.500 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.2672644788122405
+    },
+    {
+     "solutionName": "Method Precision \u2014 Spiked Test (100%)",
+     "code": "MP",
+     "flaskMl": 100,
+     "steps": [
+      "Pipette 10.0 mL of Impurity Mix Stock into a 100 mL flask.",
+      "Dilute to volume with diluent and mix well."
+     ],
+     "resultingSummary": "4-Aminophenol (Imp K): 1.000 \u00b5g/mL | 4-Nitrophenol (Imp F): 0.500 \u00b5g/mL | 4-Hydroxyacetophenone (Imp E): 1.500 \u00b5g/mL | Propanamide analogue (Imp B): 2.000 \u00b5g/mL | 4-Acetamidophenyl acetate (Imp H): 3.000 \u00b5g/mL",
+     "expandedUncertaintyPct": 1.032811696293182
+    }
+   ],
+   "notes": [
+    "LOQ chain: LOQ Stock holds impurities at 40\u00d7 LOQ; LOQ and LOD solutions designed on target.",
+    "Linearity: single Linearity Stock holding all analytes at 10\u00d7 spec level. All 5 levels hit target simultaneously.",
+    "Recovery & Spikes: Spikes designed directly in the 100 mL primary flask from Impurity Mix Stock (10\u00d7 spec).",
+    "Impurity Mix Stock scaled to 200 mL to supply 150.0 mL across all replicates with zero shortfall.",
+    "Propanamide analogue (Imp B) Stock sized to 10.0 mg / 50 mL to supply 28.0 mL (max 25 mg per weighing).",
+    "4-Acetamidophenyl acetate (Imp H) Stock sized to 15.0 mg / 50 mL to supply 28.3 mL (max 25 mg per weighing).",
+    "Designed 16 validation solutions (Balanced approach).",
+    "Glassware used: Volumetric bulb pipettes + 0.1 mL graduated grid."
+   ],
+   "warnings": []
+  }
+ }
+}

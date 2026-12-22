@@ -1,0 +1,3618 @@
+[
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "10",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.33,
+     "limitPpb": 1330
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "400",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10050,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 3.75,
+     "limitPpb": 3750
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "1",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 2680,
+     "interimAi": 2680,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 2680,
+     "limitPpb": 2680000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.039900000000000005,
+     "limitPpb": 39.900000000000006
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "100",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 15,
+     "limitPpb": 15000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "1000",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 1.5,
+     "limitPpb": 1500
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 670,
+     "interimAi": 670,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.335,
+     "limitPpb": 335
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "400",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "abc",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 120.60000000000001,
+     "interimAi": 120.60000000000001,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 0.0067,
+     "interimAi": 0.0067,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 1.34e-05,
+     "limitPpb": 0.0134
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "1",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 239.4,
+     "interimAi": 239.4,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 239.4,
+     "limitPpb": 239400
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 239.4,
+     "interimAi": 239.4,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.4788,
+     "limitPpb": 478.8
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "150",
+   "mdd": "abc",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1995,
+     "interimAi": 1995,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 3,
+     "limitPpb": 3000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 247.9,
+     "interimAi": 247.9,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 2.479,
+     "limitPpb": 2479
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "-5",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 247.9,
+     "interimAi": 247.9,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "1000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 0.0067,
+     "interimAi": 0.0067,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 6.7e-06,
+     "limitPpb": 0.0067
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "1",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19950,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 1500,
+     "limitPpb": 1500000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "-5",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 0.013300000000000001,
+     "interimAi": 0.013300000000000001,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 3,
+     "limitPpb": 3000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "100",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 492.1,
+     "interimAi": 492.1,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 4.921,
+     "limitPpb": 4921
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 1.7755,
+     "limitPpb": 1775.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "abc",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 0.0067,
+     "interimAi": 0.0067,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "1000",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 1.33,
+     "limitPpb": 1330
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10050,
+     "interimAi": 10050,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 20.1,
+     "limitPpb": 20100
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "10",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 0.013300000000000001,
+     "interimAi": 0.013300000000000001,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.00133,
+     "limitPpb": 1.33
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10.05,
+     "interimAi": 10.05,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 1.0050000000000001,
+     "limitPpb": 1005.0000000000001
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "0",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 670,
+     "interimAi": 670,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "1",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 0.013300000000000001,
+     "interimAi": 0.013300000000000001,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.013300000000000001,
+     "limitPpb": 13.3
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 239.4,
+     "interimAi": 239.4,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.5985,
+     "limitPpb": 598.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "2000",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.665,
+     "limitPpb": 665
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1276.8000000000002,
+     "interimAi": 1276.8000000000002,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 2.5536000000000003,
+     "limitPpb": 2553.6000000000004
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 643.2,
+     "interimAi": 643.2,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10050,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "2000",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 66500,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 33.25,
+     "limitPpb": 33250
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "1000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.0067,
+     "limitPpb": 6.7
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "-5",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.067,
+     "limitPpb": 67
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 0.0067,
+     "interimAi": 0.0067,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.00067,
+     "limitPpb": 0.67
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 17.755000000000003,
+     "limitPpb": 17755.000000000004
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "1",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10050,
+     "interimAi": 10050,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 10050,
+     "limitPpb": 10050000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "-5",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "1000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10050,
+     "interimAi": 10050,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 10.05,
+     "limitPpb": 10050
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 247.9,
+     "interimAi": 247.9,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 2.479,
+     "limitPpb": 2479
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.026600000000000002,
+     "limitPpb": 26.6
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 670,
+     "interimAi": 670,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.335,
+     "limitPpb": 335
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 247.9,
+     "interimAi": 247.9,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.4958,
+     "limitPpb": 495.8
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "100",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.133,
+     "limitPpb": 133
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 352.45000000000005,
+     "interimAi": 352.45000000000005,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.8811250000000002,
+     "limitPpb": 881.1250000000001
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 17.755000000000003,
+     "limitPpb": 17755.000000000004
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 247.9,
+     "interimAi": 247.9,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 24.79,
+     "limitPpb": 24790
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.03325,
+     "limitPpb": 33.25
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "1",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 247.9,
+     "interimAi": 247.9,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 247.9,
+     "limitPpb": 247900
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "1",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 2680,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 1500,
+     "limitPpb": 1500000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "150",
+   "mdd": "100",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1995,
+     "interimAi": 1995,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 19.95,
+     "limitPpb": 19950
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "1",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 33500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 1500,
+     "limitPpb": 1500000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "32",
+   "mdd": "",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 214.4,
+     "interimAi": 214.4,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "150",
+   "mdd": "10",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1995,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 150,
+     "limitPpb": 150000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.67,
+     "limitPpb": 670
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10.05,
+     "interimAi": 10.05,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.1005,
+     "limitPpb": 100.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 670,
+     "interimAi": 670,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 6.7,
+     "limitPpb": 6700
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "-5",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "32",
+   "mdd": "0",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 214.4,
+     "interimAi": 214.4,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "2000",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 239.4,
+     "interimAi": 239.4,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.1197,
+     "limitPpb": 119.7
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 2680,
+     "interimAi": 2680,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.34,
+     "limitPpb": 1340
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "100",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19950,
+     "interimAi": 19950,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 199.5,
+     "limitPpb": 199500
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "-5",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 239.4,
+     "interimAi": 239.4,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "32",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 425.6,
+     "interimAi": 425.6,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "-5",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 33500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19950,
+     "interimAi": 19950,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 49.875,
+     "limitPpb": 49875
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10.05,
+     "interimAi": 10.05,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.0050000000000001,
+     "limitPpb": 1005.0000000000001
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "400",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 2.66,
+     "limitPpb": 2660
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 1.7755,
+     "limitPpb": 1775.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1276.8000000000002,
+     "interimAi": 1276.8000000000002,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 3.1920000000000006,
+     "limitPpb": 3192.0000000000005
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "1",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 66500,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 66500,
+     "limitPpb": 66500000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "150",
+   "mdd": "0",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 1005,
+     "interimAi": 1005,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 352.45000000000005,
+     "interimAi": 352.45000000000005,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.8811250000000002,
+     "limitPpb": 881.1250000000001
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "150",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1995,
+     "interimAi": 1995,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 0.0067,
+     "interimAi": 0.0067,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 1.34e-05,
+     "limitPpb": 0.0134
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "abc",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 352.45000000000005,
+     "interimAi": 352.45000000000005,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 33500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1330,
+     "interimAi": 1330,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 5320,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 10.64,
+     "limitPpb": 10640
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "2000",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 0.75,
+     "limitPpb": 750
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 5320,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "0",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19950,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10050,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 0.75,
+     "limitPpb": 750
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 3.75,
+     "limitPpb": 3750
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "-5",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 120.60000000000001,
+     "interimAi": 120.60000000000001,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "1000",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 66500,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 66.5,
+     "limitPpb": 66500
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": 3.75,
+     "limitPpb": 3750
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "abc",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "-5",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "2000",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "-5",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 352.45000000000005,
+     "interimAi": 352.45000000000005,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 2680,
+     "interimAi": 2680,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.34,
+     "limitPpb": 1340
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 643.2,
+     "interimAi": 643.2,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.3216,
+     "limitPpb": 321.6
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 670,
+     "interimAi": 670,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 6.7,
+     "limitPpb": 6700
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "0",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 643.2,
+     "interimAi": 643.2,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "100",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 492.1,
+     "interimAi": 492.1,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 4.921,
+     "limitPpb": 4921
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "150",
+   "mdd": "1",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1995,
+     "interimAi": 1995,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1995,
+     "limitPpb": 1995000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "32",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 214.4,
+     "interimAi": 214.4,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 21.44,
+     "limitPpb": 21440
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19950,
+     "interimAi": 19950,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 39.9,
+     "limitPpb": 39900
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "1000",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1276.8000000000002,
+     "interimAi": 1276.8000000000002,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 1.2768000000000002,
+     "limitPpb": 1276.8000000000002
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 17.755000000000003,
+     "limitPpb": 17755.000000000004
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 492.1,
+     "interimAi": 492.1,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.9842000000000001,
+     "limitPpb": 984.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": null
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "100",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.133,
+     "limitPpb": 133
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 352.45000000000005,
+     "interimAi": 352.45000000000005,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.7049000000000001,
+     "limitPpb": 704.9000000000001
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "abc",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 492.1,
+     "interimAi": 492.1,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 492.1,
+     "interimAi": 492.1,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.23025,
+     "limitPpb": 1230.25
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "0",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "400",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 120.60000000000001,
+     "interimAi": 120.60000000000001,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.30150000000000005,
+     "limitPpb": 301.50000000000006
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 120.60000000000001,
+     "interimAi": 120.60000000000001,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.24120000000000003,
+     "limitPpb": 241.20000000000002
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "-5",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 0.0067,
+     "interimAi": 0.0067,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "1",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19950,
+     "interimAi": 19950,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 19950,
+     "limitPpb": 19950000
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "abc",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1276.8000000000002,
+     "interimAi": 1276.8000000000002,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 1276.8000000000002,
+     "interimAi": 1276.8000000000002,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "1000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 643.2,
+     "interimAi": 643.2,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.6432,
+     "limitPpb": 643.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "400",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.443875,
+     "limitPpb": 443.875
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 2680,
+     "interimAi": 2680,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 26.8,
+     "limitPpb": 26800
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "100",
+   "mdd": "-5",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 670,
+     "interimAi": 670,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "-5",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 120.60000000000001,
+     "interimAi": 120.60000000000001,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "96",
+   "mdd": "500",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 643.2,
+     "interimAi": 643.2,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.2864,
+     "limitPpb": 1286.4
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "10",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.67,
+     "limitPpb": 670
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "32",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 214.4,
+     "interimAi": 214.4,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 2.144,
+     "limitPpb": 2144
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "abc",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 0.013300000000000001,
+     "interimAi": 0.013300000000000001,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "1000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 10050,
+     "interimAi": 10050,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 10.05,
+     "limitPpb": 10050
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1500",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19950,
+     "interimAi": 19950,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "500",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 352.45000000000005,
+     "interimAi": 352.45000000000005,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.7049000000000001,
+     "limitPpb": 704.9000000000001
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "abc",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "26.5",
+   "mdd": "100",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 177.55,
+     "interimAi": 177.55,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.7755,
+     "limitPpb": 1775.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 2680,
+     "interimAi": 2680,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 1.34,
+     "limitPpb": 1340
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "5000",
+   "mdd": "0",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 66500,
+     "interimAi": 1500,
+     "wasCapped": true,
+     "capNote": "Capped at 1.5 µg/day (1500 ng/day) — standard EMA rule",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "37",
+   "mdd": "2000",
+   "duration": "moreThan12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 247.9,
+     "interimAi": 247.9,
+     "wasCapped": false,
+     "capNote": "6.7× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.12395,
+     "limitPpb": 123.95
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "1000",
+   "duration": "moreThan12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 6.7,
+     "rawInterim": 6.7,
+     "interimAi": 6.7,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 0.0067,
+     "limitPpb": 6.7
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "18",
+   "mdd": "1",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 239.4,
+     "interimAi": 239.4,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 239.4,
+     "limitPpb": 239400
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1.5",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 19.950000000000003,
+     "interimAi": 19.950000000000003,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "1",
+   "mdd": "",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 13.3,
+     "interimAi": 13.3,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": null,
+     "limitPpb": null
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "0.001",
+   "mdd": "10",
+   "duration": "upTo12Months",
+   "exception": "none"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 0.013300000000000001,
+     "interimAi": 0.013300000000000001,
+     "wasCapped": false,
+     "capNote": "13.3× AI is below the 1.5 µg/day cap — no capping required",
+     "limitPpm": 0.00133,
+     "limitPpb": 1.33
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "nitrosamine_ltl",
+  "request": {
+   "ai": "400",
+   "mdd": "400",
+   "duration": "upTo12Months",
+   "exception": "negativeEat"
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "result": {
+     "multiplier": 13.3,
+     "rawInterim": 5320,
+     "interimAi": 5320,
+     "wasCapped": false,
+     "capNote": "Cap lifted — Negative GLP-compliant EAT result (EMA Q&A 10)",
+     "limitPpm": 13.3,
+     "limitPpb": 13300
+    }
+   }
+  }
+ }
+]

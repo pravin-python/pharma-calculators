@@ -1,0 +1,290 @@
+his.a=a},
+bLP:function bLP(a,b){this.a=a
+this.b=b},
+bLO:function bLO(a,b){this.a=a
+this.b=b},
+bLQ:function bLQ(a){this.a=a},
+bLN:function bLN(a){this.a=a},
+bLR:function bLR(){},
+a00:function a00(){},
+clN(b1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8=null,a9=t.dr,b0=A.a([new A.e8("","Protocol Approval (before execution)",A.a([A.clM(b1.CW)],a9))],t.LJ)
+for(s=b1.ax,r=s.length,q=t.s,p=b1.ch,o=t.E,n=b1.at,m=n.b,l=t.ex,k=l.i("F.E"),j=0;j<s.length;s.length===r||(0,A.i)(s),++j){i=s[j]
+h=A.a([],a9)
+g=A.a(i.d.split("[[DESIGN]]"),q)
+B.f.v(h,A.aJ3(B.f.ga8(g)))
+f=i.a
+if(f==="sec_5_execution_sop"&&b1.db!=null)for(e=b1.db.e,d=e.length,c=i.b,b=1,a=0;a<e.length;e.length===d||(0,A.i)(e),++a){a0=e[a]
+a1=a0.b
+a2=a1.toLowerCase()
+if(a2==="objective"||a2==="approval")continue
+a3=A.d8("^(\\d+)",!0,!1).nU(B.l.J(c))
+a4=a3==null?a8:a3.b[1]
+if(a4==null)a4=c
+a5=b+1
+h.push(new A.m2(a4+"."+b+"  "+a1))
+a1=a0.c
+B.f.v(h,new A.aD(a1,new A.aJ6(),A.R(a1).i("aD<1>")))
+b=a5}if(g.length>1)B.f.v(h,A.aJ3(B.f.aK(B.f.iQ(g,1),"\n")))
+switch(f){case"sec_2_atp":f=A.H(new A.aD(A.a([A.a(["Intended purpose",n.a],q),A.a(["Target analyte(s)",m],q),A.a(["Sample matrix",n.c],q),A.a(["Reportable unit",n.d],q),A.a(["Working range",n.e],q),A.a(["Maximum bias",n.f],q),A.a(["Maximum %RSD",n.r],q)],o),new A.aJ7(),l),k)
+h.push(new A.fe(B.bhd,f,B.bso,B.uQ,B.e6,a8,420))
+break
+case"sec_4_acceptance":if(b1.ay.length!==0){B.f.v(h,A.aJ3("### Acceptance criteria"))
+f=A.a([],o)
+for(e=b1.ay,d=e.length,a=0;a<e.length;e.length===d||(0,A.i)(e),++a){a6=e[a]
+f.push(A.a([a6.b,a6.c,a6.d,a6.e],q))}h.push(new A.fe(B.brt,f,B.bhL,B.uQ,B.e6,a8,640))}break
+case"sec_6_sequence":if(p.length!==0){f=A.a([],o)
+for(e=p.length,a=0;a<p.length;p.length===e||(0,A.i)(p),++a){a7=p[a]
+f.push(A.a([""+a7.a,a7.b,a7.c,""+a7.d,a7.e],q))}h.push(new A.fe(B.bk8,f,B.bi8,B.brY,B.bEK,a8,620))}break}b0.push(new A.e8(i.b,i.c,h))}b0.push(new A.e8("","Post-Execution Review & Authorization",A.a([A.clM(b1.cx)],a9)))
+a9=b1.b
+s=b1.y
+r=b1.e
+q=A.a([new A.ah("Protocol No.",b1.a),new A.ah("Version",b1.as),new A.ah("Product",r),new A.ah("Active substance",b1.f),new A.ah("Dosage form",b1.r),new A.ah("Strength",b1.w),new A.ah("Method ID",b1.x),new A.ah("Effective date",b1.z),new A.ah("Company",b1.c),new A.ah("Supersedes",b1.Q)],t.Wy)
+p=b1.db
+p=p==null?a8:p.f
+if(p==null)p=B.bp1
+return new A.Bt(a9,s.c+" \xb7 ICH Q2(R2)",r,q,b0,p)},
+clM(a){var s,r,q,p,o=A.a([],t.E)
+for(s=a.length,r=t.s,q=0;q<a.length;a.length===s||(0,A.i)(a),++q){p=a[q]
+o.push(A.a([p.a,p.b,p.d,"",p.e],r))}return new A.fe(B.bmC,o,B.bjd,B.uQ,B.e6,null,600)},
+aJ3(a){var s,r,q,p,o,n,m,l,k,j="[[DESIGN]]",i=A.a([],t.dr),h=t.s,g=A.a([],h),f=A.a([],h),e=new A.aJ5(g,i),d=new A.aJ4(f,i)
+for(h=a.split("\n"),s=h.length,r=0;r<s;++r){q=h[r]
+p=B.l.J(q)
+if(p.length===0||p==="[[DESIGN]]"){e.$0()
+d.$0()
+continue}o=A.d8("^#{1,6}\\s+(.*)$",!0,!1).nU(p)
+if(o!=null){e.$0()
+d.$0()
+n=o.b[1]
+n.toString
+n=A.dH(n,"**","")
+n=A.dH(n,"`","")
+i.push(new A.m2(B.l.J(A.dH(n,j,""))))
+continue}m=A.d8("^[-*\u2022]\\s+(.*)$",!0,!1).nU(p)
+if(m!=null){e.$0()
+n=q.length-B.l.ar8(q).length>=2?"\u2013 ":""
+l=m.b[1]
+l.toString
+l=A.dH(l,"**","")
+l=A.dH(l,"`","")
+f.push(n+B.l.J(A.dH(l,j,"")))
+continue}k=A.d8("^(\\d+)[.)]\\s+(.*)$",!0,!1).nU(p)
+if(k!=null){e.$0()
+d.$0()
+n=k.b
+l=n[1]
+n=n[2]
+n.toString
+n=A.dH(n,"**","")
+n=A.dH(n,"`","")
+i.push(new A.ho(A.t(l)+".  "+B.l.J(A.dH(n,j,""))))
+continue}d.$0()
+g.push(p)}e.$0()
+d.$0()
+return i},
+cAS(a){var s=A.dH(a,"**","")
+s=A.dH(s,"`","")
+return B.l.J(A.dH(s,"[[DESIGN]]",""))},
+aJ6:function aJ6(){},
+aJ7:function aJ7(){},
+aJ5:function aJ5(a,b){this.a=a
+this.b=b},
+aJ4:function aJ4(a,b){this.a=a
+this.b=b},
+cmd(a,b){var s=b.w.h(0,a)
+s=s==null?null:s.b
+if(s==null){s=b.x.h(0,a)
+s=s==null?null:s.b}return s==null?"":s},
+cBq(a,b){var s=b.gvG().h(0,a)
+s=s==null?null:s.b
+if(s==null)s=a
+return s==null?"Solvent":s},
+cme(a,b){var s,r,q,p,o,n,m,l,k,j,i=null,h="Make up with diluent \u2192 ",g=a.r,f=A.as(g,3),e=a.w,d=e?"vial":"flask",c=f+" mL "+d
+d=t.s
+s=A.a([],d)
+r=A.a([],t.G_)
+for(f=a.y,q=f.length,p=b.w,o=b.x,n=0;n<f.length;f.length===q||(0,A.i)(f),++n){m=f[n]
+l=m.a
+if(l!=null&&m.b!=null){k=m.b
+k.toString
+k=A.as(k,2)
+j=p.h(0,l)
+j=j==null?i:j.d
+if(j==null){j=o.h(0,l)
+j=j==null?i:j.c}if(j==null)j=l
+r.push(new A.HF(k+" mL",j,A.cmd(l,b)))}else{l=m.c
+if(l!=null){k=m.d
+k=A.as(k==null?0:k,1)
+j=b.gvG().h(0,l)
+j=j==null?i:j.b
+l=j==null?l:j
+s.push("Weigh "+k+" mg "+l+" into a "+c+".")}else{l=m.e
+if(l==="sample"){l=m.d
+s.push("Weigh "+A.as(l==null?0:l,1)+" mg sample into a "+c+".")}else if(l==="placebo"){l=m.d
+s.push("Weigh "+A.as(l==null?0:l,1)+" mg placebo into a "+c+".")}}}}g=A.a([e?h+A.as(g,3)+" mL in the headspace vial and seal.":h+A.as(g,3)+" mL and mix."],d)
+f=a.cy
+if((f==null?"":f).length!==0)g.push("Note: "+A.t(f))
+f=a.x
+if(f.length!==0)g.push("Note: "+f)
+if(a.gph()>1){f=a.gph()
+d=a.ax
+d=d>1?" ("+d+" vials each)":""
+g.push("Prepare "+f+" separate preparations"+d+".")}if(a.gph()<=1&&a.ax>1)g.push("Fill "+a.ax+" vials.")
+if(r.length===0)f=i
+else if(s.length===0)f="Take into one "+c+":"
+else f="Add to the same "+(e?"vial":"flask")+":
+
+=====MODEL/INIT=====
+),new A.ie(2,"SST-01","System Suitability Standard",6,"System Suitability Verification (%RSD, T, N)"),new A.ie(3,"STD-01","Working Reference Standard (Bracket 1)",2,"Standard Calibration"),new A.ie(4,"PLC-01","Excipient Placebo Preparation",1,"Specificity / Placebo Interference"),new A.ie(5,"LIN-01","Linearity Level 80%",1,l),new A.ie(6,"LIN-02","Linearity Level 100%",1,l),new A.ie(7,"LIN-03","Linearity Level 120%",1,l),new A.ie(8,"PREC-01","Method Precision Prep 1 (100%)",1,k),new A.ie(9,"PREC-02","Method Precision Prep 2 (100%)",1,k),new A.ie(10,"BRK-01","Bracketing Standard",1,"Detector Response Drift Check (<= 1.0%)")],t.RB)
+o=t.p3
+n=A.a([new A.jT("Author / Analytical Scientist","","","Analytical Method Development","",j),new A.jT("Reviewed By (QC Section Lead)","","",i,"",j),new A.jT("Approved By (QA Manager)","","",h,"",j)],o)
+r=A.cnt(q,"Paracetamol / Caffeine","AM-HPLC-VAL-001",new A.Md("Quantitative determination of Paracetamol and Caffeine in Finished Product tablets.","Paracetamol, Caffeine","Finished product tablet excipient blend.","% of label claim","80.0% to 120.0% of nominal concentration","+/- 1.5%","<= 1.5%"),B.jT,"Pharmaceutical Quality Operations","ANALYTICAL VALIDATION PROTOCOL PER ICH Q2(R2)","Oral Tablet",s,"Analytical Development & QC Laboratory",p,B.D1,A.a([new A.jT("Executed By (QC Analyst)","","",i,"",j),new A.jT("Reviewed By (QC Reviewer)","","",i,"",j),new A.jT("Authorized By (Head of Quality)","","",h,"",j)],o),n,"Paracetamol & Caffeine Tablets","VAL-PROT-2026-001",r,"500 mg / 65 mg","New","1.0")
+s=r}m.e=s
+r=s.b
+q=$.G()
+m.f=new A.e(new A.v(r,B.t,B.r),q)
+r=s.a
+m.r=new A.e(new A.v(r,B.t,B.r),q)
+r=s.e
+m.w=new A.e(new A.v(r,B.t,B.r),q)
+r=s.f
+m.x=new A.e(new A.v(r,B.t,B.r),q)
+r=s.w
+m.y=new A.e(new A.v(r,B.t,B.r),q)
+r=s.x
+m.z=new A.e(new A.v(r,B.t,B.r),q)
+r=s.c
+m.Q=new A.e(new A.v(r,B.t,B.r),q)
+r=s.as
+m.as=new A.e(new A.v(r,B.t,B.r),q)
+if(m.a.c==null)m.DL(s.y)},
+DL(a){return this.aTo(a)},
+aTo(a){var s=0,r=A.a_(t.y),q,p=2,o=[],n=this,m,l,k,j,i
+var $async$DL=A.a0(function(b,c){if(b===1){o.push(c)
+s=p}for(;;)switch(s){case 0:p=4
+k=n.e
+k===$&&A.b()
+s=7
+return A.Q(A.cbb(a,k.e),$async$DL)
+case 7:m=c
+if(n.c==null){q=!1
+s=1
+break}n.q(new A.bM6(n,m))
+q=!0
+s=1
+break
+p=2
+s=6
+break
+case 4:p=3
+i=o.pop()
+l=A.bi(i)
+k=n.c
+if(k==null){q=!1
+s=1
+break}k=k.af(t.I).f
+k.cd(A.fv(null,null,null,B.fd,null,B.ab,null,A.c(l instanceof A.lq?l.a:"The protocol template could not be loaded.",null,null,null,null,null,null,null),null,B.bV,null,null,null,null,null,null,null,null,null,null))
+q=!1
+s=1
+break
+s=6
+break
+case 3:s=2
+break
+case 6:case 1:return A.Y(q,r)
+case 2:return A.X(o.at(-1),r)}})
+return A.Z($async$DL,r)},
+k(){var s,r=this,q=r.d
+q===$&&A.b()
+q.k()
+q=r.f
+q===$&&A.b()
+s=q.m$=$.G()
+q.n$=0
+q=r.r
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.w
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.x
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.y
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.z
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.Q
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.as
+q===$&&A.b()
+q.m$=s
+q.n$=0
+q=r.at
+q.m$=s
+q.n$=0
+r.ayQ()},
+oE(){this.q(new A.bM9(this))},
+Lf(){var s=0,r=A.a_(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h
+var $async$Lf=A.a0(function(a,b){if(a===1){o.push(b)
+s=p}for(;;)switch(s){case 0:n.oE()
+p=4
+l=n.e
+l===$&&A.b()
+k=A.clN(l)
+j=B.l.J(l.a)
+if(j.length===0)j="Validation_Protocol"
+l=A.d8("[^A-Za-z0-9._-]+",!0,!1)
+s=7
+ret
+
+=====API=====
+(f,r)
+for(;;)switch(s){case 0:o=A.y(t.N,t.z)
+o.p(0,"design",b)
+o.v(0,c)
+o.p(0,"hasDesignDoc",!0)
+n=A
+s=3
+return A.Q(A.vR("/v1/protocol/"+a,o),$async$LM)
+case 3:p=n.cDO(f)
+p.db=d
+p.z=B.f.ga8(new A.fO(Date.now(),0,!1).a1U().split("T"))
+q=p
+s=1
+break
+case 1:return A.Y(q,r)}})
+return A.Z($async$LM,r)},
+cbb(a,b){var s=0,r=A.a_(t.Sq),q,p,o,n
+var $async$cbb=A.a0(function(c,d){if(c===1)return A.X(d,r)
+for(;;)switch(s){case 0:s=3
+return A.Q(A.vR("/v1/protocol/template",A.V(["type",a.b,"productName",b],t.N,t.z)),$async$cbb)
+case 3:o=d
+n=J.da(A.iS(o.h(0,"sections"),"sections"),new A.cbc(),t.Sg)
+n=A.H(n,n.$ti.i("av.E"))
+p=J.da(A.iS(o.h(0,"criteria"),"criteria"),new A.cbd(),t.jy)
+p=A.H(p,p.$ti.i("av.E"))
+q=new A.a8E(n,p)
+s=1
+break
+case 1:return A.Y(q,r)}})
+return A.Z($async$cbb,r)},
+cbc:function cbc(){},
+cbd:function cbd(){},
+cBp(a){var s,r,q,p,o,n,m="updatedApiStock",l=new A.aM3(),k=new A.aM2(),j=new A.aM4(),i=J.da(k.$1(a.h(0,"solutions")),new A.aLX(l),t.lS)
+i=A.H(i,i.$ti.i("av.E"))
+s=t.Xw.a(a.h(0,"updatedImpurityStocks"))
+if(s==null)s=B.XP
+r=t.N
+s=s.ej(0,new A.aLY(l),r,t.ZB)
+q=a.h(0,m)==null?null:A.ck9(l.$1(A.aac(a.h(0,m))))
+p=j.$1(a.h(0,"resolvedConcentrations"))
+j=j.$1(a.h(0,"uncertainties"

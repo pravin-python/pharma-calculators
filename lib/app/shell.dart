@@ -137,10 +137,8 @@ class Rail extends StatelessWidget {
           onSelected: (v) {
             if (v == 'about') showAboutLabQuants(context);
             if (v == 'privacy') Navigator.of(context).pushNamed('/privacy');
-            if (v == 'site') openWebsite();
           },
           itemBuilder: (_) => const [
-            PopupMenuItem(value: 'site', child: Text('Visit labquants.com')),
             PopupMenuItem(value: 'about', child: Text('About LabQuants')),
             PopupMenuItem(value: 'privacy', child: Text('Privacy Policy')),
           ],

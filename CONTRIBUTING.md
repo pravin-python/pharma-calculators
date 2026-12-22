@@ -35,7 +35,8 @@ Requires the Flutter stable channel (Dart 3.13 or newer).
 1. Write the engine in `lib/engines/<name>.dart` with a header comment (purpose, reference, verification).
 2. Add `test/engines/<name>_test.dart` and any fixture under `test_fixtures/`.
 3. Add the screen under `lib/calculators/<category>/` using the shared kit in `lib/ui/`.
-4. Register it in `lib/calculators/registry.dart` and `lib/calculators/screens.dart`.
+4. Add its entry to `lib/calculators/registry.dart` and map the slug to your screen in one of the
+   `lib/calculators/groups/g*.dart` files (one import line and one map line).
 
 ## Security and data
 Do not commit real company, patient or customer data, credentials or API keys. Fixtures must be

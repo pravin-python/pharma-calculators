@@ -1,9 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import 'settings.dart';
-
-Future<void> openWebsite() => launchUrl(Uri.parse('https://www.labquants.com'), mode: LaunchMode.externalApplication);
 
 const String kDisclaimer =
     'This application is intended for educational and informational purposes only. While every effort has been made to '
@@ -152,7 +149,7 @@ class PrivacyPage extends StatelessWidget {
         'LabQuants is not directed to children under 13 and does not knowingly collect information from them.'),
     (Icons.update, '8. Changes to This Privacy Policy',
         'This policy may be updated from time to time. The date at the top shows when it was last changed.'),
-    (Icons.mail_outline, '9. Contact Us', 'Questions: support@labquants.com · www.labquants.com'),
+    (Icons.mail_outline, '9. Contact Us', 'Questions: labquants@gmail.com'),
   ];
 
   @override

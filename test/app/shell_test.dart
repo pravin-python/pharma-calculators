@@ -54,13 +54,13 @@ void main() {
     expect(find.byTooltip('Switch to Light Mode'), findsOneWidget);
   });
 
-  testWidgets('open a calculator shows placeholder, recents persist, favourite toggles', (t) async {
+  testWidgets('open a calculator shows its screen, recents persist, favourite toggles', (t) async {
     final s = await _pump(t);
     await t.ensureVisible(find.byKey(const ValueKey('open-loss-on-drying')));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const ValueKey('open-loss-on-drying')));
     await t.pumpAndSettle();
-    expect(find.text('This calculator is being built.'), findsOneWidget);
+    expect(find.text('This calculator is being built.'), findsNothing); // every registry entry has a real screen
     expect(find.text('Loss on Drying'), findsWidgets);
     expect(s.recents.first, 'loss-on-drying');
     await t.tap(find.byTooltip('Add to favourites'));

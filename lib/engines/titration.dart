@@ -55,7 +55,7 @@ List<TitrationBatchResult> titrationAssay(double? actualM, double? theoM, List<T
           _isNum(s.wt) &&
           s.wt! > 0 &&
           _isNum(s.reading)) {
-        return (((actualM! / theoM!) * (s.reading! - blank)) / s.wt!) * batch.factor! * 100;
+        return (((actualM / theoM) * (s.reading! - blank)) / s.wt!) * batch.factor! * 100;
       }
       return null;
     }).toList();

@@ -18,7 +18,7 @@ Future<void> showAboutPharmaCalculators(BuildContext context) {
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
           Text('Pharma Calculators - Pharmaceutical Calculations Suite', style: TextStyle(fontWeight: FontWeight.w700)),
           SizedBox(height: 12),
-          Text('Contact Support: labquants@gmail.com'),
+          Text('Contact Support: pravin.prajapati0126@gmail.com'),
           SizedBox(height: 12),
           Text('Disclaimer:', style: TextStyle(fontWeight: FontWeight.w700)),
           SizedBox(height: 4),
@@ -149,7 +149,7 @@ class PrivacyPage extends StatelessWidget {
         'Pharma Calculators is not directed to children under 13 and does not knowingly collect information from them.'),
     (Icons.update, '8. Changes to This Privacy Policy',
         'This policy may be updated from time to time. The date at the top shows when it was last changed.'),
-    (Icons.mail_outline, '9. Contact Us', 'Questions: labquants@gmail.com'),
+    (Icons.mail_outline, '9. Contact Us', 'Questions: pravin.prajapati0126@gmail.com'),
   ];
 
   @override

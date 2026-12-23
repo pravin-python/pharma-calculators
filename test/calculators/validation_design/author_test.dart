@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_design/author/author_model.dart';
-import 'package:labquants/calculators/validation_design/author/author_text.dart';
-import 'package:labquants/calculators/validation_design/author/protocol_author_screen.dart';
-import 'package:labquants/engines/protocol/protocol_build.dart';
-import 'package:labquants/engines/protocol/protocol_design_examples.dart';
-import 'package:labquants/engines/protocol/protocol_text.dart';
-import 'package:labquants/ui/ui.dart';
+import 'package:pharma_calculators/calculators/validation_design/author/author_model.dart';
+import 'package:pharma_calculators/calculators/validation_design/author/author_text.dart';
+import 'package:pharma_calculators/calculators/validation_design/author/protocol_author_screen.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_build.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_design_examples.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_text.dart';
+import 'package:pharma_calculators/ui/ui.dart';
 
 Widget _app({Object? args}) => MaterialApp(
       onGenerateRoute: (_) => MaterialPageRoute<void>(settings: RouteSettings(name: '/c/protocol-author', arguments: args), builder: (_) => const Scaffold(body: ProtocolAuthorScreen())),

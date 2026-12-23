@@ -1,7 +1,7 @@
 // Unit checks of lib/engines/rs_shared.dart (exercised end-to-end by rs_validation_test,
 // filter_compat_test and swab_recovery_test against the captured corpora).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/rs_shared.dart';
+import 'package:pharma_calculators/engines/rs_shared.dart';
 
 void main() {
   test('mwFactor: blank is 1, non-positive is an error, strict needs both', () {

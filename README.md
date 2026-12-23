@@ -1,4 +1,4 @@
-# LabQuants
+# Pharma Calculators
 
 A Dart / Flutter suite of pharmaceutical laboratory calculators and analytical method
 validation helpers, for web and Windows.
@@ -46,20 +46,28 @@ tool/           scripts that generated data tables and captured reference data
 ### How it was verified
 
 The original server-side formulas were not available, so each engine was re-derived and compared
-with captured reference results (`test_fixtures/`). Typical agreement is 100% of cases (for example
-assay, dissolution, titration, ICH Q3C/Q3D, nitrosamine and chromatographic adjustments). `flutter test`
-repeats all checks, and a test enforces that every registered calculator has a real screen.
+with captured reference results (`test_fixtures/`). For the calculators the captured cases agree
+fully or to within the few exceptions listed in each engine's header comment (for example assay,
+dissolution, titration, f1/f2, related substances, residual solvents, ICH Q3A/B and Q3C/Q3D,
+LOD/LOQ, nitrosamine and chromatographic adjustments). Agreement is shown only for the inputs that
+were captured. `flutter test` repeats the checks, and a test enforces that every registered
+calculator has a real screen.
 
 ### Known gaps
 
-- **Design solvers.** The validation-protocol design solvers do not reproduce the original private glassware
-  optimiser. Against the reference, fully identical designs: assay 15 of 120, dissolution 12 of 121,
-  related substances 3 of 147.
-- **Rebuilt maths.** A few calculators had no captured reference, so their maths was written from the
-  guidelines and is checked only by hand-worked tests: Linearity and LOD/LOQ, Residual Solvents (OVI),
-  ICH Q3A/B limits and f1/f2. Confirm these against your own method before relying on them.
-- **Floating-point.** A few reference cases differ by floating-point noise or an upstream quirk; each
-  engine's header comment lists them.
+- **Design solvers are partial.** The validation-protocol design solvers do not reproduce the
+  original optimiser. Share of designs identical to the reference:
+
+  | Design | Identical | Measured on |
+  |---|---|---|
+  | Dissolution | 453 of 625 | captured cases also used for tuning |
+  | Assay | 71 of 200 | random requests not used for tuning |
+  | Related substances | 296 of 727 (none of 130 `conservative` cases) | captured cases also used for tuning |
+  | GC-HS residual solvents | 14 of 160 | random requests not used for tuning |
+
+  Where they differ, weights, flasks or dilutions can differ, and some plans miss their target
+  concentration. Check every design before preparing it.
+- **Floating-point.** A few reference cases differ by floating-point noise or an upstream quirk.
 - **Import.** PDF, Word and image reports are not read in the app; only CSV, TSV, TXT and XLSX.
 - **Look and feel.** The UI is a rebuild from screenshots and a captured spec, not the original source.
 

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/ich/ich_q3c_solvent_limits.dart';
-import 'package:labquants/engines/ich_q3c.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/ich/ich_q3c_solvent_limits.dart';
+import 'package:pharma_calculators/engines/ich_q3c.dart';
 
 import '../pump.dart';
 

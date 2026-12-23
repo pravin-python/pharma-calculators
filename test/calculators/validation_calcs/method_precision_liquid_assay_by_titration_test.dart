@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/method_precision_liquid_assay_by_back_titration.dart';
-import 'package:labquants/calculators/validation_calcs/method_precision_liquid_assay_by_titration.dart';
-import 'package:labquants/engines/liquid_titration.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/method_precision_liquid_assay_by_back_titration.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/method_precision_liquid_assay_by_titration.dart';
+import 'package:pharma_calculators/engines/liquid_titration.dart';
 
 import 'helpers.dart';
 

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_design/rs/rs_model.dart';
-import 'package:labquants/calculators/validation_design/rs/rs_pdf.dart';
-import 'package:labquants/calculators/validation_design/rs/rs_protocol_view.dart';
-import 'package:labquants/calculators/validation_design/rs/rs_screen.dart';
-import 'package:labquants/engines/design/rs_design_solver.dart';
-import 'package:labquants/engines/protocol/protocol_build.dart';
-import 'package:labquants/engines/protocol/protocol_design_examples.dart';
-import 'package:labquants/ui/ui.dart';
+import 'package:pharma_calculators/calculators/validation_design/rs/rs_model.dart';
+import 'package:pharma_calculators/calculators/validation_design/rs/rs_pdf.dart';
+import 'package:pharma_calculators/calculators/validation_design/rs/rs_protocol_view.dart';
+import 'package:pharma_calculators/calculators/validation_design/rs/rs_screen.dart';
+import 'package:pharma_calculators/engines/design/rs_design_solver.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_build.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_design_examples.dart';
+import 'package:pharma_calculators/ui/ui.dart';
 
 Future<void> _pump(WidgetTester t) async {
   t.view.physicalSize = const Size(1500, 1000);

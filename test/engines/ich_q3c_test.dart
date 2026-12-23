@@ -1,7 +1,7 @@
 // Parity test for lib/engines/ich_q3c.dart against the captured LabQuants corpus (test_fixtures/ich_q3c.json).
 // Expected (as the TypeScript port): 100 % of the cases.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/ich_q3c.dart';
+import 'package:pharma_calculators/engines/ich_q3c.dart';
 
 import 'group_b_support.dart';
 

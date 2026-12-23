@@ -66,7 +66,7 @@ class AppShell extends StatelessWidget {
             appBar: wide
                 ? null
                 : AppBar(
-                    title: Text(entry?.title ?? 'LabQuants'),
+                    title: Text(entry?.title ?? 'Pharma Calculators'),
                     actions: [
                       IconButton(icon: const Icon(Icons.search), tooltip: 'Search calculators', onPressed: () => showQuickSearch(context)),
                     ],
@@ -135,11 +135,11 @@ class Rail extends StatelessWidget {
           position: PopupMenuPosition.over,
           icon: Icon(Icons.more_horiz, color: cs.onSurface.withValues(alpha: 0.7)),
           onSelected: (v) {
-            if (v == 'about') showAboutLabQuants(context);
+            if (v == 'about') showAboutPharmaCalculators(context);
             if (v == 'privacy') Navigator.of(context).pushNamed('/privacy');
           },
           itemBuilder: (_) => const [
-            PopupMenuItem(value: 'about', child: Text('About LabQuants')),
+            PopupMenuItem(value: 'about', child: Text('About Pharma Calculators')),
             PopupMenuItem(value: 'privacy', child: Text('Privacy Policy')),
           ],
         ),
@@ -289,7 +289,7 @@ class _DrawerBody extends StatelessWidget {
     return Column(children: [
       ListTile(
         leading: const LogoTile(size: 36),
-        title: const Text('LabQuants', style: TextStyle(fontWeight: FontWeight.w700)),
+        title: const Text('Pharma Calculators', style: TextStyle(fontWeight: FontWeight.w700)),
         subtitle: const Text('Pharma Calculations Suite'),
       ),
       const Divider(height: 1),
@@ -302,7 +302,7 @@ class _DrawerBody extends StatelessWidget {
         onChanged: (_) => s.toggleDark(),
       ),
       ListTile(leading: const Icon(Icons.palette_outlined), title: const Text('Appearance'), onTap: () => showAppearanceDialog(context)),
-      ListTile(leading: const Icon(Icons.info_outline), title: const Text('About LabQuants'), onTap: () => showAboutLabQuants(context)),
+      ListTile(leading: const Icon(Icons.info_outline), title: const Text('About Pharma Calculators'), onTap: () => showAboutPharmaCalculators(context)),
     ]);
   }
 }

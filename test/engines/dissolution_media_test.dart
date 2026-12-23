@@ -1,7 +1,7 @@
 // Parity test for lib/engines/dissolution_media.dart against test_fixtures/dissolution_media_addition.json and
 // dissolution_media_change.json (151 captured LabQuants cases each). Expected (as the TypeScript port): 151/151 each.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/dissolution_media.dart';
+import 'package:pharma_calculators/engines/dissolution_media.dart';
 
 import 'group_b_support.dart';
 

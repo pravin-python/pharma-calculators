@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/physical/friability_and_hardness.dart';
-import 'package:labquants/engines/weighing.dart';
+import 'package:pharma_calculators/calculators/physical/friability_and_hardness.dart';
+import 'package:pharma_calculators/engines/weighing.dart';
 
 import '../pump.dart';
 

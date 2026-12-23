@@ -1,7 +1,7 @@
 // Parity of lib/engines/filter_compat.dart with captured live LabQuants responses
 // (filter_compat_assay / _dissolution / _rs, 151 records each). TS port: 151/151 each.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/filter_compat.dart';
+import 'package:pharma_calculators/engines/filter_compat.dart';
 
 import 'group_c_compare.dart';
 

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/ich/ich_q3a_b_impurity_limits.dart';
-import 'package:labquants/calculators/ich/q3ab_limits.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/ich/ich_q3a_b_impurity_limits.dart';
+import 'package:pharma_calculators/calculators/ich/q3ab_limits.dart';
 
 import '../pump.dart';
 

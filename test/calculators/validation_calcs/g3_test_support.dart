@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/ui/ui.dart';
+import 'package:pharma_calculators/ui/ui.dart';
 
 /// Pumps a calculator screen in a wide window.
 Future<void> pumpScreen(WidgetTester t, Widget screen) async {

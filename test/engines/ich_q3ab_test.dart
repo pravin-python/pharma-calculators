@@ -1,6 +1,6 @@
 // Parity of lib/engines/ich_q3ab.dart with the captured live LabQuants ich_q3ab corpus (166 records).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/ich_q3ab.dart';
+import 'package:pharma_calculators/engines/ich_q3ab.dart';
 
 import 'group_c_compare.dart';
 

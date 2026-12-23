@@ -1,7 +1,7 @@
 // Unit checks of lib/engines/assay_std.dart helpers (exercised end-to-end by the corpus tests
 // assay_validation_test / assay_hplc_test / linearity_assay_test).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/assay_std.dart';
+import 'package:pharma_calculators/engines/assay_std.dart';
 
 void main() {
   test('numOf follows JS Number() leniency', () {

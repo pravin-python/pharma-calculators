@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/filter_compatibility_related_substances.dart';
-import 'package:labquants/calculators/validation_calcs/shared_g2/examples.dart';
-import 'package:labquants/engines/filter_compat.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/filter_compatibility_related_substances.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/shared_g2/examples.dart';
+import 'package:pharma_calculators/engines/filter_compat.dart';
 
 import 'helpers.dart';
 

@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/common.dart';
-import 'package:labquants/calculators/assay_cu_rs/content_uniformity_usp_905.dart';
-import 'package:labquants/calculators/assay_cu_rs/uniformity_screen.dart';
-import 'package:labquants/calculators/assay_cu_rs/wire.dart';
-import 'package:labquants/engines/uniformity.dart';
-import 'package:labquants/ui/ui.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/common.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/content_uniformity_usp_905.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/uniformity_screen.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/wire.dart';
+import 'package:pharma_calculators/engines/uniformity.dart';
+import 'package:pharma_calculators/ui/ui.dart';
 
 import 'pump.dart';
 

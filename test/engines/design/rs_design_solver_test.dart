@@ -9,8 +9,8 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/design/js_compat.dart';
-import 'package:labquants/engines/design/rs_design_solver.dart';
+import 'package:pharma_calculators/engines/design/js_compat.dart';
+import 'package:pharma_calculators/engines/design/rs_design_solver.dart';
 
 import 'support.dart';
 

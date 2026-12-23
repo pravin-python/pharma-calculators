@@ -1,7 +1,7 @@
 // Parity of lib/engines/f1f2.dart with the captured live LabQuants f1f2 responses
 // (1195 records: random profiles in every mode / unit, RSD and >85 % exclusions, empty and odd inputs).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/f1f2.dart';
+import 'package:pharma_calculators/engines/f1f2.dart';
 
 import 'group_c_compare.dart';
 

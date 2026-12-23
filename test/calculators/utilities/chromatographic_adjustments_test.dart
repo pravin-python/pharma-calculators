@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/utilities/chromatographic_adjustments.dart';
-import 'package:labquants/engines/chrom_adjustments.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/utilities/chromatographic_adjustments.dart';
+import 'package:pharma_calculators/engines/chrom_adjustments.dart';
 
 import '../pump.dart';
 

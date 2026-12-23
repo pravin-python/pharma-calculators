@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/design/gchs_design_solver.dart';
+import 'package:pharma_calculators/engines/design/gchs_design_solver.dart';
 
 import 'support.dart';
 

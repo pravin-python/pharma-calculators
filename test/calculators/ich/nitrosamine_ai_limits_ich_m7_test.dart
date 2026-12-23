@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/ich/nitrosamine_ai_limits_ich_m7.dart';
-import 'package:labquants/engines/nitrosamine.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/ich/nitrosamine_ai_limits_ich_m7.dart';
+import 'package:pharma_calculators/engines/nitrosamine.dart';
 
 import '../pump.dart';
 

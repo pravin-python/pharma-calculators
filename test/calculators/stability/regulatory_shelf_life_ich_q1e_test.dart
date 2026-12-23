@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/stability/regulatory_shelf_life_ich_q1e.dart';
-import 'package:labquants/engines/shelf_life.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/stability/regulatory_shelf_life_ich_q1e.dart';
+import 'package:pharma_calculators/engines/shelf_life.dart';
 
 import '../pump.dart';
 

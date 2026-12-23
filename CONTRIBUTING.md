@@ -1,4 +1,4 @@
-# Contributing to LabQuants
+# Contributing to Pharma Calculators
 
 Thanks for helping. This project computes numbers people may rely on in a pharmaceutical
 laboratory, so correctness and traceability matter more than speed.

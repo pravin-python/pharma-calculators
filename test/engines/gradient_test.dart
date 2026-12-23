@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/gradient.dart';
+import 'package:pharma_calculators/engines/gradient.dart';
 
 import 'group_a_helpers.dart';
 

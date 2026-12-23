@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/assay_liquid_oral_hplc.dart';
-import 'package:labquants/engines/assay_hplc.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/assay_liquid_oral_hplc.dart';
+import 'package:pharma_calculators/engines/assay_hplc.dart';
 
 import 'pump.dart';
 

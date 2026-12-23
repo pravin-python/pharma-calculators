@@ -7,7 +7,7 @@
 // Parity is partial. The numbers below are measured counts of identical cases; if a change raises them,
 // raise the numbers here.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/design/assay_design_solver.dart';
+import 'package:pharma_calculators/engines/design/assay_design_solver.dart';
 
 import 'support.dart';
 

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/weighing.dart';
+import 'package:pharma_calculators/engines/weighing.dart';
 
 import 'group_a_helpers.dart';
 

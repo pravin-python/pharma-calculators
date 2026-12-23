@@ -173,7 +173,7 @@ ImportResult parseImportFile(String fileName, Uint8List bytes) {
       case 'pdf':
       case 'doc':
       case 'docx':
-        return const ImportResult(kind: 'unsupported', note: 'Text PDFs and Word files need the LabQuants server to be read. Use the Excel or CSV export of the report instead.');
+        return const ImportResult(kind: 'unsupported', note: 'Text PDFs and Word files need the original server to be read. Use the Excel or CSV export of the report instead.');
       case 'jpg':
       case 'jpeg':
       case 'png':

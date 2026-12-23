@@ -1,7 +1,7 @@
 // Parity test for lib/engines/dissolution_profile.dart against test_fixtures/dissolution_profile.json
 // (200 captured LabQuants cases). Expected (as the TypeScript port): 200/200.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/dissolution_profile.dart';
+import 'package:pharma_calculators/engines/dissolution_profile.dart';
 
 import 'group_b_support.dart';
 

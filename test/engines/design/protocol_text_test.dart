@@ -5,11 +5,11 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/protocol/protocol_build.dart';
-import 'package:labquants/engines/protocol/protocol_design.dart';
-import 'package:labquants/engines/protocol/protocol_design_examples.dart';
-import 'package:labquants/engines/protocol/protocol_template_data.dart';
-import 'package:labquants/engines/protocol/protocol_text.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_build.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_design.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_design_examples.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_template_data.dart';
+import 'package:pharma_calculators/engines/protocol/protocol_text.dart';
 
 import 'support.dart';
 

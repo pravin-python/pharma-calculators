@@ -8,15 +8,15 @@ const String kDisclaimer =
     'of this application. Users should verify all results with standard reference methods and official guidelines before '
     'use in critical environments.';
 
-/// "About LabQuants" dialog (title, support contact, disclaimer, Privacy Policy / Close).
-Future<void> showAboutLabQuants(BuildContext context) {
+/// "About Pharma Calculators" dialog (title, support contact, disclaimer, Privacy Policy / Close).
+Future<void> showAboutPharmaCalculators(BuildContext context) {
   return showDialog<void>(
     context: context,
     builder: (ctx) => AlertDialog(
-      title: const Text('About LabQuants'),
+      title: const Text('About Pharma Calculators'),
       content: const SingleChildScrollView(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-          Text('LabQuants - Pharmaceutical Calculations Suite', style: TextStyle(fontWeight: FontWeight.w700)),
+          Text('Pharma Calculators - Pharmaceutical Calculations Suite', style: TextStyle(fontWeight: FontWeight.w700)),
           SizedBox(height: 12),
           Text('Contact Support: labquants@gmail.com'),
           SizedBox(height: 12),
@@ -134,7 +134,7 @@ class PrivacyPage extends StatelessWidget {
 
   static const _sections = <(IconData, String, String)>[
     (Icons.info_outline, '1. Information Collection and Use',
-        'LabQuants does not collect, store or transmit personal information. There are no accounts, sign-ups or user profiles. Calculations run locally on your device.'),
+        'Pharma Calculators does not collect, store or transmit personal information. There are no accounts, sign-ups or user profiles. Calculations run locally on your device.'),
     (Icons.storage_outlined, '2. Local Storage and Data Persistence',
         'Preferences (theme, favourites, recently used calculators) are stored on your device only. Any PDF reports are generated locally on your device.'),
     (Icons.lock_open_outlined, '3. Permissions',
@@ -142,11 +142,11 @@ class PrivacyPage extends StatelessWidget {
     (Icons.auto_awesome_outlined, '4. Optional AI Scanner',
         'If you choose to scan a document with the optional AI Scanner, only that document is sent to the AI provider you configured, using your own key stored on your device. You control whether and when this happens.'),
     (Icons.extension_outlined, '5. Third-Party Services',
-        'LabQuants contains no analytics and no advertising. Fonts may be loaded from Google Fonts. The optional AI Scanner uses Google Gemini.'),
+        'Pharma Calculators contains no analytics and no advertising. Fonts may be loaded from Google Fonts. The optional AI Scanner uses Google Gemini.'),
     (Icons.shield_outlined, '6. Security',
         'Because data stays on your device, it is protected by your device security. Files you import are read and discarded.'),
     (Icons.child_care_outlined, "7. Children's Privacy",
-        'LabQuants is not directed to children under 13 and does not knowingly collect information from them.'),
+        'Pharma Calculators is not directed to children under 13 and does not knowingly collect information from them.'),
     (Icons.update, '8. Changes to This Privacy Policy',
         'This policy may be updated from time to time. The date at the top shows when it was last changed.'),
     (Icons.mail_outline, '9. Contact Us', 'Questions: labquants@gmail.com'),
@@ -172,7 +172,7 @@ class PrivacyPage extends StatelessWidget {
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(color: const Color(0xFFE6F4EA), borderRadius: BorderRadius.circular(12)),
               child: const Text(
-                'LabQuants does NOT collect any personal data. All calculations are processed locally on your device. '
+                'Pharma Calculators does NOT collect any personal data. All calculations are processed locally on your device. '
                 'Only documents you choose to scan with the optional AI Scanner are sent to Google.',
                 style: TextStyle(color: Color(0xFF1B5E20), fontWeight: FontWeight.w600),
               ),

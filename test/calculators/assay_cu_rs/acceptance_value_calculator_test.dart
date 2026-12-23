@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/acceptance_value_calculator.dart';
-import 'package:labquants/engines/uniformity.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/acceptance_value_calculator.dart';
+import 'package:pharma_calculators/engines/uniformity.dart';
 
 import 'pump.dart';
 

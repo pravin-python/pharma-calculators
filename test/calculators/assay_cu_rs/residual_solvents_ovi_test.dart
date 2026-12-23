@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/residual_solvents_ovi.dart';
-import 'package:labquants/engines/residual_solvents.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/residual_solvents_ovi.dart';
+import 'package:pharma_calculators/engines/residual_solvents.dart';
 
 import 'pump.dart';
 

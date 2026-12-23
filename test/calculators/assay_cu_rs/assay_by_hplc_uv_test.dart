@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/assay_by_hplc_uv.dart';
-import 'package:labquants/calculators/assay_cu_rs/assay_hplc_data.dart';
-import 'package:labquants/calculators/assay_cu_rs/wire.dart';
-import 'package:labquants/engines/assay_hplc.dart';
-import 'package:labquants/ui/ui.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/assay_by_hplc_uv.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/assay_hplc_data.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/wire.dart';
+import 'package:pharma_calculators/engines/assay_hplc.dart';
+import 'package:pharma_calculators/ui/ui.dart';
 
 import 'pump.dart';
 

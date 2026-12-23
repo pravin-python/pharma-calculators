@@ -5,7 +5,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/shelf_life.dart';
+import 'package:pharma_calculators/engines/shelf_life.dart';
 
 const double _tol = 1e-9;
 

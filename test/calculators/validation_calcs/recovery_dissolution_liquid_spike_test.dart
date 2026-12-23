@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/recovery_dissolution_liquid_spike.dart';
-import 'package:labquants/calculators/validation_calcs/shared_g2/examples.dart';
-import 'package:labquants/engines/assay_validation.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/recovery_dissolution_liquid_spike.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/shared_g2/examples.dart';
+import 'package:pharma_calculators/engines/assay_validation.dart';
 
 import 'helpers.dart';
 

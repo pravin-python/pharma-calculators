@@ -24,7 +24,7 @@ class DissolutionValidationDesignScreen extends StatefulWidget {
 }
 
 class _DissolutionValidationDesignScreenState extends State<DissolutionValidationDesignScreen> {
-  late final DissDesignModel m = DissDesignModel(store: widget.persist ? const FormStore('labquants.diss_design.v1') : null);
+  late final DissDesignModel m = DissDesignModel(store: widget.persist ? const FormStore('pharma_calculators.diss_design.v1') : null);
 
   @override
   void initState() {

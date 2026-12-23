@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/utilities/hplc_gradient_calculator.dart';
-import 'package:labquants/engines/gradient.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/utilities/hplc_gradient_calculator.dart';
+import 'package:pharma_calculators/engines/gradient.dart';
 
 import '../pump.dart';
 

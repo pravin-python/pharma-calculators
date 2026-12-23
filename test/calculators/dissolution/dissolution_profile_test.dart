@@ -1,9 +1,9 @@
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/dissolution/dissolution_profile.dart';
-import 'package:labquants/engines/dissolution_profile.dart';
-import 'package:labquants/engines/js_compat_b.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/dissolution/dissolution_profile.dart';
+import 'package:pharma_calculators/engines/dissolution_profile.dart';
+import 'package:pharma_calculators/engines/js_compat_b.dart';
 
 import '../pump.dart';
 

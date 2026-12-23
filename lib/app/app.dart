@@ -60,8 +60,8 @@ ThemeData buildTheme(AppSettings s) {
 }
 
 /// Root widget. Routes: '/' (home) and '/c/<slug>' (calculator); '/privacy' (policy page).
-class LabQuantsApp extends StatelessWidget {
-  const LabQuantsApp({super.key, required this.settings});
+class PharmaCalculatorsApp extends StatelessWidget {
+  const PharmaCalculatorsApp({super.key, required this.settings});
   final AppSettings settings;
 
   @override
@@ -71,7 +71,7 @@ class LabQuantsApp extends StatelessWidget {
       builder: (context, _) => AppScope(
         settings: settings,
         child: MaterialApp(
-          title: 'LabQuants - Pharmaceutical Calculations',
+          title: 'Pharma Calculators - Pharmaceutical Calculations',
           debugShowCheckedModeBanner: false,
           theme: buildTheme(settings),
           initialRoute: '/',

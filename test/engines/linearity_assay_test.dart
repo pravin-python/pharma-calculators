@@ -1,7 +1,7 @@
 // Parity of lib/engines/linearity_assay.dart with the captured live LabQuants responses
 // (linearity_assay_diss, 151 cases incl. 84 validation errors). TS port: 149/151 (2 float-noise / server quirk cases).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/linearity_assay.dart';
+import 'package:pharma_calculators/engines/linearity_assay.dart';
 
 import 'group_c_compare.dart';
 

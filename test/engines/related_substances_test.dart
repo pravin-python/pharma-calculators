@@ -1,7 +1,7 @@
 // Parity of lib/engines/related_substances.dart with the captured live LabQuants related_substances responses
 // (821 records, one more is a server-side 422 and carries no result).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/related_substances.dart';
+import 'package:pharma_calculators/engines/related_substances.dart';
 
 import 'group_c_compare.dart';
 

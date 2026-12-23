@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/multiple_standards_related_substances.dart';
-import 'package:labquants/engines/rs_validation.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/multiple_standards_related_substances.dart';
+import 'package:pharma_calculators/engines/rs_validation.dart';
 
 import 'pump.dart';
 

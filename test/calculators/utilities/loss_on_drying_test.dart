@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/utilities/loss_on_drying.dart';
-import 'package:labquants/engines/weighing.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/utilities/loss_on_drying.dart';
+import 'package:pharma_calculators/engines/weighing.dart';
 
 import '../pump.dart';
 

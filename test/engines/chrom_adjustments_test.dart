@@ -2,7 +2,7 @@
 // response pairs captured live from the LabQuants `pa_batch` endpoint (see tool/capture_chrom_adjustments.py),
 // 90 cases for each of the 26 server functions. Expected: every case matches.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/chrom_adjustments.dart';
+import 'package:pharma_calculators/engines/chrom_adjustments.dart';
 
 import 'group_b_support.dart';
 

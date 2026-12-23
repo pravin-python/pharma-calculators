@@ -89,7 +89,7 @@ class _HomePageState extends State<HomePage> {
               spacing: 16,
               children: [
                 Row(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.end, children: [
-                  const Text('LabQuants', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700)),
+                  const Text('Pharma Calculators', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700)),
                   Container(width: 1, height: 20, margin: const EdgeInsets.symmetric(horizontal: 10), color: cs.outlineVariant),
                   const Text('Calculators', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700)),
                   const SizedBox(width: 12),

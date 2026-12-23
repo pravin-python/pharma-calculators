@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/utilities/karl_fischer_water_content.dart';
-import 'package:labquants/engines/karl_fischer.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/utilities/karl_fischer_water_content.dart';
+import 'package:pharma_calculators/engines/karl_fischer.dart';
 
 import '../pump.dart';
 

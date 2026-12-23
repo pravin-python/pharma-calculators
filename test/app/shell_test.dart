@@ -3,10 +3,10 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/app/app.dart';
-import 'package:labquants/app/settings.dart';
-import 'package:labquants/calculators/registry.dart';
-import 'package:labquants/ui/ui.dart';
+import 'package:pharma_calculators/app/app.dart';
+import 'package:pharma_calculators/app/settings.dart';
+import 'package:pharma_calculators/calculators/registry.dart';
+import 'package:pharma_calculators/ui/ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<AppSettings> _pump(WidgetTester t) async {
@@ -15,7 +15,7 @@ Future<AppSettings> _pump(WidgetTester t) async {
   t.view.physicalSize = const Size(1600, 1000);
   t.view.devicePixelRatio = 1;
   addTearDown(t.view.reset);
-  await t.pumpWidget(LabQuantsApp(settings: s));
+  await t.pumpWidget(PharmaCalculatorsApp(settings: s));
   await t.pumpAndSettle();
   return s;
 }

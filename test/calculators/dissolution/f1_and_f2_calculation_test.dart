@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/dissolution/f1_and_f2_calculation.dart';
-import 'package:labquants/calculators/dissolution/f1f2_calc.dart';
-import 'package:labquants/calculators/dissolution/f1f2_sample_data.dart';
-import 'package:labquants/engines/f1f2.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/dissolution/f1_and_f2_calculation.dart';
+import 'package:pharma_calculators/calculators/dissolution/f1f2_calc.dart';
+import 'package:pharma_calculators/calculators/dissolution/f1f2_sample_data.dart';
+import 'package:pharma_calculators/engines/f1f2.dart';
 
 import '../pump.dart';
 

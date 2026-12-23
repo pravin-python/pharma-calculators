@@ -1,7 +1,7 @@
 // Parity of lib/engines/swab_recovery.dart with the captured live LabQuants responses
 // (swab_recovery, 151 records: 31 ok + 120 validation errors). TS port: 151/151.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/swab_recovery.dart';
+import 'package:pharma_calculators/engines/swab_recovery.dart';
 
 import 'group_c_compare.dart';
 

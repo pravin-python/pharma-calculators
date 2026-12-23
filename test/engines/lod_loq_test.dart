@@ -1,6 +1,6 @@
 // Parity of lib/engines/lod_loq.dart with the captured live LabQuants lod_loq corpus (151 records).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/lod_loq.dart';
+import 'package:pharma_calculators/engines/lod_loq.dart';
 
 import 'group_c_compare.dart';
 

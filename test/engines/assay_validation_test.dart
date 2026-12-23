@@ -2,7 +2,7 @@
 // LabQuants responses: method precision, recovery (MP / solid), dissolution recovery
 // (solid / liquid). TS port result: 0 mismatches on all 151 cases of each corpus.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/assay_validation.dart';
+import 'package:pharma_calculators/engines/assay_validation.dart';
 
 import 'group_c_compare.dart';
 

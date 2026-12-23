@@ -1,7 +1,7 @@
 // Parity of lib/engines/assay_hplc.dart with captured live LabQuants responses
 // (assay_hplc: 219 usable of 220; liquid_assay_hplc: 151). TS port: 0 mismatches.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/assay_hplc.dart';
+import 'package:pharma_calculators/engines/assay_hplc.dart';
 
 import 'group_c_compare.dart';
 

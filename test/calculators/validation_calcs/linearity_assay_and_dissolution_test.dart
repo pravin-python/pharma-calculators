@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/linearity_assay_and_dissolution.dart';
-import 'package:labquants/engines/linearity_assay.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/linearity_assay_and_dissolution.dart';
+import 'package:pharma_calculators/engines/linearity_assay.dart';
 
 import 'pump_screen.dart';
 

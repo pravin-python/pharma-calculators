@@ -24,7 +24,7 @@ class AssayValidationDesignScreen extends StatefulWidget {
 }
 
 class _AssayValidationDesignScreenState extends State<AssayValidationDesignScreen> {
-  late final AssayDesignModel m = AssayDesignModel(store: widget.persist ? const FormStore('labquants.assay_design.v1') : null);
+  late final AssayDesignModel m = AssayDesignModel(store: widget.persist ? const FormStore('pharma_calculators.assay_design.v1') : null);
 
   @override
   void initState() {

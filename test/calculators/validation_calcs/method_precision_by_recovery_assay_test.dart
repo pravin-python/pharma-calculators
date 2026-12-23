@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/method_precision_by_recovery_assay.dart';
-import 'package:labquants/engines/assay_validation.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/method_precision_by_recovery_assay.dart';
+import 'package:pharma_calculators/engines/assay_validation.dart';
 
 import 'pump_screen.dart';
 

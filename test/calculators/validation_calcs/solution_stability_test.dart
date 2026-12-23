@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/solution_stability.dart';
-import 'package:labquants/engines/stability.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/solution_stability.dart';
+import 'package:pharma_calculators/engines/stability.dart';
 
 import 'pump_screen.dart';
 

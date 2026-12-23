@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/assay_by_titration_solid.dart';
-import 'package:labquants/engines/titration.dart';
+import 'package:pharma_calculators/calculators/assay_cu_rs/assay_by_titration_solid.dart';
+import 'package:pharma_calculators/engines/titration.dart';
 
 import 'pump.dart';
 

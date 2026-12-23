@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/ich/ich_q3d_elemental_impurities.dart';
-import 'package:labquants/engines/ich_q3d.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/ich/ich_q3d_elemental_impurities.dart';
+import 'package:pharma_calculators/engines/ich_q3d.dart';
 
 import '../pump.dart';
 

@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.labquants" "\0"
-            VALUE "FileDescription", "labquants" "\0"
+            VALUE "CompanyName", "com.pharmacalculators" "\0"
+            VALUE "FileDescription", "Pharma Calculators" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "labquants" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 com.labquants. All rights reserved." "\0"
-            VALUE "OriginalFilename", "labquants.exe" "\0"
-            VALUE "ProductName", "labquants" "\0"
+            VALUE "InternalName", "pharma_calculators" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.pharmacalculators. All rights reserved." "\0"
+            VALUE "OriginalFilename", "pharma_calculators.exe" "\0"
+            VALUE "ProductName", "Pharma Calculators" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

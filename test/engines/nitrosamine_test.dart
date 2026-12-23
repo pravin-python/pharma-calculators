@@ -1,7 +1,7 @@
 // Parity test for lib/engines/nitrosamine.dart against the captured LabQuants corpora
 // (nitrosamine_single / _ltl / _multi / _search in test_fixtures/). Expected: all four 100 % (as the TypeScript port).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/nitrosamine.dart';
+import 'package:pharma_calculators/engines/nitrosamine.dart';
 
 import 'group_b_support.dart';
 

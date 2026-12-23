@@ -1,7 +1,7 @@
 // Parity of lib/engines/residual_solvents.dart with captured live LabQuants `residual_solvents` responses
 // (193 records: random solvent / prep / batch counts, zero, blank, negative and missing-input edge cases).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/residual_solvents.dart';
+import 'package:pharma_calculators/engines/residual_solvents.dart';
 
 import 'group_c_compare.dart';
 

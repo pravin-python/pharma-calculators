@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/recovery_assay_solid_spike.dart';
-import 'package:labquants/engines/assay_validation.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/recovery_assay_solid_spike.dart';
+import 'package:pharma_calculators/engines/assay_validation.dart';
 
 import 'pump_screen.dart';
 

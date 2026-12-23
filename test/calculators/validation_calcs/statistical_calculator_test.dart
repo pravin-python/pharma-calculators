@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/validation_calcs/shared_g1/format.dart';
-import 'package:labquants/calculators/validation_calcs/statistical_calculator.dart';
-import 'package:labquants/engines/statistics.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/shared_g1/format.dart';
+import 'package:pharma_calculators/calculators/validation_calcs/statistical_calculator.dart';
+import 'package:pharma_calculators/engines/statistics.dart';
 
 import 'pump_screen.dart';
 

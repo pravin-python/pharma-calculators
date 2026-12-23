@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/registry.dart';
-import 'package:labquants/calculators/screens.dart';
+import 'package:pharma_calculators/calculators/registry.dart';
+import 'package:pharma_calculators/calculators/screens.dart';
 
 void main() {
   test('every registry entry has a real screen and every screen has a registry entry', () {

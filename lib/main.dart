@@ -6,5 +6,5 @@ import 'app/settings.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final settings = await AppSettings.load();
-  runApp(LabQuantsApp(settings: settings));
+  runApp(PharmaCalculatorsApp(settings: settings));
 }

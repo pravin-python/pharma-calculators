@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/stability/arrhenius_shelf_life_predictor_asap.dart';
-import 'package:labquants/engines/shelf_life.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/stability/arrhenius_shelf_life_predictor_asap.dart';
+import 'package:pharma_calculators/engines/shelf_life.dart';
 
 import '../pump.dart';
 

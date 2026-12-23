@@ -2,7 +2,7 @@
 // responses (151 records per endpoint, validation errors included).
 // TS port: 151/151 everywhere except rs_linearity_rrf 149/151 (float noise ~1e-12 on residuals).
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/engines/rs_validation.dart';
+import 'package:pharma_calculators/engines/rs_validation.dart';
 
 import 'group_c_compare.dart';
 

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/utilities/solution_preparation.dart';
-import 'package:labquants/engines/solutions.dart';
+import 'package:pharma_calculators/calculators/utilities/solution_preparation.dart';
+import 'package:pharma_calculators/engines/solutions.dart';
 
 import '../pump.dart';
 

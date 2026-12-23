@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/common/format.dart';
-import 'package:labquants/calculators/dissolution/media_addition_dissolution.dart';
-import 'package:labquants/calculators/dissolution/media_model.dart';
-import 'package:labquants/engines/dissolution_media.dart';
+import 'package:pharma_calculators/calculators/common/format.dart';
+import 'package:pharma_calculators/calculators/dissolution/media_addition_dissolution.dart';
+import 'package:pharma_calculators/calculators/dissolution/media_model.dart';
+import 'package:pharma_calculators/engines/dissolution_media.dart';
 
 import '../pump.dart';
 

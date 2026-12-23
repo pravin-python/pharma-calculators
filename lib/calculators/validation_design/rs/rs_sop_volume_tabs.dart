@@ -19,7 +19,7 @@ class RsSopTab extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Section(
         title: 'Ready for chromatogram quantification?',
-        subtitle: 'Transfer these ${m.imps.length} impurities and limits directly to the Related Substances calculator.',
+        subtitle: 'Open the Related Substances calculator to quantify the ${m.imps.length} impurities against their limits (enter them there).',
         trailing: FilledButton(key: const ValueKey('open-rs-calc'), onPressed: onSend, child: const Text('Open RS calculator')),
         child: const SizedBox.shrink(),
       ),

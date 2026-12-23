@@ -1,0 +1,3624 @@
+[
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0011200000000000001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0012544000000000001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0014049280000000004
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0015735193600000005
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0017623416832000009
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.001973822685184001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0022106814074060815
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0024759631762948115
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0027730787574501894
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.003105848208344212
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.003478549993345518
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0038959759925469807
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.004363493111652619
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.004887112285050933
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.005473565759257046
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.006130393650367892
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.006866040888412039
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.007689965795021485
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.008612761690424063
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.009646293093274952
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.010803848264467949
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.012100310056204103
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.013552347262948596
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.01517862893450243
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.01700006440664272
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.019040072135439852
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.021324880791692636
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.023883866486695757
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.02674993046509925
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.02995992212091116
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.033555112775420504
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.03758172630847096
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.04209153346548749
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.04714251748134599
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.05279961957910752
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.059135573928600416
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.06623184280003247
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.07417966393603638
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.08308122360836075
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.09305097044136404
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.10421708689432775
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.11672313732164709
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.13072991380024476
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.14641750345627416
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.16398760387102704
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.1836661163355503
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.20570605029581637
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.23039077633131436
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.2580376694910721
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.28900218983000076
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.3236824526096009
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.3625243469227531
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.4060272685534835
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.4547505407799015
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.5093206056734898
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.9816999242330577,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.5704390783543085
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.8765177894938017,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.6388917677568257
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.7826051691908942,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.7155587798876447
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.6987546153490126,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.8014258334741623
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.6238880494187612,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.8975969334910618
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5570429012667509,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.0053085655099894
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.1259455933711882
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.261059064575731
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.4123861523248187
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.581872490603797
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.7716971894762528
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.9843008522134036
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2.222416954479012
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2.4891069890164936
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2.787799827698473
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 3.1223358070222904
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 3.4970161038649654
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 3.9166580363287617
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 4.386657000688214
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.4559280563048863,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 4.9130558407708
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.4070786217007914,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 5.502622541663296
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.3634630550899923,
+     "qualification": 0.9086576377249809
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 6.162937246662892
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.3245205849017788,
+     "qualification": 0.8113014622544471
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 6.902489716262441
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.28975052223373104,
+     "qualification": 0.7243763055843275
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 7.730788482213933
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2587058234229741,
+     "qualification": 0.6467645585574354
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 8.658483100079605
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2309873423419412,
+     "qualification": 0.577468355854853
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 9.69750107208916
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.20623869851959029,
+     "qualification": 0.5155967462989758
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 10.861201200739862
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 12.164545344828644
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 13.624290786208084
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 15.259205680553054
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 17.090310362219423
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 19.141147605685752
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 21.43808531836805
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 24.010655556572218
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 26.891934223360884
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 30.11896633016419
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 33.7332422897839
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 37.781231364557975
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 42.314979128304934
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.47264586706653466
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 47.39277662370153
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.422005238452263
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 53.07990981854572
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.37679039147523474
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 59.44949899677121
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.33641999238860243
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 66.58343887638377
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.3003749932041093
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 74.57345154154982
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2681919582179548
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 83.5222657265358
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2394571055517453
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 93.54493761372011
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.21380098709977255
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 104.77033012736653
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 117.34276974265053
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 131.4239021117686
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 147.19477036518086
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 164.85814280900257
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 184.64111994608288
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 206.79805433961286
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 231.61382086036642
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 259.40747936361043
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 290.5363768872437
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 325.400742113713
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 364.44883116735855
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 408.18269090744167
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 457.1646138163347
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 512.0243674742949
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 573.4672915712104
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 642.2833665597557
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 719.3573705469264
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.13901296364555235
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 805.6802550125576
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.12411871754067173
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 902.3618856140647
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.11082028351845688
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1010.6453118877525
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.09894668171290791,
+     "qualification": 0.09894668171290791
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.19789336342581582,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1131.9227493142828
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.08834525152938207,
+     "qualification": 0.08834525152938207
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.17669050305876413,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1267.753479231997
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.07887968886551969,
+     "qualification": 0.07887968886551969
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.15775937773103937,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1419.8838967398367
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.07042829362992829,
+     "qualification": 0.07042829362992829
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.14085658725985659,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1590.2699643486173
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.06288240502672168,
+     "qualification": 0.06288240502672168
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.12576481005344337,
+     "qualification": 0.18864721508016505
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1781.1023600704514
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.056145004488144364,
+     "qualification": 0.056145004488144364
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.11229000897628873,
+     "qualification": 0.16843501346443307
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1994.834643278906
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.05012946829298602,
+     "qualification": 0.05012946829298602
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.10025893658597204,
+     "qualification": 0.15038840487895808
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2234.2148004723745
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.03,
+     "identification": 0.05,
+     "qualification": 0.05
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5005005005005005,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1.000001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.999999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.5000005000005,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 9.99
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.20020020020020018,
+     "qualification": 0.5005005005005005
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 10
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 10.009999999999998
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 10.000001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.5
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 9.999999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.200000020000002,
+     "qualification": 0.500000050000005
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 99.9
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.20020020020020018
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 100
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 100.1
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 100.000001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 99.999999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.20000000200000004
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 999.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.10010010010010009
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1000
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.1
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1000.9999999999999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.09990009990009992,
+     "qualification": 0.09990009990009992
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.19980019980019983,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1000.000001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.0999999999,
+     "qualification": 0.0999999999
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.1999999998,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 999.999999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.1000000001
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1998.0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.050050050050050046,
+     "qualification": 0.050050050050050046
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.10010010010010009,
+     "qualification": 0.15015015015015015
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2000
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.05,
+     "qualification": 0.05
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2001.9999999999998
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.03,
+     "identification": 0.05,
+     "qualification": 0.05
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2000.000001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.03,
+     "identification": 0.05,
+     "qualification": 0.05
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1999.999999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.050000000025,
+     "qualification": 0.050000000025
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.10000000005,
+     "qualification": 0.150000000075
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.4,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 50
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.4
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 500
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 0.2,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1500
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.06666666666666667,
+     "qualification": 0.06666666666666667
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.13333333333333333,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.0999000999000999,
+     "qualification": 0.0999000999000999
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.1998001998001998,
+     "qualification": 0.2
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 1999
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.05002501250625312,
+     "qualification": 0.05002501250625312
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.10005002501250625,
+     "qualification": 0.1500750375187594
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 2000.5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.03,
+     "identification": 0.05,
+     "qualification": 0.05
+    },
+    "product": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0.0001
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": true,
+    "substance": {
+     "reporting": 0.05,
+     "identification": 0.1,
+     "qualification": 0.15
+    },
+    "product": {
+     "reporting": 0.1,
+     "identification": 1,
+     "qualification": 1
+    }
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": -5
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": 0
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ },
+ {
+  "endpoint": "ich_q3ab",
+  "request": {
+   "dose": null
+  },
+  "response": {
+   "ok": true,
+   "result": {
+    "ok": false
+   }
+  }
+ }
+]

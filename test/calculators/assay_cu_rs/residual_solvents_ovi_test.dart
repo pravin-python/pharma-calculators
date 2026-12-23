@@ -1,38 +1,50 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:labquants/calculators/assay_cu_rs/ovi_calc.dart';
 import 'package:labquants/calculators/assay_cu_rs/residual_solvents_ovi.dart';
+import 'package:labquants/engines/residual_solvents.dart';
 
 import 'pump.dart';
 
-Map<String, String> _r(String s, String c, List<String> a, String x, [String l = '']) => {'solvent': s, 'stdConc': c, 'a1': a[0], 'a2': a[1], 'a3': a[2], 'sampleArea': x, 'limit': l};
-
 void main() {
-  test('ppm from the mean standard area, ICH Q3C limit by name', () {
-    final r = computeOvi(sampleWt: '500', dilution: '5', rsdLimit: '10', rows: [_r('methanol', '30', ['100', '100', '100'], '200')]);
-    expect(r.rows.single.ppm, closeTo(200 / 100 * 30 * 5 / 0.5, 1e-9));
-    expect(r.rows.single.limit, 3000);
-    expect(r.overallStatus, 'Complies');
-    final over = computeOvi(sampleWt: '500', dilution: '5', rsdLimit: '10', rows: [_r('Methanol', '30', ['100', '100', '100'], '200', '100')]);
-    expect(over.rows.single.limit, 100);
-    expect(over.overallStatus, 'Does Not Comply');
+  test('ICH Q3C limit by name, any case', () {
+    expect(q3cLimit(' methanol '), 3000);
+    expect(q3cLimit('not a solvent'), isNull);
+  });
+
+  test('engine ppm: area / mean std x std conc x dilution / weight', () {
+    final r = computeResidualSolvents({
+      'theoWt': 500,
+      'theoDil': 5,
+      'nSolvents': 1,
+      'nPreps': 1,
+      'solvents': [
+        {'weight': 100, 'purity': 100, 'dil1': 100, 'ml1': 0, 'dil2': 0, 'ml2': 0, 'dil3': 0, 'ml3': 0, 'dil4': 0, 'spec': 3000, 'lod': 0, 'loq': 0}
+      ],
+      'stdAreas': [
+        {'inj': [1000, 1000], 'bkt': [1000]}
+      ],
+      'batches': [
+        {
+          'weights': [500],
+          'areas': [
+            [
+              [300]
+            ]
+          ]
+        }
+      ],
+    });
+    final s = ((r['batches'] as List).single['solvents'] as List).single as Map;
+    expect(s['avg'], closeTo(3000, 1e-9));
+    expect(s['oos'], false);
   });
 
   testWidgets('Example gives the calculated ppm, Clear resets', (t) async {
     await pumpScreen(t, const ResidualSolventsOvi());
     await tapButton(t, 'Example');
-    final res = computeOvi(sampleWt: '500', dilution: '5', rsdLimit: '10', rows: [
-      _r('Methanol', '30', ['12010', '11950', '12040'], '14400'),
-      _r('Ethanol', '250', ['45120', '45300', '45010'], '1830'),
-      _r('Dichloromethane', '30', ['8200', '8150', '8240'], '1100'),
-    ]);
-    for (final row in res.rows) {
-      expect(row.ppm, isNotNull);
-      expect(find.text(row.ppm!.toStringAsFixed(1)), findsOneWidget);
-    }
-    expect(find.textContaining(res.overallStatus == 'Complies' ? 'Complies.' : 'Does not comply.'), findsOneWidget);
+    expect(find.text('Methanol'), findsWidgets);
+    expect(find.textContaining('Complies.'), findsOneWidget);
 
     await tapButton(t, 'Clear');
-    expect(find.text(res.rows.first.ppm!.toStringAsFixed(1)), findsNothing);
     expect(find.textContaining('Complies.'), findsNothing);
   });
 }

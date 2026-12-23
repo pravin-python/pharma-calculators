@@ -1,12 +1,12 @@
-// Purpose : Related-substances (organic impurities) validation design solver - Dart port of the TypeScript
-//           rsDesignSolver.ts (LabQuants /v1/rs/design reconstruction): solution list, glassware volumes,
-//           impurity stocks, concentrations, uncertainties, material requirements, bench instructions, notes/warnings.
-// Corpus  : test_fixtures/rs_design_cases.json.gz (147 cases: 'main' + 'v2'; request / live API result / TS output).
-// Result  : see test/engines/design/rs_design_solver_test.dart - Dart output == TS output for 147/147 cases and the
-//           corpus metrics against the live API results equal those of the TS solver
-//           (n=147: list 81, fv 8, comps 3, stocks 46, unc 3, conc 3, names 63, mat 3, bench 2, warn 21, all 3).
+// Purpose : Related-substances (organic impurities) validation design solver - LabQuants /v1/rs/design
+//           reconstructed from captured server responses: solution list, glassware volumes, impurity stocks,
+//           concentrations, uncertainties, material requirements, bench instructions, notes/warnings.
+// Status  : partial. The server optimiser is not available, so its rules are inferred. Whole responses match for
+//           299 of 1001 captured cases (mostly the default glassware set); see
+//           test/engines/design/rs_design_solver_test.dart. Not reproduced: intermediate dilutions (INT-n),
+//           multiple LOD solutions, spiking the linearity stock from the standard solution, off-default glassware.
 //
-// Pure Dart, no Flutter imports, no packages. Behaviour (numerics, rounding, text) mirrors the TS reference exactly.
+// Pure Dart, no Flutter imports, no packages.
 
 import 'dart:math' as math;
 
@@ -484,25 +484,21 @@ double _flaskTol(double f) {
 }
 
 final Map<double, double> _pipTolMap = {
-  0.5: 0.006, 1: 0.008, 2: 0.01, 3: 0.015, 4: 0.015, 5: 0.015, 6: 0.02, 7: 0.02, 8: 0.02, 9: 0.02,
+  0.5: 0.006, 1: 0.008, 2: 0.01, 3: 0.01, 4: 0.015, 5: 0.015, 6: 0.02, 7: 0.02, 8: 0.02, 9: 0.02,
   10: 0.02, 15: 0.03, 20: 0.03, 25: 0.03, 50: 0.05,
 };
+// graduated pipette tolerance by nominal range; above 25 mL it is 0.4 % of the volume
 const List<List<double>> _gradTol = [
-  [1, 0.01], [2, 0.02], [5, 0.03], [10, 0.05], [25, 0.1], [50, 0.2],
+  [1, 0.006], [2, 0.01], [5, 0.03], [10, 0.05], [25, 0.1],
 ];
 
 double _pipTol(double v, bool grad) {
   final tab = _pipTolMap[v];
   if (!grad && tab != null) return tab;
-  List<double>? t;
   for (final e in _gradTol) {
-    if (v <= e[0] + 1e-9) {
-      t = e;
-      break;
-    }
+    if (v <= e[0] + 1e-9) return e[1];
   }
-  t ??= _gradTol.last;
-  return grad || tab == null ? t[1] : tab;
+  return 0.004 * v;
 }
 
 double _round(double n, double dp) {
@@ -595,9 +591,10 @@ List<double> _sortedAsc(List<double> l) {
 List<double> _flaskCandidates(RsGlassware g, String kind, double demand) {
   final all = _sortedAsc(g.flasks);
   if (kind == 'level') {
+    // levels work in flasks up to 100 mL; larger ones only when nothing else exists
     final l = all.where((f) => f <= g.maxFlaskMl).toList();
-    l.sort((a, b) => b.compareTo(a));
-    return l;
+    final small = l.where((f) => f <= 100).toList().reversed;
+    return [...small, ...l.where((f) => f > 100)];
   }
   final upper = jsMax([50, jsMin([g.maxFlaskMl, 50])]);
   final mid = all.where((f) => f >= 25 && f <= upper).toList();
@@ -622,6 +619,67 @@ bool _lexLess(List<double> cost, List<double> best) {
 }
 
 List<String> _analytesOf(RsRequest r) => [rsApiAnalyte, ...r.impurities.map((i) => i.id)];
+
+/// The server keeps 10 % dead volume on every stock and mix stock.
+const double _margin = 1.1;
+
+double _times(double need, double flask) => jsMax([1, (need * _margin / flask - 1e-9).ceilToDouble()]);
+
+/// Aliquot + flask for a dilution level: a bulb pipette hitting the target in the largest flask wins,
+/// otherwise the largest flask where a graduated volume is within tolerance.
+({double F, _Picked p})? _pickLevel(RsGlassware g, double Function(double F) rawOf, double tolPct) {
+  final flasks = _flaskCandidates(g, 'level', 0);
+  // working flasks (>= 50 mL) first: bulb, then graduated; only then the small ones
+  for (final group in [flasks.where((f) => f >= 50), flasks.where((f) => f < 50)]) {
+    ({double F, _Picked p})? fallback;
+    for (final F in group) {
+      final p = _pickVolume(g, rawOf(F), tolPct);
+      if (p == null) continue;
+      if (!p.grad && p.err < 1e-9) return (F: F, p: p);
+      fallback ??= (F: F, p: p);
+    }
+    if (fallback != null) return fallback;
+  }
+  return null;
+}
+
+/// Impurity stock: conc = 100 x the level at limit; smallest flask that gives a weighable (0.1 mg) mass
+/// and covers the demand. Weight is never below the approach minimum.
+({double w, double F, double times}) _sizeStock(
+    RsGlassware g, double atLim, double pot, double cf, double need, double wMin, bool tune, double fixedF) {
+  final conc = 100 * atLim; // ug/mL of pure impurity
+  final all = _sortedAsc(g.flasks);
+  var flasks = all.where((f) => f <= g.maxFlaskMl).toList();
+  if (flasks.isEmpty) flasks = all.isEmpty ? [100] : [all.first];
+  double pure(double F) => conc * F / 1000;
+  double weigh(double F) {
+    final raw = jsMax([pure(F) / ((pot / 100) * cf), wMin]);
+    final w = tune ? jsRound(raw * 10) / 10 : or(jsRound(raw * 2) / 2, jsRound(raw * 10) / 10);
+    return w > 0 ? w : jsRound(raw * 100) / 100;
+  }
+
+  double F;
+  if (fixedF > 0) {
+    F = fixedF;
+  } else {
+    double mass(double F) => pure(F) / ((pot / 100) * cf); // what actually goes on the balance
+    final inRange = flasks.where((f) => mass(f) >= wMin - 1e-9 && mass(f) <= g.maxWeightMg + 1e-9).toList();
+    if (inRange.isNotEmpty) {
+      var enough = inRange.where((f) => f >= need * _margin - 1e-9).toList();
+      if (enough.isEmpty) {
+        // a flask above the working maximum is better than preparing the stock twice
+        enough = all.where((f) => f >= need * _margin - 1e-9 && mass(f) >= wMin - 1e-9 && mass(f) <= g.maxWeightMg + 1e-9).toList();
+      }
+      final exact = enough.where((f) => (pure(f) * 10 - jsRound(pure(f) * 10)).abs() < 1e-6).toList();
+      F = exact.isNotEmpty ? exact.first : (enough.isNotEmpty ? enough.first : inRange.last);
+    } else if (mass(flasks.last) < wMin) {
+      F = flasks.last; // too dilute to weigh: take the minimum weight in the largest working flask
+    } else {
+      F = flasks.first;
+    }
+  }
+  return (w: jsMin([weigh(F), g.maxWeightMg]), F: F, times: _times(need, F));
+}
 
 class _Stk {
   final double conc;
@@ -702,16 +760,19 @@ RsResult solveRs(RsRequest req) {
     return s;
   }
 
-  // ---- impurity stocks: nominal first (100x at limit), demand is measured after the volumes are designed
-  double nominalConc(RsImpurity i) => 100 * atLimit(r, i);
+  // ---- impurity stocks
   final stocks = <String, _Stk>{};
   final needed = <String, double>{};
 
-  void designPass(int pass) {
+  double loqMult = 20, linMult = 10, mixMult = 10;
+  var lodStockUsed = false;
+
+  void designPass() {
+    lodStockUsed = false;
     solutions.clear();
     order = 0;
     conc.clear();
-    double stockConcOf(String id) => pass == 1 ? nominalConc(imps.firstWhere((i) => i.id == id)) : stocks[id]!.conc;
+    double stockConcOf(String id) => stocks[id]!.conc;
     conc[rsRawApi] = {rsApiAnalyte: stdStock};
     conc[rsRawStd] = {rsApiAnalyte: stdWork};
     for (final i in imps) {
@@ -732,7 +793,10 @@ RsResult solveRs(RsRequest req) {
       return out;
     }
 
-    RsComponent comp(String parentId, double v) => RsComponent(parentId, _tidy(v), !_isBulb(g, _tidy(v)));
+    RsComponent comp(String parentId, double v) {
+      final x = _isBulb(g, _tidy(v)) ? _tidy(v) : jsRound(v * 10) / 10;
+      return RsComponent(parentId, x, !_isBulb(g, x));
+    }
     void place(String id, String code, String name, String role, String level, double F, List<RsComponent> comps, Map<String, double> targets, [double makeTimes = 1]) {
       mk(id, code, name, role, level, F, comps, targets, makeTimes);
       conc[id] = compConc(comps, F);
@@ -755,143 +819,186 @@ RsResult solveRs(RsRequest req) {
           return comp(rsRawId(i.id), jsMax([raw, g.minPipetteMl]));
         }).toList();
 
-    final spikeDemand = spikeKinds.fold<double>(0, (a, s) => a + (s.pct / 1000) * r.testFlaskMl * s.reps);
+    final spikeDemand = spikeKinds.fold<double>(0, (a, x) => a + (x.pct / 1000) * r.testFlaskMl * x.reps);
     final recDemand = recLevels.fold<double>(0, (a, l) => a + (l / 1000) * r.testFlaskMl * reps(st.recReps));
     final loqDemand = 2.5 + (st.recOn ? 2.5 * reps(st.recReps) : 0);
 
+    if (imps.isEmpty) return; // nothing to validate without impurities
+
     if (needS1) {
-      const mult = 40.0;
-      double target(RsImpurity i) => mult * ((loqPctOf(i) / 100) * ct);
-      ({double F, List<RsComponent> comps, List<double> cost})? bestS1;
-      for (final F in _flaskCandidates(g, 'inter', loqDemand)) {
-        final comps = impComps(F, target, g.tolLoqPct);
-        if (comps == null) continue;
-        final raws = imps.map((i) => (target(i) * F) / stockConcOf(i.id)).toList();
-        final maxErr = jsMax([for (var k = 0; k < comps.length; k++) (comps[k].volume - raws[k]).abs() / raws[k]]);
-        final cost = <double>[maxErr <= 0.0101 ? 0.0 : 1 + jsRound(maxErr * 1000), 0, F];
-        if (bestS1 == null || _lexLess(cost, bestS1.cost)) bestS1 = (F: F, comps: comps, cost: cost);
-      }
-      if (bestS1 != null) {
-        place('sol_loq_stock', 'S1', 'LOQ Stock (impurities)', 'loqStock', 'Stock', bestS1.F, bestS1.comps, {});
-      } else {
-        final fc = _flaskCandidates(g, 'inter', loqDemand);
-        final F = fc.isEmpty ? 50.0 : fc[0];
-        place('sol_loq_stock', 'S1', 'LOQ Stock (impurities)', 'loqStock', 'Stock', F, lastResort(F, target), {});
-      }
-    }
-    if (st.loqOn) {
-      // API intermediate: STD stock -> INT (F) such that LOQ takes a pipettable volume
+      // choose the LOQ stock multiple (x LOQ), its flask, and the LOQ solution flask together
       final apiLoq = (st.loqPct / 100) * ct;
-      var placedInt = false;
-      ({double Fint, double a, double Floq, double vInt, double vS1, List<double> cost})? bestI;
-      final s1 = solutions.where((x) => x.id == 'sol_loq_stock').toList();
-      final s1F = s1.isEmpty ? 50.0 : s1.first.finalVolume;
-      final intFlasks = _flaskCandidates(g, 'inter', 5);
-      final midFlasks = intFlasks.where((f) => f >= 25 && f <= 50).toList();
-      for (final Fint in (midFlasks.isNotEmpty ? midFlasks : intFlasks)) {
-        for (final a in const [1.0, 2.0, 3.0, 4.0, 5.0, 10.0]) {
-          if (!_isBulb(g, a)) continue;
-          final cInt = (stdStock * a) / Fint;
+      final s1Flasks = <double>[
+        ...[50.0, 100.0].where(g.flasks.contains),
+        ..._flaskCandidates(g, 'inter', loqDemand).where((f) => f != 50 && f != 100),
+      ];
+      ({double mult, double F, List<RsComponent> comps, double Floq, double vS1, double? Fint, double a, double vApi, List<double> cost})? best;
+      for (final mult in const [20.0, 25.0, 40.0, 50.0, 100.0, 200.0]) {
+        for (var fi = 0; fi < s1Flasks.length; fi++) {
+          final F = s1Flasks[fi];
+          final comps = impComps(F, (i) => mult * ((loqPctOf(i) / 100) * ct), g.tolLoqPct);
+          if (comps == null) continue;
+          final s1Grad = comps.where((c) => c.isGraduated).length.toDouble();
+          var s1Err = 0.0;
+          for (var k = 0; k < comps.length; k++) {
+            final want = mult * ((loqPctOf(imps[k]) / 100) * ct) * F / stockConcOf(imps[k].id);
+            s1Err = jsMax([s1Err, (comps[k].volume - want).abs() / want]);
+          }
           for (final Floq in _flaskCandidates(g, 'level', 0)) {
-            final vInt = _pickVolume(g, (apiLoq * Floq) / cInt, g.tolLoqPct);
-            final vS1 = needS1 ? _pickVolume(g, (Floq * 1) / 40, g.tolLoqPct) : null;
-            if (vInt == null || (needS1 && vS1 == null)) continue;
-            final cost = <double>[
-              jsRound(jsMax([vInt.err, vS1 != null ? vS1.err : 0]) * 1000),
-              ((vInt.grad ? 1 : 0) + (vS1 != null && vS1.grad ? 1 : 0)).toDouble(),
-              -Floq,
-              Fint,
-            ];
-            if (bestI == null || _lexLess(cost, bestI.cost)) {
-              bestI = (Fint: Fint, a: a, Floq: Floq, vInt: vInt.v, vS1: vS1 != null ? vS1.v : 0, cost: cost);
+            final vS1 = _pickVolume(g, Floq / mult, g.tolLoqPct);
+            if (vS1 == null) continue;
+            final mass = apiLoq * Floq;
+            double? fint;
+            var a = 1.0;
+            _Picked? va = _pickVolume(g, mass / stdStock, 0.5);
+            if (va != null && va.grad) va = null;
+            if (va == null) {
+              List<double>? apiCost;
+              for (final ai in const [1.0, 2.0, 5.0, 10.0]) {
+                if (!_isBulb(g, ai)) continue;
+                for (final fc in const [10.0, 20.0, 25.0, 50.0, 100.0]) {
+                  if (!g.flasks.contains(fc)) continue;
+                  final p = _pickVolume(g, mass / (stdStock * ai / fc), g.tolLoqPct);
+                  if (p == null) continue;
+                  final c = <double>[jsRound(p.err * 100), ai, (p.v - 5).abs(), p.grad ? 1 : 0];
+                  if (apiCost == null || _lexLess(c, apiCost)) {
+                    apiCost = c;
+                    fint = fc;
+                    a = ai;
+                    va = p;
+                  }
+                }
+              }
+            }
+            if (va == null) continue;
+            final rank = _flaskCandidates(g, 'level', 0).indexOf(Floq).toDouble();
+            final cost = <double>[rank, jsRound(va.err * 100), fi.toDouble(), jsRound(s1Err * 100), s1Grad, vS1.grad ? 1 : 0, mult];
+            if (best == null || _lexLess(cost, best.cost)) {
+              best = (mult: mult, F: F, comps: comps, Floq: Floq, vS1: vS1.v, Fint: fint, a: a, vApi: va.v, cost: cost);
             }
           }
         }
       }
-      if (bestI != null) {
-        place('sol_api_loq_inter', 'INT-API', 'API Intermediate Dilution (for LOQ)', 'apiInter', 'Inter', bestI.Fint, [RsComponent(rsRawApi, bestI.a, false)], {});
-        final comps = [comp('sol_loq_stock', or(bestI.vS1, s1F / 20)), comp('sol_api_loq_inter', bestI.vInt)];
-        final tg = <String, double>{};
-        for (final i in imps) {
-          tg[i.id] = loqPctOf(i);
-        }
-        tg[rsApiAnalyte] = st.loqPct;
-        place('sol_loq_sol', 'LOQ', 'LOQ Solution', 'loqSol', 'LOQ', bestI.Floq, comps, tg);
-        placedInt = true;
+      final tg = <String, double>{};
+      for (final i in imps) {
+        tg[i.id] = loqPctOf(i);
       }
-      if (!placedInt) {
-        place('sol_api_loq_inter', 'INT-API', 'API Intermediate Dilution (for LOQ)', 'apiInter', 'Inter', 50, [RsComponent(rsRawApi, 1, false)], {});
-        final tg = <String, double>{};
-        for (final i in imps) {
-          tg[i.id] = loqPctOf(i);
+      tg[rsApiAnalyte] = st.loqPct;
+      if (best != null) {
+        loqMult = best.mult;
+        place('sol_loq_stock', 'S1', 'LOQ Stock (impurities)', 'loqStock', 'Stock', best.F, best.comps, {});
+        if (best.Fint != null) {
+          place('sol_api_loq_inter', 'INT-API', 'API Intermediate Dilution (for LOQ)', 'apiInter', 'Inter', best.Fint!, [comp(rsRawApi, best.a)], {});
         }
-        tg[rsApiAnalyte] = st.loqPct;
+        place('sol_loq_sol', 'LOQ', 'LOQ Solution', 'loqSol', 'LOQ', best.Floq,
+            [comp('sol_loq_stock', best.vS1), comp(best.Fint != null ? 'sol_api_loq_inter' : rsRawApi, best.vApi)], tg);
+      } else {
+        loqMult = 40;
+        final F = s1Flasks.isEmpty ? 50.0 : s1Flasks.first;
+        place('sol_loq_stock', 'S1', 'LOQ Stock (impurities)', 'loqStock', 'Stock', F, lastResort(F, (i) => loqMult * ((loqPctOf(i) / 100) * ct)), {});
+        place('sol_api_loq_inter', 'INT-API', 'API Intermediate Dilution (for LOQ)', 'apiInter', 'Inter', 50, [RsComponent(rsRawApi, 1, false)], {});
         place('sol_loq_sol', 'LOQ', 'LOQ Solution', 'loqSol', 'LOQ', 100, [
-          comp('sol_loq_stock', 2.5),
+          comp('sol_loq_stock', 100 / loqMult),
           comp('sol_api_loq_inter', jsMax([g.minPipetteMl, (apiLoq * 100) / conc['sol_api_loq_inter']![rsApiAnalyte]!])),
         ], tg);
       }
       // LOD: dilute LOQ solution by lodRatio
-      final tg = <String, double>{};
+      final lodTg = <String, double>{};
       for (final i in imps) {
-        tg[i.id] = lodPctOf(i);
+        lodTg[i.id] = lodPctOf(i);
       }
-      tg[rsApiAnalyte] = (truthy(st.unknownLodPct) && st.unknownLodPct! > 0) ? st.unknownLodPct! : _round(st.loqPct * st.lodRatio, 6);
-      var lodDone = false;
-      final lodFlasks = _flaskCandidates(g, 'inter', 0).where((f) => f >= 10).toList();
-      for (final F in lodFlasks) {
-        final p = _pickVolume(g, st.lodRatio * F, g.tolLoqPct);
-        if (p != null) {
-          place('sol_lod_sol', 'LOD', 'LOD Solution', 'lodSol', 'LOD', F, [comp('sol_loq_sol', p.v)], tg);
-          lodDone = true;
-          break;
+      lodTg[rsApiAnalyte] = (truthy(st.unknownLodPct) && st.unknownLodPct! > 0) ? st.unknownLodPct! : _round(st.loqPct * st.lodRatio, 6);
+      // one LOQ dilution only works when every analyte has the same LOD / LOQ ratio
+      final ratio = lodTg[rsApiAnalyte]! / st.loqPct;
+      final uniform = imps.every((i) => (lodPctOf(i) / loqPctOf(i) - ratio).abs() < 1e-6);
+      ({double F, double v, List<double> cost})? lod;
+      if (uniform) {
+        final lodFlasks = _sortedAsc(g.flasks).where((f) => f >= 10).toList();
+        for (var k = 0; k < lodFlasks.length; k++) {
+          final F = lodFlasks[k];
+          final p = _pickVolume(g, ratio * F, g.tolLoqPct);
+          if (p == null) continue;
+          var worst = 0.0;
+          for (final e in lodTg.entries) {
+            final want = e.value / 100 * ct;
+            final got = (conc['sol_loq_sol']![e.key] ?? 0) * p.v / F;
+            if (want > 0) worst = jsMax([worst, (got - want).abs() / want]);
+          }
+          final cost = <double>[jsRound(worst * 1000), F >= 20 ? 0 : 1, F];
+          if (lod == null || _lexLess(cost, lod.cost)) lod = (F: F, v: p.v, cost: cost);
         }
       }
-      if (!lodDone) {
-        // LOD stock (S1-LOD): every analyte at 200x its LOD from the stocks already weighed, then one 1 -> 200 dilution
-        final fl = _flaskCandidates(g, 'inter', 0).where((f) => f >= 25 && f <= 50).toList();
-        final Fl = fl.isEmpty ? 25.0 : fl[0];
-        const mult = 200.0;
-        final comps = <RsComponent>[];
-        final apiLod = tg[rsApiAnalyte]! / 100 * ct;
-        comps.add(comp(rsRawApi, jsMax([g.minPipetteMl, (mult * apiLod * Fl) / stdStock])));
-        for (final i in imps) {
-          comps.add(comp(rsRawId(i.id), jsMax([g.minPipetteMl, (mult * ((lodPctOf(i) / 100) * ct) * Fl) / stockConcOf(i.id)])));
+      if (lod != null) {
+        place('sol_lod_sol', 'LOD', 'LOD Solution', 'lodSol', 'LOD', lod.F, [comp('sol_loq_sol', lod.v)], lodTg);
+      } else {
+        // LOD stock (S1-LOD): every analyte at a multiple of its own LOD, then one dilution
+        final flasks = _sortedAsc(g.flasks);
+        ({double mult, double Fs, double Fd, List<RsComponent> comps, List<double> cost})? bs;
+        for (final mult in const [50.0, 100.0, 200.0, 20.0]) {
+          final Fd = flasks.where((f) => f >= mult).toList();
+          if (Fd.isEmpty || !_isBulb(g, Fd.first / mult)) continue;
+          for (final Fs in [100.0, 50.0, 25.0].where(flasks.contains)) {
+            final wanted = <String, double>{
+              rsRawApi: mult * (lodTg[rsApiAnalyte]! / 100 * ct) * Fs / stdStock,
+              for (final i in imps) rsRawId(i.id): mult * ((lodPctOf(i) / 100) * ct) * Fs / stockConcOf(i.id),
+            };
+            final comps = <RsComponent>[];
+            for (final e in wanted.entries) {
+              final p = _pickVolume(g, e.value, 3);
+              if (p != null) comps.add(comp(e.key, p.v));
+            }
+            if (comps.length != wanted.length) continue;
+            final cost = <double>[comps.where((c) => c.isGraduated).length.toDouble()];
+            if (bs == null || _lexLess(cost, bs.cost)) bs = (mult: mult, Fs: Fs, Fd: Fd.first, comps: comps, cost: cost);
+          }
         }
-        place('sol_lod_stock', 'S1-LOD', 'LOD Stock (impurities)', 'lodStock', 'Stock', Fl, comps, {});
-        final fdl = _sortedAsc(g.flasks).where((f) => f >= mult).toList();
-        final Fd = fdl.isNotEmpty ? fdl[0] : jsMax([...g.flasks, 200]);
-        place('sol_lod_sol', 'LOD', 'LOD Solution', 'lodSol', 'LOD', Fd, [RsComponent('sol_lod_stock', _tidy(Fd / mult), !_isBulb(g, _tidy(Fd / mult)))], tg);
+        final mult = bs?.mult ?? 50.0;
+        final Fs = bs?.Fs ?? 100.0;
+        final Fd = bs?.Fd ?? 50.0;
+        final comps = bs?.comps ??
+            [
+              comp(rsRawApi, jsMax([g.minPipetteMl, mult * (lodTg[rsApiAnalyte]! / 100 * ct) * Fs / stdStock])),
+              for (final i in imps) comp(rsRawId(i.id), jsMax([g.minPipetteMl, mult * ((lodPctOf(i) / 100) * ct) * Fs / stockConcOf(i.id)])),
+            ];
+        lodStockUsed = true;
+        place('sol_lod_stock', 'S1-LOD', 'LOD Stock (impurities)', 'lodStock', 'Stock', Fs, comps, {});
+        place('sol_lod_sol', 'LOD', 'LOD Solution', 'lodSol', 'LOD', Fd, [comp('sol_lod_stock', Fd / mult)], lodTg);
       }
     }
 
-    // linearity
+    // linearity: one stock at m x spec level, chosen so that stock and level aliquots are bulb-pipettable
     if (needS2) {
-      const apiMult = 10.0;
-      double target(RsImpurity i) => apiMult * atLimit(r, i);
-      double F2 = 0;
-      List<RsComponent>? comps;
-      final demandLin = st.linLevels.fold<double>(0, (a, l) {
-        for (final F in _flaskCandidates(g, 'level', 0)) {
-          final p = _pickVolume(g, (l / 1000) * F, g.tolLevelPct);
-          if (p != null) return a + p.v;
+      final s2Flasks = <double>[
+        ...[50.0, 100.0].where(g.flasks.contains),
+        ..._flaskCandidates(g, 'inter', 0).where((f) => f < 50),
+      ];
+      if (s2Flasks.isEmpty) s2Flasks.addAll(_flaskCandidates(g, 'inter', 0));
+      ({double m, double F, List<RsComponent> comps, List<double> cost})? best;
+      for (final m in const [10.0, 20.0, 40.0, 50.0, 100.0]) {
+        var levelGrad = 0.0, levelMiss = 0.0;
+        for (final lv in st.linLevels) {
+          final p = _pickLevel(g, (F) => F * lv / 100 / m, g.tolLevelPct);
+          if (p == null) {
+            levelMiss++;
+          } else if (p.p.grad) {
+            levelGrad++;
+          }
         }
-        return a + (l / 1000) * 50;
-      });
-      for (final F in _flaskCandidates(g, 'inter', demandLin)) {
-        final ic = impComps(F, target, 1);
-        if (ic == null) continue;
-        final vApi = _pickVolume(g, (apiMult * apiAtDesign * F) / stdStock, 1);
-        if (vApi == null) continue;
-        F2 = F;
-        comps = [...ic, comp(rsRawApi, vApi.v)];
-        break;
+        for (var fi = 0; fi < s2Flasks.length; fi++) {
+          final F = s2Flasks[fi];
+          final ic = impComps(F, (i) => m * atLimit(r, i), 1);
+          if (ic == null) continue;
+          final vApi = _pickVolume(g, (m * apiAtDesign * F) / stdStock, 1);
+          if (vApi == null) continue;
+          final comps = [...ic, comp(rsRawApi, vApi.v)];
+          final cost = <double>[levelMiss, comps.where((c) => c.isGraduated).length.toDouble(), fi.toDouble(), levelGrad, m];
+          if (best == null || _lexLess(cost, best.cost)) best = (m: m, F: F, comps: comps, cost: cost);
+        }
       }
-      if (comps == null) {
-        final fc = _flaskCandidates(g, 'inter', demandLin);
-        F2 = fc.isEmpty ? 50.0 : fc[0];
-        comps = [...lastResort(F2, target), comp(rsRawApi, jsMax([g.minPipetteMl, (apiMult * apiAtDesign * F2) / stdStock]))];
-      }
+      final F2 = best?.F ?? (s2Flasks.isEmpty ? 50.0 : s2Flasks.first);
+      linMult = best?.m ?? 10;
+      final comps = best?.comps ??
+          [...lastResort(F2, (i) => linMult * atLimit(r, i)), comp(rsRawApi, jsMax([g.minPipetteMl, (linMult * apiAtDesign * F2) / stdStock]))];
       place('sol_lin_stock', 'S2', 'Linearity Stock', 'linStock', 'Stock', F2, comps, {});
       final apiStockOf = conc['sol_lin_stock']![rsApiAnalyte]!;
       for (var k = 0; k < st.linLevels.length; k++) {
@@ -901,33 +1008,68 @@ RsResult solveRs(RsRequest req) {
           tg[i.id] = (lv / 100) * i.specLimit;
         }
         tg[rsApiAnalyte] = (lv / 100) * r.designSpecPct;
-        var done = false;
-        for (final F in _flaskCandidates(g, 'level', 0)) {
-          final raw = ((lv / 100) * apiAtDesign * F) / apiStockOf;
-          final p = _pickVolume(g, raw, g.tolLevelPct);
-          if (p != null) {
-            place('sol_lin_${k + 1}', 'L${k + 1}', 'Linearity ${_pctName(lv)}%', 'linLevel', _pctName(lv), F, [comp('sol_lin_stock', p.v)], tg);
-            done = true;
-            break;
-          }
-        }
-        if (!done) {
-          final fc = _flaskCandidates(g, 'level', 0);
-          final F = fc.isEmpty ? 50.0 : fc.last;
-          place('sol_lin_${k + 1}', 'L${k + 1}', 'Linearity ${_pctName(lv)}%', 'linLevel', _pctName(lv), F, [comp('sol_lin_stock', jsMax([g.minPipetteMl, ((lv / 100) * apiAtDesign * F) / apiStockOf]))], tg);
-        }
+        final picked = _pickLevel(g, (F) => ((lv / 100) * apiAtDesign * F) / apiStockOf, g.tolLevelPct);
+        final fc = _flaskCandidates(g, 'level', 0);
+        final F = picked?.F ?? (fc.isEmpty ? 50.0 : fc.last);
+        final v = picked?.p.v ?? jsMax([g.minPipetteMl, ((lv / 100) * apiAtDesign * F) / apiStockOf]);
+        place('sol_lin_${k + 1}', 'L${k + 1}', 'Linearity ${_pctName(lv)}%', 'linLevel', _pctName(lv), F, [comp('sol_lin_stock', v)], tg);
       }
     }
 
-    // impurity mix stock
+    // impurity mix stock: 10 x (or 20 x when that pipettes better) spec level
     double F3 = 0;
     if (needS3) {
-      final demand = recDemand + spikeDemand;
-      final f3l = _sortedAsc(g.flasks).where((f) => f >= demand).toList();
-      F3 = f3l.isNotEmpty ? f3l[0] : jsMax([...g.flasks, 100]);
-      double target(RsImpurity i) => 10 * atLimit(r, i);
-      final comps = imps.map((i) => comp(rsRawId(i.id), (target(i) * F3) / stockConcOf(i.id))).toList();
-      place('sol_mix_stock', 'S3', 'Impurity Mix Stock', 'mixStock', 'Stock', F3, comps, {});
+      final flasks = _sortedAsc(g.flasks);
+      ({double mult, double F, double times, List<RsComponent> comps, List<double> cost})? best;
+      for (final m in const [10.0, 20.0]) {
+        double aliquot(RsImpurity i, double F) => (m * atLimit(r, i) * F) / stockConcOf(i.id);
+        // the LOQ recovery level also draws on the mix stock when there is no LOQ stock
+        var loqFromMix = 0.0;
+        if (st.recOn && !needS1 && imps.isNotEmpty) {
+          var acc = 0.0;
+          for (final i in imps) {
+            acc += loqPctOf(i) / (m * i.specLimit);
+          }
+          loqFromMix = jsMax([g.minPipetteMl, acc / imps.length * r.testFlaskMl]) * reps(st.recReps);
+        }
+        final demand = (recDemand + spikeDemand) * 10 / m + loqFromMix;
+        double F;
+        double times = 1;
+        if (demand <= 0) {
+          F = flasks.contains(50.0) ? 50 : (flasks.contains(25.0) ? 25 : (flasks.isEmpty ? 50 : flasks.last));
+        } else {
+          final enough = flasks.where((f) => f >= 50 && f >= demand * _margin - 1e-9).toList();
+          if (enough.isNotEmpty) {
+            F = enough.first;
+          } else {
+            bool bulbs(double f) => imps.every((i) {
+                  final p = _pickVolume(g, aliquot(i, f), 1);
+                  return p != null && !p.grad;
+                });
+            final fit = flasks.where(bulbs).toList();
+            final from = fit.isNotEmpty ? fit : (flasks.isEmpty ? [100.0] : [flasks.last]);
+            F = from.first;
+            for (final f in from) {
+              if (f * _times(demand, f) <= F * _times(demand, F)) F = f;
+            }
+            times = _times(demand, F);
+          }
+        }
+        var err = 0.0;
+        final comps = imps.map((i) {
+          final want = aliquot(i, F);
+          final raw = jsMax([g.minPipetteMl, want]);
+          final p = _pickVolume(g, raw, 0.5);
+          final c = comp(rsRawId(i.id), p?.v ?? jsRound(raw * 10) / 10);
+          err = jsMax([err, (c.volume - want).abs() / want]);
+          return c;
+        }).toList();
+        final cost = <double>[comps.where((c) => c.isGraduated).length.toDouble(), jsRound(err * 100), m];
+        if (best == null || _lexLess(cost, best.cost)) best = (mult: m, F: F, times: times, comps: comps, cost: cost);
+      }
+      F3 = best!.F;
+      mixMult = best.mult;
+      place('sol_mix_stock', 'S3', 'Impurity Mix Stock', 'mixStock', 'Stock', F3, best.comps, {}, best.times);
       void levelSolution(String id, String code, String name, String role, String level, double pct, String parent, double nRep, double tolPct, [bool lq = false]) {
         final tg = <String, double>{};
         for (final i in imps) {
@@ -936,7 +1078,7 @@ RsResult solveRs(RsRequest req) {
         final double frac;
         if (lq) {
           if (needS1) {
-            frac = 1 / 40;
+            frac = 1 / loqMult;
           } else {
             var acc = 0.0;
             for (final i in imps) {
@@ -945,24 +1087,24 @@ RsResult solveRs(RsRequest req) {
             frac = acc / jsMax([1, imps.length]);
           }
         } else {
-          frac = pct / 100 / 10;
+          frac = pct / 100 / mixMult;
         }
         final F = r.testFlaskMl;
-        final raw = frac * F;
-        final p = _pickVolume(g, raw, tolPct);
+        final raw = jsMax([g.minPipetteMl, frac * F]);
+        final p = _pickVolume(g, raw, 0.5);
         final v = p != null ? p.v : jsRound(raw * 10) / 10;
-        place(id, code, name, role, level, F, [RsComponent(parent, _tidy(v), !_isBulb(g, _tidy(v)))], tg, 1);
+        place(id, code, name, role, level, F, [comp(parent, v)], tg, 1);
       }
 
       if (st.recOn) {
-        levelSolution('sol_rec_0', 'R0', 'Recovery LOQ (spiked sample)', 'recLevel', 'LOQ', 0, needS1 ? 'sol_loq_stock' : 'sol_mix_stock', reps(st.recReps), g.tolLoqPct, true);
+        levelSolution('sol_rec_loq', 'R0', 'Recovery LOQ (spiked sample)', 'recLevel', 'LOQ', 0, needS1 ? 'sol_loq_stock' : 'sol_mix_stock', reps(st.recReps), g.tolLoqPct, true);
         for (var k = 0; k < recLevels.length; k++) {
           final lv = recLevels[k];
           levelSolution('sol_rec_${k + 1}', 'R${k + 1}', 'Recovery ${_pctName(lv)}% (spiked sample)', 'recLevel', _pctName(lv), lv, 'sol_mix_stock', reps(st.recReps), g.tolLevelPct);
         }
       }
       for (final s in spikeKinds) {
-        levelSolution('sol_${s.code.toLowerCase()}', s.code, s.name, s.role, s.level, s.pct, 'sol_mix_stock', s.reps, g.tolLevelPct);
+        levelSolution(const {'MP': 'sol_method_precision_spike', 'SP': 'sol_spec_spike', 'IP': 'sol_ip_spike', 'ROB': 'sol_rob_spike', 'STAB': 'sol_stab_spike'}[s.code]!, s.code, s.name, s.role, s.level, s.pct, 'sol_mix_stock', s.reps, g.tolLevelPct);
       }
     }
     // individual impurity solutions
@@ -971,26 +1113,17 @@ RsResult solveRs(RsRequest req) {
         final i = imps[k];
         final tg = <String, double>{i.id: (st.indivPct / 100) * i.specLimit};
         final stockC = stockConcOf(i.id);
-        var done = false;
-        for (final F in _flaskCandidates(g, 'level', 0)) {
-          final p = _pickVolume(g, (((st.indivPct / 100) * atLimit(r, i)) * F) / stockC, g.tolLevelPct);
-          if (p != null) {
-            place('sol_indiv_${k + 1}', 'ID-${k + 1}', '${i.name} Individual Solution (${_pctName(st.indivPct)}% of limit)', 'indivSol', _pctName(st.indivPct), F, [comp(rsRawId(i.id), p.v)], tg);
-            done = true;
-            break;
-          }
-        }
-        if (!done) {
-          final fc = _flaskCandidates(g, 'level', 0);
-          final F = fc.isEmpty ? 50.0 : fc.last;
-          place('sol_indiv_${k + 1}', 'ID-${k + 1}', '${i.name} Individual Solution (${_pctName(st.indivPct)}% of limit)', 'indivSol', _pctName(st.indivPct), F, [comp(rsRawId(i.id), jsMax([g.minPipetteMl, (((st.indivPct / 100) * atLimit(r, i)) * F) / stockC]))], tg);
-        }
+        double rawOf(double F) => (((st.indivPct / 100) * atLimit(r, i)) * F) / stockC;
+        final picked = _pickLevel(g, rawOf, g.tolLevelPct);
+        final fc = _flaskCandidates(g, 'level', 0);
+        final F = picked?.F ?? (fc.isEmpty ? 50.0 : fc.last);
+        final v = picked?.p.v ?? jsMax([g.minPipetteMl, rawOf(F)]);
+        place('sol_indiv_${i.id}', 'ID-${k + 1}', '${i.name} Individual Solution (${_pctName(st.indivPct)}% of limit)', 'indivSol', _pctName(st.indivPct), F, [comp(rsRawId(i.id), v)], tg);
       }
     }
   }
 
-  // ---- pass 1: nominal stocks -> demand -> real stocks
-  designPass(1);
+  // ---- size the stocks without demand, design, then re-size them for the measured demand
   double runsOf(RsSolution s) {
     if (s.role == 'recLevel') return reps(st.recReps);
     if (s.role == 'spike') return reps(st.mpReps);
@@ -1003,53 +1136,37 @@ RsResult solveRs(RsRequest req) {
     double d = 0;
     for (final s in solutions) {
       for (final c in s.components) {
-        if (c.parentId == parentId) d += c.volume * runsOf(s) * s.makeTimes;
+        if (c.parentId == parentId) d += c.volume * runsOf(s);
       }
     }
     return d;
   }
 
-  final sortedFlasks = _sortedAsc(g.flasks);
-  for (final i in imps) {
-    final manual = r.existingStocks[i.id];
-    final need = demandOf(rsRawId(i.id));
-    needed[i.id] = need;
-    final pot = i.purityPct;
-    final cf = or(i.convFactor, 1);
-    final nominal = nominalConc(i);
-    double weightFor(double F) => (nominal * F) / (1000 * (pot / 100) * cf);
-    if (manual != null && manual.isAutoDesigned == false) {
-      final mp = manual.potencyPct ?? pot;
-      final mc = manual.convFactor ?? cf;
-      stocks[i.id] = _Stk(chainConc(manual.weightMg, mp, mc, manual.volumeMl, []), manual.weightMg, manual.volumeMl, or(manual.makeTimes, 1), mp, mc, true);
-      continue;
-    }
-    double F = 0;
-    double times = 1;
-    final fits = sortedFlasks.where((f) => weightFor(f) >= wMin - 1e-9 && weightFor(f) <= g.maxWeightMg + 1e-9).toList();
-    final enoughL = fits.where((f) => f >= need).toList();
-    final double? enough = enoughL.isEmpty ? null : enoughL.first;
-    if (truthy(enough)) {
-      F = enough!;
-    } else if (fits.isNotEmpty) {
-      F = fits.last;
-      times = (need / F).ceilToDouble();
-    } else {
-      // no flask puts the weight in range: closest to the range
-      var best = sortedFlasks.isEmpty ? 100.0 : sortedFlasks[0];
-      for (final f in sortedFlasks) {
-        best = math.log(weightFor(f) / wMin).abs() < math.log(weightFor(best) / wMin).abs() ? f : best;
+  void sizeStocks() {
+    for (final i in imps) {
+      final manual = r.existingStocks[i.id];
+      final need = demandOf(rsRawId(i.id));
+      needed[i.id] = need;
+      final pot = i.purityPct;
+      final cf = or(i.convFactor, 1);
+      if (manual != null && manual.isAutoDesigned == false) {
+        final mp = manual.potencyPct ?? pot;
+        final mc = manual.convFactor ?? cf;
+        stocks[i.id] = _Stk(chainConc(manual.weightMg, mp, mc, manual.volumeMl, []), manual.weightMg, manual.volumeMl, or(manual.makeTimes, 1), mp, mc, true);
+        continue;
       }
-      F = best;
+      final fixedF = (manual != null && manual.volumeMl > 0) ? manual.volumeMl : 0.0;
+      final z = _sizeStock(g, atLimit(r, i), pot, cf, need, wMin, g.tuneWeights, fixedF);
+      stocks[i.id] = _Stk(chainConc(z.w, pot, cf, z.F, []), z.w, z.F, z.times, pot, cf, false);
     }
-    final flaskOverride = (manual != null && manual.volumeMl > 0) ? manual.volumeMl : 0.0;
-    if (truthy(flaskOverride)) F = flaskOverride;
-    double w = weightFor(F);
-    w = g.tuneWeights ? jsRound(w * 10) / 10 : or(jsRound(w * 2) / 2, jsRound(w * 10) / 10);
-    if (w <= 0) w = jsRound(weightFor(F) * 100) / 100;
-    stocks[i.id] = _Stk(chainConc(w, pot, cf, F, []), w, F, times, pot, cf, false);
   }
-  designPass(2);
+
+  sizeStocks();
+  designPass();
+  for (var n = 0; n < 3; n++) {
+    sizeStocks();
+    designPass();
+  }
   // ---- separate API stock (API-1) is reported when requested
   RsStock? apiStock;
   if (r.useSeparateApiStock) {
@@ -1128,7 +1245,7 @@ RsResult solveRs(RsRequest req) {
         used.add('${s.name} (${fmt1(c.volume)} mL × ${jsNum(n)})');
       }
     }
-    if (used.isEmpty) return;
+    if (used.isEmpty && id != rsRawApi && kind != 'intermediate') return;
     materials.add(RsMaterial(
       id: id,
       code: code,
@@ -1196,9 +1313,12 @@ RsResult solveRs(RsRequest req) {
   }).toList();
 
   // ---- notes / warnings
-  if (needS1) notes.add('LOQ chain: LOQ Stock holds impurities at 40× LOQ; LOQ and LOD solutions designed on target.');
-  if (needS2) notes.add('Linearity: single Linearity Stock holding all analytes at 10× spec level. All ${st.linLevels.length} levels hit target simultaneously.');
-  if (needS3) {
+  if (needS1 && imps.isNotEmpty) notes.add('LOQ chain: LOQ Stock holds impurities at ${jsNum(loqMult)}× LOQ; LOQ and LOD solutions designed on target.');
+  if (lodStockUsed) {
+    notes.add('LOD Stock holds every impurity at ${jsNum(_round(solutions.firstWhere((s) => s.id == 'sol_lod_sol').finalVolume / solutions.firstWhere((s) => s.id == 'sol_lod_sol').components.first.volume, 2))}× its own LOD, pipetted from the impurity stocks already weighed for this design — no extra weighing. One dilution then puts every analyte on its LOD at once, with nothing carried at an LOQ level.');
+  }
+  if (needS2 && imps.isNotEmpty) notes.add('Linearity: single Linearity Stock holding all analytes at ${jsNum(linMult)}× spec level. All ${st.linLevels.length} levels hit target simultaneously.');
+  if (needS3 && imps.isNotEmpty) {
     RsSolution? s3;
     for (final s in solutions) {
       if (s.id == 'sol_mix_stock') {
@@ -1206,9 +1326,17 @@ RsResult solveRs(RsRequest req) {
         break;
       }
     }
-    notes.add('Recovery & Spikes: Spikes designed directly in the ${jsNum(r.testFlaskMl)} mL primary flask from Impurity Mix Stock (10× spec).');
-    if (s3 != null) {
-      notes.add('Impurity Mix Stock scaled to ${jsNum(s3.finalVolume)} mL to supply ${fmt1(demandOf('sol_mix_stock'))} mL across all replicates${r.autoSizeForStudy ? ' with zero shortfall' : ''}.');
+    var mix = 10.0;
+    if (s3 != null && imps.isNotEmpty) {
+      mix = _round((conc['sol_mix_stock']![imps.first.id] ?? double.nan) / atLimit(r, imps.first), 1);
+    }
+    notes.add('Recovery & Spikes: Spikes designed directly in the ${jsNum(r.testFlaskMl)} mL primary flask from Impurity Mix Stock (${jsNum(mix)}× spec).');
+    if (s3 != null && demandOf('sol_mix_stock') > 0 && (s3.finalVolume > 50 || s3.makeTimes > 1)) {
+      if (s3.makeTimes > 1) {
+        notes.add('Impurity Mix Stock: prepare ${jsNum(s3.makeTimes)} times (${fmt1(demandOf('sol_mix_stock'))} mL required).');
+      } else {
+        notes.add('Impurity Mix Stock scaled to ${jsNum(s3.finalVolume)} mL to supply ${fmt1(demandOf('sol_mix_stock'))} mL across all replicates${r.autoSizeForStudy ? ' with zero shortfall' : ''}.');
+      }
     }
   }
   for (final i in imps) {

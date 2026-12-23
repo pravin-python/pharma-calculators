@@ -9,7 +9,7 @@ import '../common/format.dart';
 import 'f1f2_calc.dart';
 
 class F1F2DataTable extends StatelessWidget {
-  const F1F2DataTable({super.key, required this.rows, required this.units, required this.reference, required this.stats, required this.onChanged});
+  const F1F2DataTable({super.key, required this.rows, required this.units, required this.reference, required this.stats, required this.onChanged, this.hours = false});
   final List<F1F2Row> rows;
   final int units;
 
@@ -17,6 +17,7 @@ class F1F2DataTable extends StatelessWidget {
   final bool reference;
   final List<RowStat> stats;
   final VoidCallback onChanged;
+  final bool hours;
 
   static const double _cell = 84;
 
@@ -33,7 +34,7 @@ class F1F2DataTable extends StatelessWidget {
           color: cs.onSurface.withValues(alpha: 0.04),
           child: Row(children: [
             head('Use', 52, a: Alignment.center),
-            head('Time (min)', 84, a: Alignment.centerLeft),
+            head(hours ? 'Time (h)' : 'Time (min)', 84, a: Alignment.centerLeft),
             for (var u = 0; u < units; u++) head('U${u + 1}', _cell),
             head('Mean', 76),
             head('% RSD', 76),

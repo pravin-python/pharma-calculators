@@ -50,13 +50,8 @@ class _RsValidationScreenState extends State<RsValidationScreen> {
 
   void _author() => Navigator.pushNamed(context, '/c/protocol-author', arguments: {'kind': 'rs', 'request': m.toRequest()});
 
-  void _sendToCalculator() {
-    final list = [
-      for (final i in m.imps) {'name': i.name, 'limitPct': double.tryParse(i.limit)}
-    ];
-    showToast(context, 'Sending ${list.length} impurities and limits to the Related Substances calculator.');
-    Navigator.pushNamed(context, '/c/related-substances', arguments: {'impurities': list, 'apiName': m.f['apiName']});
-  }
+  /// Opens the Related Substances calculator (it takes no arguments, so nothing is transferred).
+  void _openCalculator() => Navigator.pushNamed(context, '/c/related-substances');
 
   Widget _status() {
     if (!m.calculated) return const Padding(padding: EdgeInsets.only(right: 4), child: Center(child: Chip(label: Text('Not calculated'), visualDensity: VisualDensity.compact)));
@@ -87,7 +82,7 @@ class _RsValidationScreenState extends State<RsValidationScreen> {
           final body = switch (m.tab) {
             0 => _designTab(),
             1 => RsStocksTab(m, onCalculate: _calculate),
-            2 => RsSopTab(m, onCalculate: _calculate, onSend: _sendToCalculator),
+            2 => RsSopTab(m, onCalculate: _calculate, onSend: _openCalculator),
             3 => RsVolumeTab(m, onCalculate: _calculate),
             _ => RsFlowTab(m, onCalculate: _calculate, onPrint: _flowPdf),
           };
@@ -112,15 +107,12 @@ class _RsValidationScreenState extends State<RsValidationScreen> {
                       showRsProtocol(context, m, _protocolPdf);
                     case 'author':
                       _author();
-                    case 'send':
-                      _sendToCalculator();
                   }
                 },
                 itemBuilder: (_) => [
                   PopupMenuItem(value: 'pdf', enabled: m.calculated, child: const Text('PDF report')),
                   PopupMenuItem(value: 'protocol', enabled: m.calculated, child: const Text('Validation protocol')),
                   const PopupMenuItem(value: 'author', child: Text('ICH Q2(R2) Protocol & SOP Author')),
-                  const PopupMenuItem(value: 'send', child: Text('Send impurities to RS Calculator')),
                 ],
                 child: IgnorePointer(child: OutlinedButton.icon(onPressed: () {}, icon: const Icon(Icons.ios_share, size: 16), label: const Text('Export'))),
               ),

@@ -1,13 +1,12 @@
 // Purpose : Dissolution validation design solver - full preparation design (standard stocks / dilutions, placebo,
-//           linearity stock + levels, method / intermediate precision vessels, accuracy & range (weigh or spike from
-//           stock), robustness / filter / stability vessels, stock volume check, material requirements, placebo /
-//           unit counts and vessel / run / medium totals). Exact port of the TypeScript reference
-//           (ChemBrain ... MethodValidationProtocol/dissolution/design/dissDesignSolver.ts), which reproduces the
-//           LabQuants `/v1/diss/design` response shape 1:1.
-// Corpus  : test_fixtures/diss_design_cases.json.gz - 201 cases {set, request, live (LabQuants API), ts (TS port output)};
-//           'main' = 120 captured cases + the live example (121), 'v2' = 80 extra cases.
-// Result  : parity Dart vs TS output = 201/201 cases (tolerance 1e-9); on the 121 'main' cases the "cases fully
-//           identical vs live" metric (cmp.js) equals the TS port's count (see test/engines/design/diss_design_solver_test.dart).
+//           linearity stock + dilution stocks + levels, method / intermediate precision vessels, accuracy & range
+//           (weigh or spike from stock), robustness / filter / stability vessels, stock volume check, material
+//           requirements, placebo / unit counts and vessel / run / medium totals).
+// Source  : reverse-engineered from responses of the LabQuants server (`/v1/diss/design`); the server's code is not
+//           available. It started as a port of an older TypeScript copy; where the two disagree the server wins.
+//           Linearity stock selection, dilution stocks and the accuracy 100 % pipette choice are fitted heuristics
+//           and do not match the server in every glassware combination.
+// Corpus  : test_fixtures/diss_design_cases.json.gz - {set, request, live (server result)}.
 //
 // Pure Dart, no Flutter imports, no packages. JS semantics (Math.round, toFixed, String(number), `||`, stable sort,
 // Map insertion order) are reproduced through js_compat.dart.
@@ -292,7 +291,7 @@ class DissSolution {
   final Map<String, double> targets;
   final Map<String, double> concentrations;
   final double reps;
-  final double makeTimes;
+  double makeTimes;
   final double tol;
   final bool overTol;
   final bool locked;
@@ -353,7 +352,7 @@ class DissRawStock {
   final double volumeMl;
   final bool auto;
   final bool fixed;
-  final double makeTimes;
+  double makeTimes;
   final double reps;
   DissRawStock({
     required this.id,
@@ -522,11 +521,18 @@ class DissDesignResult {
 /// JS `parseLevels` (split on , ; whitespace, Number(), keep finite > 0).
 List<double> parseLevels(String s) => parsePositiveList(s);
 
-/// Sum of pipette combinations / graduated pipette: classify how a volume can be measured
-/// (0 = volumetric, 1 = graduated, 2 = two pipettes). Insertion order preserved.
+/// Smallest volume that may be pipetted.
+double _minPipette(DissGlassware g) {
+  if (g.minPipetteMl != null) return g.minPipetteMl!;
+  final v = g.pipettes.where((v) => v > 0).toList();
+  return v.isEmpty ? 0 : jsMin(v);
+}
+
+/// How each volume can be measured: 0 = volumetric, 1 = graduated, 2 = two pipettes. Insertion order preserved.
 Map<double, int> _volumeOptions(DissGlassware g) {
   final out = <double, int>{};
-  final vol = g.pipettes.where((v) => v > 0).toList();
+  final mp = _minPipette(g) - 1e-9;
+  final vol = g.pipettes.where((v) => v > 0 && v >= mp).toList()..sort((a, b) => a.compareTo(b));
   for (final v in vol) {
     out[jsFixedNum(v, 3)] = 0;
   }
@@ -534,7 +540,7 @@ Map<double, int> _volumeOptions(DissGlassware g) {
     final n = jsRound(g.gradMaxMl * 10);
     for (double k = 1; k <= n; k++) {
       final v = jsFixedNum(k / 10, 3);
-      if (!out.containsKey(v)) out[v] = 1;
+      if (v >= mp && !out.containsKey(v)) out[v] = 1;
     }
   }
   for (final a in vol) {
@@ -558,19 +564,297 @@ String? _pipetteLabel(double v, DissGlassware g) {
   return null;
 }
 
-class _LOpt {
-  final double f;
-  final double v;
-  final int t;
-  final double err;
-  _LOpt(this.f, this.v, this.t, this.err);
+/// Level flasks in the order the server prefers them.
+const List<double> _flaskPreference = [100, 200, 50, 250, 25, 20, 500, 10, 1000, 5];
+
+int _flaskRank(double f) {
+  final i = _flaskPreference.indexOf(f);
+  return i < 0 ? _flaskPreference.length : i;
 }
 
-class _Try {
+class _Pick {
+  final double f;
+  final double v;
+  final bool two;
+  final double err;
+  bool low = false;
+  _Pick(this.f, this.v, this.two, this.err);
+  bool betterThan(_Pick o) {
+    if (two != o.two) return !two;
+    if (err != o.err) return err < o.err;
+    return _flaskRank(f) < _flaskRank(o.f);
+  }
+}
+
+/// A dilution step: [aliquot] mL made up to [toVolume] mL.
+class _Dil {
+  final double aliquot;
+  final double toVolume;
+  const _Dil(this.aliquot, this.toVolume);
+  double get ratio => toVolume / aliquot;
+}
+
+class _LinPlan {
+  final double stockMl;
   final Map<String, double> w;
-  final List<_LOpt?> picks;
-  final bool ok;
-  _Try(this.w, this.picks, this.ok);
+  final _Dil? pre; // dilution of the weighed stock that everything else is taken from
+  final _Dil? low; // further dilution for the low levels
+  final List<_Pick> picks;
+  _LinPlan(this.stockMl, this.w, this.pre, this.low, this.picks);
+}
+
+_LinPlan? _planLinearity({
+  required List<DissActive> act,
+  required Map<String, double> eff,
+  required Map<String, double> t100,
+  required List<double> levels,
+  required DissGlassware g,
+  required DissOverrides overrides,
+}) {
+  final opts = _volumeOptions(g);
+  final a0 = act[0].id;
+  final userFlasks = g.flasks.where((f) => f > 0 && f <= g.maxFlaskMl).toList()..sort((a, b) => a.compareTo(b));
+  final flasks = userFlasks.isNotEmpty ? userFlasks : <double>[50];
+  final stockFlasks = truthy(overrides.linStockVolumeMl) ? [overrides.linStockVolumeMl!] : (userFlasks.isNotEmpty ? userFlasks : <double>[100]);
+  final dList = truthy(overrides.linStockFactor) ? [overrides.linStockFactor!] : <double>[20, 25, 10, 5];
+  final lim = jsMax([g.apiMin, g.balMin ?? 0]);
+  final t0 = t100[a0]!;
+
+  /// Best (flask, volume) for one level from a stock of concentration [sc] (nominally [d] x the 100 % level).
+  _Pick? pick(double sc, double d, double lv) {
+    final tgt = (t0 * lv) / 100;
+    _Pick? best;
+    for (final f in flasks) {
+      for (final e in opts.entries) {
+        final v = e.key;
+        if (((v * sc) / f - tgt).abs() / tgt * 100 > g.tol + 1e-9) continue;
+        final c = _Pick(f, v, e.value == 2, jsFixedNum(((v * d * t0) / f - tgt).abs() / tgt * 100, 4));
+        if (best == null || c.betterThan(best)) best = c;
+      }
+    }
+    return best;
+  }
+
+  Map<String, double> weigh(double d, double s) => <String, double>{for (final a in act) a.id: _r1((t100[a.id]! * d * s) / 1000 / eff[a.id]!)};
+  double concOf(Map<String, double> w, double s) => (w[a0]! * eff[a0]! * 1000) / s;
+  bool above(Map<String, double> w) => act.every((a) => w[a.id]! >= lim - 1e-9);
+  bool below(Map<String, double> w) => act.every((a) => w[a.id]! <= g.apiMax + 1e-9);
+
+  _LinPlan? direct(double d, double s, bool allowTwo, bool strict) {
+    final w = weigh(d, s);
+    final sc = concOf(w, s);
+    if (!(sc > 0)) return null;
+    final picks = <_Pick>[];
+    double taken = 0;
+    for (final lv in levels) {
+      final p = pick(sc, d, lv);
+      if (p == null || (p.two && !allowTwo)) return null;
+      picks.add(p);
+      taken += p.v;
+    }
+    if (strict && !(below(w) && taken <= 0.9 * s + 1e-9)) return null;
+    return _LinPlan(s, w, null, null, picks);
+  }
+
+  // 1. every level straight from one weighed stock
+  for (final allowTwo in [false, true]) {
+    for (final d in dList) {
+      for (final s in stockFlasks) {
+        if (!above(weigh(d, s))) continue;
+        final r = direct(d, s, allowTwo, true);
+        if (r != null) return r;
+      }
+      final s = stockFlasks.last;
+      if (above(weigh(d, s))) {
+        final r = direct(d, s, allowTwo, false);
+        if (r != null) return r;
+      }
+    }
+  }
+
+  // single-pipette dilutions, smallest flask first
+  final dils = <_Dil>[];
+  for (final f in flasks) {
+    for (final e in opts.entries) {
+      if (e.value == 0 && f > e.key) dils.add(_Dil(e.key, f));
+    }
+  }
+
+  // 2. a second, diluted stock for the low levels
+  for (final d in dList) {
+    for (final s in stockFlasks) {
+      final w = weigh(d, s);
+      if (!(above(w) && below(w))) continue;
+      final sc = concOf(w, s);
+      if (!(sc > 0)) continue;
+      final main = [for (final lv in levels) pick(sc, d, lv)];
+      if (main.every((p) => p != null)) continue;
+      for (final dil in dils) {
+        final picks = <_Pick>[];
+        var fromMain = dil.aliquot;
+        double fromLow = 0;
+        for (var k = 0; k < levels.length; k++) {
+          var p = main[k];
+          if (p == null) {
+            p = pick(sc / dil.ratio, d / dil.ratio, levels[k]);
+            if (p == null) break;
+            p.low = true;
+            fromLow += p.v;
+          } else {
+            fromMain += p.v;
+          }
+          picks.add(p);
+        }
+        if (picks.length == levels.length && fromMain <= 0.9 * s + 1e-9 && fromLow <= 0.9 * dil.toVolume + 1e-9) {
+          return _LinPlan(s, w, null, dil, picks);
+        }
+      }
+    }
+  }
+
+  // 3. weight too small for the level concentrations: weigh a stronger stock and dilute it
+  const aliquot = 5.0;
+  if (opts[aliquot] == 0) {
+    for (final d in dList) {
+      for (final s in stockFlasks.where((f) => f >= 50)) {
+        for (final v2 in flasks.where((f) => f > aliquot)) {
+          final r = v2 / aliquot;
+          final w = weigh(d * r, s);
+          if (!(above(w) && below(w))) continue;
+          final sc = concOf(w, s) / r;
+          final picks = <_Pick>[];
+          double taken = 0;
+          for (final lv in levels) {
+            final p = pick(sc, d, lv);
+            if (p == null) break;
+            picks.add(p);
+            taken += p.v;
+          }
+          if (picks.length == levels.length && taken <= 0.9 * v2 + 1e-9) return _LinPlan(s, w, _Dil(aliquot, v2), null, picks);
+        }
+      }
+    }
+  }
+
+  // 4. below the minimum weight whatever is done
+  for (final d in dList) {
+    final r = direct(d, stockFlasks.last, true, false);
+    if (r != null) return r;
+  }
+  return null;
+}
+
+/// 100 % volumes and second-stock flasks in the order they are preferred (fitted).
+const List<double> _v100Preference = [5, 4, 6, 3, 7, 2, 8, 9, 10, 1];
+const List<double> _dilPreference = [20, 50, 10, 100, 25, 200, 250, 500, 1000, 5];
+
+class _AccTake {
+  final double v;
+  final bool second; // taken from Accuracy Stock Solution 2
+  _AccTake(this.v, this.second);
+}
+
+class _AccPlan {
+  final double v100;
+  final _Dil? dil;
+  final List<_AccTake> takes;
+  final List<double> key;
+  _AccPlan(this.v100, this.dil, this.takes, this.key);
+}
+
+/// Chooses the volume that equals 100 % of the validation strength, the optional second accuracy stock and the
+/// pipette for every level. [rel] = level/100 x claim ratio of each item.
+_AccPlan _planAccuracy(List<double> rel, DissGlassware g, double fixedV100) {
+  final opts = _volumeOptions(g);
+  final pips = [for (final e in opts.entries) if (e.value == 0) e.key]..sort((a, b) => a.compareTo(b));
+  final single = <double>{
+    for (final e in opts.entries)
+      if (e.value == 0 || (e.value == 1 && ((e.key * 2) - (e.key * 2).roundToDouble()).abs() < 1e-9)) e.key
+  };
+  final cap = jsMax([g.maxFlaskMl, 100.0]);
+  final vols = g.flasks.where((f) => f > 0 && f <= cap).toList()..sort((a, b) => a.compareTo(b));
+  final dils = <_Dil?>[null];
+  for (final a in pips) {
+    for (final f in vols) {
+      if (f > a) dils.add(_Dil(a, f));
+    }
+  }
+  final cands = truthy(fixedV100) ? [fixedV100] : (pips.isNotEmpty ? pips : <double>[4]);
+
+  double? exact(double w) {
+    final k = jsFixedNum(w, 3);
+    return ((k - w).abs() < 6e-4 && single.contains(k)) ? k : null;
+  }
+
+  _AccPlan? best;
+  for (final v100 in cands) {
+    for (final dil in dils) {
+      final takes = <_AccTake>[];
+      var over5 = 0;
+      var graduated = 0;
+      var usesSecond = false;
+      double dev = 0;
+      for (final x in rel) {
+        final want = x * v100;
+        var v = exact(want);
+        var second = false;
+        if (v == null && dil != null) {
+          v = exact(want * dil.ratio);
+          second = v != null;
+        }
+        if (v != null) {
+          if (opts[v] == 1) graduated++;
+        } else {
+          var bd = double.infinity;
+          v = pips.isNotEmpty ? pips.first : want;
+          for (final p in pips) {
+            final d1 = (p - want).abs() / want;
+            if (d1 < bd - 1e-12) {
+              bd = d1;
+              v = p;
+              second = false;
+            }
+            if (dil != null) {
+              final d2 = (p / dil.ratio - want).abs() / want;
+              if (d2 < bd - 1e-12) {
+                bd = d2;
+                v = p;
+                second = true;
+              }
+            }
+          }
+          if (bd * 100 > 5) over5++;
+          dev += bd;
+        }
+        usesSecond = usesSecond || second;
+        takes.add(_AccTake(v!, second));
+      }
+      if (dil != null && !usesSecond) continue;
+      final rank = _v100Preference.indexOf(v100);
+      final dilRank = dil == null ? 0 : _dilPreference.indexOf(dil.toVolume);
+      final key = <double>[
+        over5.toDouble(),
+        v100 < 3 ? 1 : 0,
+        dil == null ? 0 : 1,
+        graduated.toDouble(),
+        rank < 0 ? 10 + v100 : rank.toDouble(),
+        dilRank < 0 ? 99 : dilRank.toDouble(),
+        jsFixedNum(dev, 6),
+        dil?.ratio ?? 0,
+      ];
+      var better = best == null;
+      if (!better) {
+        for (var i = 0; i < key.length; i++) {
+          if (key[i] != best.key[i]) {
+            better = key[i] < best.key[i];
+            break;
+          }
+        }
+      }
+      if (better) best = _AccPlan(v100, dil, takes, key);
+    }
+  }
+  return best!;
 }
 
 class _User {
@@ -590,35 +874,10 @@ class _AccItem {
   _AccItem(this.code, this.name, this.group, this.s, this.level, this.reps);
 }
 
-/// First element minimal under (t, err[, -F]) - equals JS stable `sort(...)[0]`.
-_LOpt? _best(Iterable<_LOpt> os, bool useF) {
-  _LOpt? best;
-  for (final x in os) {
-    if (best == null) {
-      best = x;
-      continue;
-    }
-    final c = x.t - best.t;
-    bool better;
-    if (c != 0) {
-      better = c < 0;
-    } else {
-      final e = x.err - best.err;
-      if (e != 0 && !e.isNaN) {
-        better = e < 0;
-      } else if (useF) {
-        final fcmp = best.f - x.f;
-        better = fcmp != 0 && !fcmp.isNaN && fcmp < 0;
-      } else {
-        better = false;
-      }
-    }
-    if (better) best = x;
-  }
-  return best;
-}
-
 // ------------------------------------------------------------------------------------------------ solver
+
+/// Flasks to prepare so that [taken] mL can be drawn leaving 10 % of each flask.
+double _flasksFor(double taken, double perFlask) => perFlask > 0 ? jsMax([1.0, (taken / (0.9 * perFlask) - 1e-9).ceilToDouble()]) : 1.0;
 
 DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides = const DissOverrides()}) {
   final p = req.params;
@@ -639,18 +898,20 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
     }
   }
   double dilF(DissStrengthIn s) => (truthy(s.dilA) && truthy(s.dilV)) ? s.dilA! / s.dilV! : 1.0;
-  double placeboOf(DissStrengthIn s) {
-    if (s.placeboMg != null) return s.placeboMg!;
+  // placebo weight of one unit; null when neither a placebo weight nor a usable average weight was entered
+  double? placeboOf(DissStrengthIn s) {
+    if (s.placeboMg != null && s.placeboMg! > 0) return _r1(s.placeboMg!);
     double t = 0;
     for (final a in act) {
       t = t + or(s.labelClaim[a.id], 0);
     }
-    return s.avgWtMg - t;
+    final v = _r1(s.avgWtMg - t);
+    return v > 0 ? v : null;
   }
 
   String noteFor(DissStrengthIn s) {
-    var n = 'withdraw ${_num(dis.withdrawMl)} mL at ${_num(dis.timeMin)} min, filter';
-    if (truthy(s.dilA) && truthy(s.dilV)) n += ', dilute ${_num(s.dilA!)} mL → ${_num(s.dilV!)} mL with medium';
+    var n = 'withdraw ${dis.withdrawMl > 0 ? '${_num(dis.withdrawMl)} mL' : 'sample'} at ${_num(dis.timeMin)} min, filter';
+    if (truthy(s.dilA) && truthy(s.dilV) && s.dilV! > s.dilA!) n += ', dilute ${_num(s.dilA!)} mL → ${_num(s.dilV!)} mL with medium';
     return n;
   }
 
@@ -708,7 +969,7 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
       reps: reps,
       makeTimes: 1,
       tol: g.tol,
-      overTol: false,
+      overTol: targets.entries.any((t) => t.value != 0 && (concentrations[t.key]! - t.value).abs() / t.value * 100 > g.tol + 1e-9),
       locked: locked,
       level: level,
       prepNote: prepNote,
@@ -718,8 +979,10 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
   }
 
   // ---- system suitability: standard stocks / intermediates / standard solutions ---------------------------------
-  final dil = req.std.dilutions;
-  final nStd = p.sstOn ? jsMax([1.0, p.sstN]) : 0.0;
+  final dil = req.std.dilutions.where((d) => d.aliquotMl > 0 && d.toVolumeMl > 0).toList();
+  final hasStd = req.std.flaskMl > 0 && act.any((a) => or(req.std.weights[a.id], 0) > 0);
+  final nStd = p.sstOn && hasStd ? jsMax([1.0, p.sstN]) : 0.0;
+  if (p.sstOn && !hasStd) warnings.add('Standard preparation was not entered — please fill step 4 for standard solutions.');
   Map<String, double> stdStockConc() {
     final o = <String, double>{};
     for (final a in act) {
@@ -728,20 +991,10 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
     return o;
   }
 
+  var intNo = 0;
   for (double k = 1; k <= nStd; k++) {
     final ks = _s(k);
     final rawId = 'raw_STD-$ks';
-    rawStocks[rawId] = DissRawStock(
-        id: rawId,
-        code: 'STD-STK-$ks',
-        kind: 'std',
-        name: 'Standard Stock Solution $ks',
-        weights: Map<String, double>.of(req.std.weights),
-        volumeMl: req.std.flaskMl,
-        auto: false,
-        fixed: true,
-        makeTimes: 1,
-        reps: 1);
     var conc = stdStockConc();
     if (dil.isEmpty) {
       add(
@@ -764,6 +1017,17 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
       );
       continue;
     }
+    rawStocks[rawId] = DissRawStock(
+        id: rawId,
+        code: 'STD-STK-$ks',
+        kind: 'std',
+        name: 'Standard Stock Solution $ks',
+        weights: Map<String, double>.of(req.std.weights),
+        volumeMl: req.std.flaskMl,
+        auto: false,
+        fixed: true,
+        makeTimes: 1,
+        reps: 1);
     var src = rawId;
     for (var j = 0; j < dil.length; j++) {
       final d = dil[j];
@@ -771,9 +1035,10 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
       final prev = conc;
       conc = <String, double>{for (final a in act) a.id: (prev[a.id]! * d.aliquotMl) / d.toVolumeMl};
       final id = 'sol_std_${ks}_${j + 1}';
+      final code = last ? 'STD-$ks' : 'INT-${++intNo}';
       add(
         id: id,
-        code: last ? 'STD-$ks' : (dil.length == 2 ? 'INT-$ks' : 'INT-$ks.${j + 1}'),
+        code: code,
         name: last ? 'Standard solution $ks' : 'Standard dilution $ks.${j + 1}',
         group: last ? 'sst' : 'stock',
         role: last ? 'std' : 'inter',
@@ -789,18 +1054,25 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
         level: null,
         prepNote: last && k == 1 && p.stabOn ? 'Kept and re-injected for Solution Stability evaluation.' : '',
       );
-      addUser(src, last ? 'STD-$ks' : 'INT-$ks', d.aliquotMl, 1);
+      addUser(src, code, d.aliquotMl, 1);
       src = id;
     }
   }
 
   // ---- specificity ----------------------------------------------------------------------------------------------
+  final many = strengths.length > 1;
   if (p.specOn) {
-    for (var k = 0; k < strengths.length; k++) {
-      final s = strengths[k];
+    final numbered = strengths.where((s) => placeboOf(s) != null).length > 1;
+    var placeboNo = 0;
+    for (final s in strengths) {
+      final pl = placeboOf(s);
+      if (pl == null) {
+        warnings.add('Placebo for ${s.name}: enter average unit weight in step 2.');
+        continue;
+      }
       add(
         id: 'sol_${++seq}',
-        code: 'PLACEBO-${k + 1}',
+        code: numbered ? 'PLACEBO-${++placeboNo}' : 'PLACEBO',
         name: 'Placebo — ${s.name}',
         group: 'spec',
         role: 'placebo',
@@ -808,7 +1080,7 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
         vessel: true,
         dilutionFactor: dilF(s),
         note: noteFor(s),
-        components: [DissComponent(mg: placeboOf(s), matrix: 'placebo', strengthId: s.id)],
+        components: [DissComponent(mg: pl, matrix: 'placebo', strengthId: s.id)],
         targets: {},
         concentrations: {},
         reps: 1,
@@ -820,97 +1092,84 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
   }
 
   // ---- linearity ------------------------------------------------------------------------------------------------
-  final linLevels = parseLevels(p.linLevelsStr);
+  var linLevels = parseLevels(p.linLevelsStr).toSet().toList()..sort((a, b) => a.compareTo(b));
   final t100 = targetOf(val, 100);
-  DissRawStock? linStock;
   if (p.linOn && linLevels.isNotEmpty) {
-    final opts = _volumeOptions(g);
-    final flasksAll = g.flasks.where((f) => f <= g.maxFlaskMl).toList()..sort((a, b) => a.compareTo(b));
     final a0 = act[0];
-    _Try tryStock(double S, double d) {
-      final w = <String, double>{};
-      for (final a in act) {
-        w[a.id] = _r1((t100[a.id]! * d * S) / 1000 / eff[a.id]!);
-      }
-      final sc = (w[a0.id]! * eff[a0.id]! * 1000) / S;
-      final levelOpts = linLevels.map((lv) {
-        final tgt = (t100[a0.id]! * lv) / 100;
-        final o = <_LOpt>[];
-        for (final F in flasksAll) {
-          for (final e in opts.entries) {
-            final v = e.key;
-            final t = e.value;
-            final err = ((v * sc) / F - tgt).abs() / tgt * 100;
-            if (err <= g.tol + 1e-9) o.add(_LOpt(F, v, t, err));
-          }
+    // widen the range so every strength's own levels are on the curve
+    final lo = linLevels.first, hi = linLevels.last;
+    final added = <double>[];
+    final why = <String>[];
+    for (final s in strengths) {
+      if (s.id == val.id) continue;
+      final ratio = targetOf(s, 100)[a0.id]! / or(t100[a0.id], 1);
+      for (final end in [(lo, 'lowest'), (hi, 'highest')]) {
+        final x = jsRound(end.$1 * ratio);
+        if (x > 0 && (end.$2 == 'lowest' ? x < lo : x > hi) && !added.contains(x)) {
+          added.add(x);
+          why.add('${_num(x)}% (${end.$2} level for ${s.name})');
         }
-        return o;
-      }).toList();
-      final cnt = <double, double>{};
-      for (final F in flasksAll) {
-        cnt[F] = levelOpts.where((os) => os.any((o) => o.f == F && o.t <= 1)).length.toDouble();
       }
-      final mx = jsMax([0.0, ...cnt.values]);
-      final prim = jsMax([0.0, ...flasksAll.where((F) => cnt[F] == mx)]);
-      final picks = levelOpts.map((os) {
-        final ps = os.where((o) => o.f == prim && o.t <= 1).toList();
-        if (ps.isNotEmpty) return _best(ps, false);
-        return _best(os, true);
-      }).toList();
-      return _Try(w, picks, picks.every((x) => x != null));
     }
+    if (added.isNotEmpty) {
+      linLevels = {...linLevels, ...added}.toList()..sort((a, b) => a.compareTo(b));
+      notes.add("Linearity widened to ${_num(linLevels.first)}–${_num(linLevels.last)}% of ${val.name} so every strength's own levels are on the curve: added ${why.join(', ')}.");
+    }
+    final plan = _planLinearity(act: act, eff: eff, t100: t100, levels: linLevels, g: g, overrides: overrides);
+    if (plan != null) {
+      final s = plan.stockMl;
+      final w = plan.w;
+      rawStocks['raw_LS-1'] =
+          DissRawStock(id: 'raw_LS-1', code: 'LIN-STK-1', kind: 'lin', name: 'Linearity Stock Solution 1', weights: w, volumeMl: s, auto: false, fixed: true, makeTimes: 1, reps: 1);
+      final chain = <String>['Stock Solution 1: ${_num(w[a0.id]!)} mg in ${_num(s)} mL'];
+      var mainSrc = 'raw_LS-1';
+      var mainConc = <String, double>{for (final a in act) a.id: (w[a.id]! * eff[a.id]! * 1000) / s};
+      var lowSrc = mainSrc;
+      var lowConc = mainConc;
+      var stockNo = 1;
+      final lowTaken = <double>[for (final x in plan.picks) if (x.low) x.v];
+      void diluted(String id, _Dil d, String src, int srcNo, Map<String, double> conc, double taken, bool forLow) {
+        final no = ++stockNo;
+        add(
+          id: id,
+          code: 'LIN-STK-$no',
+          name: 'Linearity Stock Solution $no',
+          group: 'stock',
+          role: 'inter',
+          finalVolume: d.toVolume,
+          vessel: false,
+          dilutionFactor: 1,
+          note: '',
+          components: [DissComponent(src: src, vol: d.aliquot, pipette: _pipetteLabel(d.aliquot, g))],
+          targets: {},
+          concentrations: conc,
+          reps: 1,
+          locked: false,
+          level: null,
+          prepNote: '${_num(d.aliquot)} mL of Linearity Stock Solution $srcNo diluted to ${_num(d.toVolume)} mL${forLow ? ', for the low levels' : ''}.',
+        ).makeTimes = _flasksFor(taken, d.toVolume);
+        addUser(src, 'LIN-STK-$no', d.aliquot, solutions[id]!.makeTimes);
+        chain.add('Stock Solution $no: ${_num(d.aliquot)} → ${_num(d.toVolume)} mL${forLow ? ', for the low levels' : ''}');
+      }
 
-    final pref = <List<double>>[];
-    final sOpts = truthy(overrides.linStockVolumeMl) ? [overrides.linStockVolumeMl!] : <double>[5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
-    final dOpts = truthy(overrides.linStockFactor) ? [overrides.linStockFactor!] : <double>[2, 4, 5, 10, 20, 25, 40, 50, 100];
-    const first = <List<double>>[
-      [50, 20], [100, 10], [50, 25], [50, 10], [100, 20], [20, 20], [25, 20], [100, 25], [200, 10], [200, 20], [50, 5], [100, 5], [500, 5], [20, 100]
-    ];
-    for (final sd in first) {
-      if (sOpts.contains(sd[0]) && dOpts.contains(sd[1])) pref.add([sd[0], sd[1]]);
-    }
-    for (final S in sOpts) {
-      for (final d in dOpts) {
-        if (!pref.any((x) => x[0] == S && x[1] == d)) pref.add([S, d]);
+      if (plan.pre != null) {
+        final d = plan.pre!;
+        mainConc = <String, double>{for (final a in act) a.id: (mainConc[a.id]! * d.aliquot) / d.toVolume};
+        final taken = plan.picks.where((x) => !x.low).fold(plan.low?.aliquot ?? 0.0, (t, x) => t + x.v);
+        diluted('sol_lin_dil', d, mainSrc, 1, mainConc, taken, false);
+        mainSrc = 'sol_lin_dil';
       }
-    }
-    bool inRangeOf(_Try r) => act.every((a) => r.w[a.id]! >= g.apiMin - 1e-9 && r.w[a.id]! <= g.apiMax + 1e-9);
-    double? chosenS;
-    _Try? chosenR;
-    for (final sd in pref) {
-      final S = sd[0];
-      final d = sd[1];
-      if (!(S <= jsMax([g.maxFlaskMl, 1000.0]))) continue;
-      final r = tryStock(S, d);
-      if (r.ok && inRangeOf(r)) {
-        chosenS = S;
-        chosenR = r;
-        break;
-      }
-    }
-    if (chosenR == null) {
-      for (final sd in pref) {
-        final r = tryStock(sd[0], sd[1]);
-        if (inRangeOf(r)) {
-          chosenS = sd[0];
-          chosenR = r;
-          break;
-        }
-      }
-    }
-    if (chosenR != null && chosenR.ok) {
-      final S = chosenS!;
-      final r = chosenR;
-      final ls = DissRawStock(id: 'raw_LS-1', code: 'LIN-STK-1', kind: 'lin', name: 'Linearity Stock Solution 1', weights: r.w, volumeMl: S, auto: false, fixed: true, makeTimes: 1, reps: 1);
-      linStock = ls;
-      rawStocks[ls.id] = ls;
-      final sconc = <String, double>{};
-      for (final a in act) {
-        sconc[a.id] = (r.w[a.id]! * eff[a.id]! * 1000) / S;
+      if (plan.low != null) {
+        final d = plan.low!;
+        lowConc = <String, double>{for (final a in act) a.id: (mainConc[a.id]! * d.aliquot) / d.toVolume};
+        diluted('sol_lin_dil2', d, mainSrc, stockNo, lowConc, lowTaken.fold(0.0, (t, v) => t + v), true);
+        lowSrc = 'sol_lin_dil2';
       }
       for (var k = 0; k < linLevels.length; k++) {
         final lv = linLevels[k];
-        final pk = r.picks[k]!;
+        final pk = plan.picks[k];
+        final src = pk.low ? lowSrc : mainSrc;
+        final conc = pk.low ? lowConc : mainConc;
         add(
           id: 'lin_lvl_${k + 1}',
           code: 'LIN-${k + 1}',
@@ -921,31 +1180,36 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
           vessel: false,
           dilutionFactor: 1,
           note: '',
-          components: [DissComponent(src: ls.id, vol: pk.v, pipette: _pipetteLabel(pk.v, g))],
+          components: [DissComponent(src: src, vol: pk.v, pipette: _pipetteLabel(pk.v, g))],
           targets: {for (final a in act) a.id: (t100[a.id]! * lv) / 100},
-          concentrations: {for (final a in act) a.id: (pk.v * sconc[a.id]!) / pk.f},
+          concentrations: {for (final a in act) a.id: (pk.v * conc[a.id]!) / pk.f},
           reps: 1,
           locked: false,
           level: lv,
           prepNote: null,
         );
-        addUser(ls.id, 'LIN-${k + 1}', pk.v, 1);
+        addUser(src, 'LIN-${k + 1}', pk.v, 1);
       }
-      notes.add('Linearity: ${linLevels.length} levels, all within ${_num(g.tol)}% — Stock Solution 1: ${_num(r.w[a0.id]!)} mg in ${_num(S)} mL.');
-      if (act.any((a) => r.w[a.id]! > g.apiMax)) {
-        warnings.add('Linearity Stock Solution 1 (LIN-STK-1): ${_num(r.w[a0.id]!)} mg ${a0.name} in ${_num(S)} mL exceeds maximum API weight (${_num(g.apiMax)} mg) — check solubility.');
+      notes.add('Linearity: ${linLevels.length} levels, all within ${jsToFixed(g.tol, 0)}% — ${chain.join('; ')}.');
+      final over = act.where((a) => w[a.id]! > g.apiMax).toList();
+      if (over.isNotEmpty) {
+        warnings.add(
+            'Linearity Stock Solution 1 (LIN-STK-1): ${over.map((a) => '${_num(w[a.id]!)} mg ${a.name}').join(', ')} in ${_num(s)} mL exceeds maximum API weight (${_num(g.apiMax)} mg) — check solubility.');
+      }
+      final lim = jsMax([g.apiMin, g.balMin ?? 0]);
+      final under = act.where((a) => w[a.id]! < lim - 1e-9).toList();
+      if (under.isNotEmpty) {
+        warnings.add(
+            'Linearity Stock Solution 1 (LIN-STK-1): ${under.map((a) => '${_num(w[a.id]!)} mg ${a.name}').join(', ')} is below minimum weight (${_num(lim)} mg) even with a dilution step.');
       }
     } else {
-      final mn = jsMin(linLevels);
-      final mxl = jsMax(linLevels);
-      warnings.add('Linearity: no combination of your pipettes and flasks reaches every level from ${_num(mn)}% to ${_num(mxl)}% within ${_num(g.tol)}% — add a smaller pipette or a larger flask, or narrow the levels.');
+      warnings.add(
+          'Linearity: no combination of your pipettes and flasks reaches every level from ${_num(linLevels.first)}% to ${_num(linLevels.last)}% within ${jsToFixed(g.tol, 0)}% — add a smaller pipette or a larger flask, or narrow the levels.');
     }
-    if (jsMin(linLevels) > dis.qPct - 30) {
-      warnings.add('Linearity starts at ${_num(jsMin(linLevels))}% — above Q − 30% (${_num(dis.qPct - 30)}%).');
+    if (linLevels.first > dis.qPct - 30) {
+      warnings.add('Linearity starts at ${_num(linLevels.first)}% — above Q − 30% (${_num(dis.qPct - 30)}%).');
     }
   }
-  // ignore: unused_local_variable
-  final _ = linStock;
 
   // ---- method / intermediate precision -------------------------------------------------------------------------
   void vessel(String code, String name, String group, DissStrengthIn s, double reps, String? prepNote) {
@@ -964,7 +1228,7 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
       components: [DissComponent(matrix: 'unit', strengthId: s.id, units: 1)],
       targets: tt,
       concentrations: Map<String, double>.of(tt),
-      reps: reps,
+      reps: jsMax([1.0, reps]),
       locked: false,
       level: null,
       prepNote: prepNote,
@@ -972,7 +1236,7 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
   }
 
   void perStr(bool on, String base, String label, double n, String group) {
-    if (on) {
+    if (on && many) {
       for (var k = 0; k < strengths.length; k++) {
         vessel('$base-${k + 1}', '$label — ${strengths[k].name}', group, strengths[k], n, null);
       }
@@ -996,8 +1260,15 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
     if (accLevels.isNotEmpty) {
       for (final s in strengths) {
         if (s.id == val.id) continue;
+        if (placeboOf(s) == null) {
+          warnings.add('Accuracy corner for ${s.name}: enter its average unit weight or placebo weight in step 2.');
+          continue;
+        }
+        // the stronger strength is checked at the top of the range, the weaker one at the bottom
+        final a0 = act[0].id;
+        final lv = or(s.labelClaim[a0], 0) > or(val.labelClaim[a0], 0) ? accLevels.last : accLevels.first;
         n += 1;
-        accItems.add(_AccItem('ACC-$n', 'Accuracy corner — ${s.name} (${_s(accLevels[0])}%)', 'acc', s, accLevels[0], p.accReps));
+        accItems.add(_AccItem('ACC-$n', 'Accuracy corner — ${s.name} (${_s(lv)}%)', 'acc', s, lv, p.accReps));
       }
     }
   }
@@ -1008,7 +1279,14 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
   }
 
   final accSpike = p.accMode != 'weigh';
+  final lim = jsMax([g.apiMin, g.balMin ?? 0]);
   if (accItems.isNotEmpty) {
+    // placebo of the unit that goes into the vessel (left out when it cannot be worked out)
+    List<DissComponent> placeboPart(DissStrengthIn s) {
+      final pl = placeboOf(s);
+      return pl == null ? [] : [DissComponent(mg: pl, matrix: 'placebo', strengthId: s.id)];
+    }
+
     if (!accSpike) {
       for (final it in accItems) {
         final w = <String, double>{};
@@ -1016,7 +1294,8 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
         final tg = targetOf(it.s, it.level);
         for (final a in act) {
           final inVessel = (or(it.s.labelClaim[a.id], 0) * it.level) / 100;
-          w[a.id] = jsRound((inVessel / eff[a.id]!) * 100 + 1e-9) / 100;
+          final mg = inVessel / eff[a.id]!;
+          w[a.id] = mg < 10 ? jsRound(mg * 100 + 1e-9) / 100 : _r1(mg);
           conc[a.id] = ((w[a.id]! * eff[a.id]!) / med) * 1000 * dilF(it.s);
         }
         add(
@@ -1029,7 +1308,7 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
           vessel: true,
           dilutionFactor: dilF(it.s),
           note: noteFor(it.s),
-          components: [DissComponent(mg: placeboOf(it.s), matrix: 'placebo', strengthId: it.s.id), ...act.map((a) => DissComponent(weigh: a.id, mg: w[a.id]))],
+          components: [...placeboPart(it.s), ...act.map((a) => DissComponent(weigh: a.id, mg: w[a.id]))],
           targets: tg,
           concentrations: conc,
           reps: it.reps,
@@ -1037,96 +1316,110 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
           level: it.level,
           prepNote: null,
         );
-        if (it.group == 'acc') {
+        if (it.group == 'acc' || !p.accOn) {
           for (final a in act) {
-            final lim = g.balMin != null ? jsMax([g.apiMin, g.balMin!]) : g.apiMin;
             if (w[a.id]! < lim - 1e-9) {
-              warnings.add('Accuracy ${_num(it.level)}% (${it.s.name}): ${_num(w[a.id]!)} mg ${a.name} weighed into the vessel is below the minimum weight (${jsToFixed(lim, 1)} mg) — consider "Spike from stock" mode.');
-            } else if (w[a.id]! > g.apiMax + 1e-9) {
-              warnings.add('Accuracy ${_num(it.level)}% (${it.s.name}): ${_num(w[a.id]!)} mg ${a.name} weighed into the vessel exceeds the maximum weight (${_num(g.apiMax)} mg).');
+              warnings.add('Accuracy ${_num(it.level)}% (${it.s.name}): ${jsToFixed(w[a.id]!, 1)} mg ${a.name} weighed into the vessel is below the minimum weight (${jsToFixed(lim, 1)} mg) — consider "Spike from stock" mode.');
             }
           }
         }
       }
       notes.add("Accuracy/Range: API weighed directly into the vessel together with one unit's placebo.");
     } else {
-      // spiked from one accuracy stock; each level = one pipette
-      final opts = _volumeOptions(g);
+      // spiked from an accuracy stock; each level = one pipette, a diluted second stock where stock 1 cannot do it
       final a0 = act[0];
       double claimRatio(DissStrengthIn s) => or(s.labelClaim[a0.id], 0) / or(val.labelClaim[a0.id], 1);
-      final vols = opts.entries.where((e) => e.value == 0).map((e) => e.key).where((v) => v >= 1 && v <= 10).toList();
-      double v100 = or(overrides.accPipette100Ml, 0);
-      if (!truthy(v100)) {
-        double best = -1;
-        for (final cand in vols.isNotEmpty ? vols : <double>[4]) {
-          final exact = accItems.where((it) => opts[jsFixedNum((it.level / 100) * cand * claimRatio(it.s), 3)] == 0).length;
-          final score = exact * 100 - (cand - 4).abs();
-          if (score > best) {
-            best = score;
-            v100 = cand;
-          }
-        }
-      }
-      final aliq = accItems.map((it) {
-        final want = (it.level / 100) * v100 * claimRatio(it.s);
-        var vv = jsFixedNum(want, 3);
-        if (!opts.containsKey(vv)) {
-          var b = double.infinity;
-          for (final e in opts.entries) {
-            if (e.value == 0 && (e.key - want).abs() < b) {
-              b = (e.key - want).abs();
-              vv = e.key;
-            }
-          }
-        }
-        return vv;
-      }).toList();
-      double totalTaken = 0;
+      final rel = [for (final it in accItems) (it.level / 100) * claimRatio(it.s)];
+      final plan = _planAccuracy(rel, g, or(overrides.accPipette100Ml, 0));
+      final v100 = plan.v100;
+      final d2 = plan.dil;
+      final used2 = plan.takes.any((t) => t.second);
+      double taken2 = 0;
+      double taken1 = 0;
       for (var k = 0; k < accItems.length; k++) {
-        totalTaken = totalTaken + aliq[k] * accItems[k].reps;
-      }
-      Map<String, double> wPer(double V) => <String, double>{for (final a in act) a.id: _r1((or(val.labelClaim[a.id], 0) / eff[a.id]! / v100) * V)};
-      final fl = g.flasks.where((f) => f <= g.maxFlaskMl).toList()..sort((a, b) => a.compareTo(b));
-      double flasksNeeded(double V) => jsMax([1.0, (totalTaken / (0.9 * V) - 1e-9).ceilToDouble()]);
-      double V = or(overrides.accStockVolumeMl, 0);
-      if (!truthy(V)) {
-        final ok = fl.where((f) {
-          final wp = wPer(f);
-          return act.every((a) => wp[a.id]! <= g.apiMax + 1e-9);
-        }).toList();
-        if (ok.isNotEmpty) {
-          V = jsMax(ok);
+        final v = plan.takes[k].v * accItems[k].reps;
+        if (plan.takes[k].second) {
+          taken2 += v;
         } else {
-          double? found;
-          for (final f in fl) {
-            if (flasksNeeded(f) == 1) {
-              found = f;
-              break;
-            }
-          }
-          V = found ?? jsMax([...fl, 10.0]);
+          taken1 += v;
         }
       }
-      final accW = wPer(V);
-      final mk = flasksNeeded(V);
-      rawStocks['raw_AS-1'] = DissRawStock(id: 'raw_AS-1', code: 'ACC-STK-1', kind: 'acc', name: 'Accuracy Stock Solution 1', weights: accW, volumeMl: V, auto: false, fixed: true, makeTimes: mk, reps: 1);
-      final sc = <String, double>{for (final a in act) a.id: (accW[a.id]! * eff[a.id]!) / V};
+      final mk2 = used2 ? _flasksFor(taken2, d2!.toVolume) : 1.0;
+      if (used2) taken1 += d2!.aliquot * mk2;
+      Map<String, double> wPer(double v) => <String, double>{for (final a in act) a.id: _r1((or(val.labelClaim[a.id], 0) / eff[a.id]! / v100) * v)};
+      final cap = jsMax([g.maxFlaskMl, 20.0]);
+      final all = g.flasks.where((f) => f > 0).toList()..sort((a, b) => a.compareTo(b));
+      final fl = all.where((f) => f <= cap).toList();
+      if (fl.isEmpty && all.isNotEmpty) fl.add(all.first);
+      bool under(double f) => act.any((a) => wPer(f)[a.id]! < lim - 1e-9);
+      var bigV = or(overrides.accStockVolumeMl, 0);
+      var tooSmall = false;
+      if (!truthy(bigV)) {
+        final ok = fl.where((f) => act.every((a) => wPer(f)[a.id]! <= g.apiMax + 1e-9)).toList();
+        if (ok.isNotEmpty) {
+          bigV = jsMax(ok);
+        } else {
+          final one = fl.where((f) => _flasksFor(taken1, f) == 1);
+          bigV = one.isNotEmpty ? one.first : jsMax([...fl, 10.0]);
+        }
+        if (under(bigV)) {
+          final up = all.where((f) => f > bigV && f <= jsMax([g.maxFlaskMl, 200.0])).toList();
+          final enough = up.where((f) => !under(f)).toList();
+          if (enough.isNotEmpty) {
+            bigV = enough.first;
+          } else {
+            if (up.isNotEmpty) bigV = up.last;
+            tooSmall = true;
+          }
+        }
+      }
+      final accW = wPer(bigV);
+      final mk = _flasksFor(taken1, bigV);
+      rawStocks['raw_AS-1'] = DissRawStock(id: 'raw_AS-1', code: 'ACC-STK-1', kind: 'acc', name: 'Accuracy Stock Solution 1', weights: accW, volumeMl: bigV, auto: false, fixed: true, makeTimes: mk, reps: 1);
+      final sc = <String, double>{for (final a in act) a.id: (accW[a.id]! * eff[a.id]!) / bigV};
+      if (used2) {
+        add(
+          id: 'sol_acc_dil',
+          code: 'ACC-STK-2',
+          name: 'Accuracy Stock Solution 2',
+          group: 'stock',
+          role: 'inter',
+          finalVolume: d2!.toVolume,
+          vessel: false,
+          dilutionFactor: 1,
+          note: '',
+          components: [DissComponent(src: 'raw_AS-1', vol: d2.aliquot, pipette: _pipetteLabel(d2.aliquot, g))],
+          targets: {},
+          concentrations: {for (final a in act) a.id: (sc[a.id]! * 1000 * d2.aliquot) / d2.toVolume},
+          reps: 1,
+          locked: false,
+          level: null,
+          prepNote:
+              '${_num(d2.aliquot)} mL of Accuracy Stock Solution 1 diluted to ${_num(d2.toVolume)} mL, for the levels that cannot be one pipette of Stock Solution 1 (below ${_num(_minPipette(g))} mL, or no pipette within 5%).',
+        ).makeTimes = mk2;
+        addUser('raw_AS-1', 'ACC-STK-2', d2.aliquot, mk2);
+      }
       final off = <String>[];
+      var over5 = false;
       for (var k = 0; k < accItems.length; k++) {
         final it = accItems[k];
-        final conc = <String, double>{for (final a in act) a.id: (aliq[k] * sc[a.id]!) / med * 1000 * dilF(it.s)};
-        final tg0 = targetOf(it.s, it.level);
-        final actual = or(conc[a0.id]! / (tg0[a0.id]! / it.level), 0);
-        final isOff = (actual - it.level).abs() / it.level * 100 > g.tol + 1e-9;
+        final take = plan.takes[k];
+        final ratio = take.second ? d2!.ratio : 1.0;
+        final conc = <String, double>{for (final a in act) a.id: (take.v * sc[a.id]!) / ratio / med * 1000 * dilF(it.s)};
+        final actual = take.v / ratio / (v100 * claimRatio(it.s)) * 100;
+        final dev = (actual - it.level).abs() / it.level * 100;
+        final isOff = dev > 0.05;
         var code = it.code;
         var name = it.name;
         var level = it.level;
-        if (isOff && it.group == 'range') {
-          level = jsRound(actual * 10) / 10;
-          code = 'RNG-${_num(level)}';
-          name = 'Range — ${_num(level)}% level';
+        if (isOff) {
+          level = actual;
+          final shown = _num(jsRound(actual * 10) / 10);
+          if (it.group == 'range') code = 'RNG-$shown';
+          name = '${it.name} — made at $shown%';
+          off.add('${it.name} → $shown%');
+          if (dev > 5) over5 = true;
         }
-        final tg = targetOf(it.s, level);
         add(
           id: 'sol_${++seq}',
           code: code,
@@ -1137,69 +1430,62 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
           vessel: true,
           dilutionFactor: dilF(it.s),
           note: noteFor(it.s),
-          components: [DissComponent(mg: placeboOf(it.s), matrix: 'placebo', strengthId: it.s.id), DissComponent(src: 'raw_AS-1', vol: aliq[k])],
-          targets: tg,
+          components: [...placeboPart(it.s), DissComponent(src: take.second ? 'sol_acc_dil' : 'raw_AS-1', vol: take.v, pipette: _pipetteLabel(take.v, g))],
+          targets: targetOf(it.s, level),
           concentrations: conc,
           reps: it.reps,
           locked: false,
           level: level,
           prepNote: null,
         );
-        addUser('raw_AS-1', code, aliq[k], it.reps);
-        if (isOff) off.add('${it.name} → ${_num(jsRound(actual * 10) / 10)}%');
+        addUser(take.second ? 'sol_acc_dil' : 'raw_AS-1', code, take.v, it.reps);
       }
-      notes.add("Accuracy/Range: spiked from Accuracy Stock Solution 1, ${_num(v100)} mL = 100% of ${val.name}, one pipette per level, into the vessel with one unit's placebo.");
+      notes.add(
+          "Accuracy/Range: spiked from Accuracy Stock Solution 1, ${_num(v100)} mL = 100% of ${val.name}, one pipette per level, into the vessel with one unit's placebo.${used2 ? ' Levels that cannot be one pipette of it are taken from Accuracy Stock Solution 2 (${_num(d2!.aliquot)} → ${_num(d2.toVolume)} mL).' : ''}");
       if (off.isNotEmpty) {
         notes.add('Accuracy levels made off nominal so each is a single volumetric pipette (recovery is calculated against the amount added): ${off.join('; ')}.');
-        warnings.add('Accuracy: some levels could not be made within ${_num(g.tol)}% with one volumetric pipette — check the levels marked "made at".');
       }
-      if (act.any((a) => accW[a.id]! > g.apiMax)) {
+      final over = act.where((a) => accW[a.id]! > g.apiMax).toList();
+      if (over.isNotEmpty) {
+        final vessel = [for (final it in accItems) for (final a in act) _r1(or(it.s.labelClaim[a.id], 0) * it.level / 100 / eff[a.id]!)];
+        final inRange = vessel.every((x) => x >= lim - 1e-9 && x <= g.apiMax + 1e-9);
+        final tail = inRange
+            ? ' Each vessel would need ${_num(jsMin(vessel))}–${_num(jsMax(vessel))} mg, which is inside your weighing range, so "Weigh API into vessel" avoids the stock altogether.'
+            : ' A larger 100 % pipette would make the stock weaker, but not lighter: the total weighed is set by the levels and replicates.';
         warnings.add(
-            'Accuracy Stock Solution 1 (ACC-STK-1): ${act.map((a) => '${_num(accW[a.id]!)} mg ${a.name}').join(', ')} in ${_num(V)} mL (${act.map((a) => '${_num(accW[a.id]! / V)} mg/mL ${a.name}').join(', ')}) exceeds your maximum weight (${_num(g.apiMax)} mg) — check that it dissolves completely in the medium.');
+            'Accuracy Stock Solution 1 (ACC-STK-1): ${over.map((a) => '${_num(accW[a.id]!)} mg ${a.name}').join(', ')} in ${_num(bigV)} mL (${act.map((a) => '${jsFixedStr(accW[a.id]! / bigV, 2)} mg/mL ${a.name}').join(', ')}) exceeds your maximum weight (${_num(g.apiMax)} mg) — check that it dissolves completely in the medium.$tail');
       }
-      final spike = jsMax(aliq);
-      if (spike > 0.02 * med) {
-        warnings.add('Accuracy spike volume ${_num(spike)} mL is more than 2% of the ${_num(med)} mL medium. Each vessel is filled with that much less medium so the volume stays correct, but the stock solvent becomes part of the medium — check it does not change the dissolution conditions.');
+      if (tooSmall) {
+        final small = act.where((a) => accW[a.id]! < lim - 1e-9);
+        warnings.add('Accuracy Stock Solution 1 (ACC-STK-1): ${small.map((a) => '${_num(accW[a.id]!)} mg ${a.name}').join(', ')} is below minimum weight (${_num(lim)} mg) even in the largest flask.');
       }
+      final big = (plan.takes.map((t) => t.v).where((v) => v > 0.02 * med).toSet().toList())..sort((a, b) => a.compareTo(b));
+      if (big.isNotEmpty) {
+        warnings.add('Accuracy spike volume ${big.map((v) => '${_num(v)} mL').join(', ')} is more than 2% of the ${_num(med)} mL medium. Each vessel is filled with that much less medium so the volume stays correct, but the stock solvent becomes part of the medium — check it does not change the dissolution conditions.');
+      }
+      if (over5) warnings.add('Accuracy: some levels could not be made within 5% with one volumetric pipette — check the levels marked "made at".');
     }
   }
 
   // ---- robustness / filter / stability -------------------------------------------------------------------------
   if (p.robOn) {
-    vessel('ROB-1', 'Robustness — dissolution parameters', 'rob', val, p.robDConds * p.robDUnits,
-        '${_s(p.robDConds)} conditions × ${_s(p.robDUnits)} unit${p.robDUnits == 1 ? '' : 's'} (${_s(p.robDConds * p.robDUnits)} vessels total).');
-    vessel('ROB-2', 'Robustness — chromatographic parameters', 'rob', val, p.robHConds * p.robHUnits,
-        '${_s(p.robHConds)} conditions × ${_s(p.robHUnits)} unit${p.robHUnits == 1 ? '' : 's'} (${_s(p.robHConds * p.robHUnits)} vessels total).');
+    final d = p.robDConds * p.robDUnits;
+    final h = p.robHConds * p.robHUnits;
+    final both = d > 0 && h > 0;
+    if (d > 0) {
+      vessel(both ? 'ROB-1' : 'ROB', 'Robustness — dissolution parameters', 'rob', val, d,
+          '${_s(p.robDConds)} condition${p.robDConds == 1 ? '' : 's'} × ${_s(p.robDUnits)} unit${p.robDUnits == 1 ? '' : 's'} (${_s(d)} vessels total).');
+    }
+    if (h > 0) {
+      vessel(both ? 'ROB-2' : 'ROB', 'Robustness — chromatographic parameters', 'rob', val, h,
+          '${_s(p.robHConds)} condition${p.robHConds == 1 ? '' : 's'} × ${_s(p.robHUnits)} unit${p.robHUnits == 1 ? '' : 's'} (${_s(h)} vessels total).');
+    }
   }
   if (p.filtOn) {
     vessel('FILT', 'Filter study — dissolution sample', 'filt', val, p.filtUnits,
-        'Evaluate ${_s(p.filtFilters)} filters plus centrifuged control (${_s(p.filtUnits)} vessel${p.filtUnits == 1 ? '' : 's'}).');
+        'Evaluate ${_s(p.filtFilters)} filter${p.filtFilters == 1 ? '' : 's'} plus centrifuged control (${_s(p.filtUnits)} vessel${p.filtUnits == 1 ? '' : 's'}).');
   }
   if (p.stabOn) vessel('STAB', 'Solution stability — dissolution sample', 'stab', val, 1, null);
-
-  // ---- derived tables ------------------------------------------------------------------------------------------
-  final vessels = solutions.values.where((s) => s.vessel);
-  final vesselsPerGroup = <String, double>{};
-  for (final s in vessels) {
-    vesselsPerGroup[s.group] = (vesselsPerGroup[s.group] ?? 0) + s.reps * s.makeTimes;
-  }
-  double totalVessels = 0;
-  for (final x in vesselsPerGroup.values) {
-    totalVessels = totalVessels + x;
-  }
-  final flasksPerGroup = <String, double>{};
-  for (final s in solutions.values) {
-    if (!s.vessel && (s.group == 'sst' || s.group == 'lin')) flasksPerGroup[s.group] = (flasksPerGroup[s.group] ?? 0) + 1;
-  }
-  final summary = DissSummary(
-    totalVessels: totalVessels,
-    totalRuns: (totalVessels / jsMax([1.0, dis.vesselsPerBath])).ceilToDouble(),
-    vesselsPerBath: dis.vesselsPerBath,
-    mediumLitres: (totalVessels * med) / 1000,
-    mediumPrepLitres: (totalVessels * med * 1.1) / 1000,
-    vesselsPerGroup: vesselsPerGroup,
-    flasksPerGroup: flasksPerGroup,
-  );
 
   // stock volume check (std stocks, intermediates, linearity / accuracy stocks)
   final volumeCheck = <DissVolumeCheck>[];
@@ -1227,23 +1513,64 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
   }
 
   for (final rs in rawStocks.values) {
-    if (rs.kind == 'std') {
-      checkOne(rs.id, rs.code, rs.name, rs.volumeMl, 1);
-    } else if (rs.kind == 'acc') {
-      checkOne(rs.id, rs.code, rs.name, rs.volumeMl, rs.makeTimes);
-    } else {
-      checkOne(rs.id, rs.code, rs.name, rs.volumeMl, 1);
+    if (rs.kind != 'acc') {
+      double taken = 0;
+      for (final u in volUsers[rs.id] ?? const <_User>[]) {
+        taken = taken + u.vol * u.times;
+      }
+      rs.makeTimes = _flasksFor(taken, rs.volumeMl);
+      if (rs.makeTimes > 1) notes.add('${rs.code} (${rs.name}): ${jsToFixed(taken, 1)} mL needed — prepare ${_s(rs.makeTimes)} flasks.');
     }
+    checkOne(rs.id, rs.code, rs.name, rs.volumeMl, rs.makeTimes);
   }
   for (final s in solutions.values) {
-    if (s.role == 'inter') checkOne(s.id, s.code, s.name, s.finalVolume, 1);
+    if (s.role != 'inter') continue;
+    if (s.id.startsWith('sol_std')) {
+      double taken = 0;
+      for (final u in volUsers[s.id] ?? const <_User>[]) {
+        taken = taken + u.vol * u.times;
+      }
+      s.makeTimes = _flasksFor(taken, s.finalVolume);
+    }
+    checkOne(s.id, s.code, s.name, s.finalVolume, s.makeTimes);
   }
+
+  // ---- derived tables ------------------------------------------------------------------------------------------
+  final vessels = solutions.values.where((s) => s.vessel);
+  final vesselsPerGroup = <String, double>{};
+  for (final s in vessels) {
+    vesselsPerGroup[s.group] = (vesselsPerGroup[s.group] ?? 0) + s.reps * s.makeTimes;
+  }
+  double totalVessels = 0;
+  for (final x in vesselsPerGroup.values) {
+    totalVessels = totalVessels + x;
+  }
+  final flasksPerGroup = <String, double>{};
+  for (final s in solutions.values) {
+    if (!s.vessel) flasksPerGroup[s.group] = (flasksPerGroup[s.group] ?? 0) + s.makeTimes;
+  }
+  final perBath = jsMax([1.0, dis.vesselsPerBath]);
+  final summary = DissSummary(
+    totalVessels: totalVessels,
+    totalRuns: (totalVessels / perBath).ceilToDouble(),
+    vesselsPerBath: perBath,
+    mediumLitres: (totalVessels * med) / 1000,
+    mediumPrepLitres: (totalVessels * med * 1.1) / 1000,
+    vesselsPerGroup: vesselsPerGroup,
+    flasksPerGroup: flasksPerGroup,
+  );
 
   final standardMaterials = <DissStdMaterial>[];
   for (final rs in rawStocks.values) {
     for (final a in act) {
       final w = rs.weights[a.id] ?? 0;
       standardMaterials.add(DissStdMaterial(activeId: a.id, activeName: a.name, usage: '${rs.code} ${rs.name}', weighMg: w, nPreps: rs.makeTimes, totalMg: w * rs.makeTimes));
+    }
+  }
+  if (nStd > 0 && dil.isEmpty) {
+    for (final a in act) {
+      standardMaterials.add(DissStdMaterial(
+          activeId: a.id, activeName: a.name, usage: 'System suitability — standard solutions — weighed into flask', weighMg: null, nPreps: nStd, totalMg: nStd * or(req.std.weights[a.id], 0)));
     }
   }
   for (final grp in ['acc', 'range']) {
@@ -1278,8 +1605,8 @@ DissDesignResult solveDissDesign(DissDesignRequest req, {DissOverrides overrides
         if (c.matrix == 'placebo') pv = pv + sol.reps * sol.makeTimes;
       }
     }
-    return DissUnitsPlacebo(strengthId: s.id, strengthName: s.name, unitsCount: units, placeboVessels: pv, totalPlaceboMg: pv * placeboOf(s));
-  }).toList();
+    return DissUnitsPlacebo(strengthId: s.id, strengthName: s.name, unitsCount: units, placeboVessels: pv, totalPlaceboMg: pv * (placeboOf(s) ?? 0));
+  }).where((u) => u.unitsCount > 0 || u.placeboVessels > 0).toList();
 
   return DissDesignResult(
     glassware: g,

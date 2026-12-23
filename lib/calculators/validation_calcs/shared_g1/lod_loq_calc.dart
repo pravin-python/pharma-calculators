@@ -1,11 +1,11 @@
 /// ICH Q2 detection / quantitation limits from a calibration line: LOD = 3.3 sigma / S and LOQ = 10 sigma / S,
 /// with sigma either the residual standard deviation of the regression or the standard error of its y-intercept.
-/// Uses the same least-squares routine as the linearity engine.
+/// The fit and the default (residual SD) limits come from `engines/lod_loq.dart`, verified against the live lod_loq corpus.
 library;
 
 import 'dart:math' as math;
 
-import '../../../engines/linearity_assay.dart' show regress;
+import '../../../engines/lod_loq.dart' show lodLoqFit;
 
 enum SigmaBasis {
   residualSd('Residual SD of the regression (Sy/x)'),
@@ -58,28 +58,28 @@ const String msgBadSlope = 'The slope of the calibration line must be positive t
 /// Fits the line through ([conc], [response]) and works out the limits. Returns the result or an error message.
 ({LodLoqResult? result, String? error}) computeLodLoq(List<double> conc, List<double> response, SigmaBasis basis) {
   if (conc.length < 3) return (result: null, error: msgTooFewLevels);
-  final reg = regress(conc, response);
-  if (reg == null || reg.syx == null) return (result: null, error: msgTooFewLevels);
+  final reg = lodLoqFit(conc, response);
+  if (reg == null) return (result: null, error: msgTooFewLevels);
   if (reg.slope <= 0) return (result: null, error: msgBadSlope);
   final n = conc.length;
   final xMean = conc.reduce((a, b) => a + b) / n;
   final sxx = conc.fold<double>(0, (a, x) => a + (x - xMean) * (x - xMean));
   final sigma = switch (basis) {
-    SigmaBasis.residualSd => reg.syx!,
-    SigmaBasis.interceptSe => reg.syx! * math.sqrt(1 / n + xMean * xMean / sxx),
+    SigmaBasis.residualSd => reg.residualSd,
+    SigmaBasis.interceptSe => reg.residualSd * math.sqrt(1 / n + xMean * xMean / sxx),
   };
   return (
     result: LodLoqResult(
       points: [for (var i = 0; i < n; i++) CalibrationPoint(conc[i], response[i], reg.slope * conc[i] + reg.intercept)],
       slope: reg.slope,
       intercept: reg.intercept,
-      r: reg.r,
+      r: reg.correlation,
       r2: reg.r2,
-      syx: reg.syx!,
+      syx: reg.residualSd,
       rss: reg.rss,
       sigma: sigma,
-      lod: 3.3 * sigma / reg.slope,
-      loq: 10 * sigma / reg.slope,
+      lod: basis == SigmaBasis.residualSd ? reg.lod : 3.3 * sigma / reg.slope,
+      loq: basis == SigmaBasis.residualSd ? reg.loq : 10 * sigma / reg.slope,
     ),
     error: null,
   );

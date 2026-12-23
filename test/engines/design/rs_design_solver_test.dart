@@ -1,7 +1,12 @@
-// Parity test for lib/engines/design/rs_design_solver.dart against the TypeScript solver output (fixture `ts`),
-// plus the legacy corpus metrics (diff.js) computed for Dart vs `live` and TS vs `live`.
+// Tests lib/engines/design/rs_design_solver.dart against responses captured from the live server
+// (POST /v1/rs/design). The server is the reference; the earlier TypeScript port is no longer compared.
+//   test_fixtures/rs_design_server_cases.json.gz : {set, exact, request, live}; `exact` marks the cases whose
+//       whole response (all nine sections, 1e-9 relative on numbers) the solver reproduces.
+//   test_fixtures/rs_design_cases.json.gz        : the original 147 cases, scored with the older looser metric.
+// The match is partial: the floors below are what is reproduced today and must not drop.
 
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:labquants/engines/design/js_compat.dart';
@@ -102,54 +107,44 @@ void _accumulate(Map<String, int> st, Map exp, Map got) {
 
 Map<String, int> _emptyStats() => {for (final k in ['n', 'list', 'fv', 'comps', 'stocks', 'unc', 'conc', 'names', 'mat', 'bench', 'all', 'warn']) k: 0};
 
+Map _solve(Map request) => normalize(solveRs(RsRequest.fromJson(request)).toJson()) as Map;
+
 void main() {
-  final cases = loadCases('rs');
-  final dartOut = <Map>[];
-
-  test('fixture has 147 cases', () {
-    expect(cases.length, 147);
-  });
-
-  test('Dart output equals the TypeScript output for every case', () {
-    var ok = 0;
-    final fails = <String>[];
+  test('server corpus: every case marked exact is still reproduced', () {
+    final bytes = File('test_fixtures/rs_design_server_cases.json.gz').readAsBytesSync();
+    final cases = (jsonDecode(utf8.decode(gzip.decode(bytes))) as List).cast<Map<String, dynamic>>();
+    var exact = 0;
+    final lost = <String>[];
     for (var i = 0; i < cases.length; i++) {
       final c = cases[i];
-      final out = normalize(solveRs(RsRequest.fromJson(c['request'] as Map)).toJson()) as Map;
-      dartOut.add(out);
-      final d = firstDiff(out, c['ts']);
-      if (d == null && deepEq(out, c['ts'], ordered: true)) {
-        ok++;
-      } else {
-        fails.add('case $i (${c['set']}): ${d ?? 'key order'}');
+      final out = _solve(c['request'] as Map);
+      final live = c['live'] as Map;
+      final d = firstDiff({for (final k in live.keys) k: out[k]}, live);
+      if (d == null) {
+        exact++;
+      } else if (c['exact'] == true) {
+        lost.add('case $i (${c['set']}): $d');
       }
     }
     // ignore: avoid_print
-    print('RS parity: $ok/${cases.length}');
-    expect(fails, isEmpty);
-    expect(ok, 147);
+    print('RS server parity (whole response): $exact/${cases.length}');
+    expect(lost, isEmpty);
+    expect(exact, greaterThanOrEqualTo(299));
   });
 
-  test('corpus metrics (diff.js) Dart vs live equal TS vs live', () {
-    if (dartOut.length != cases.length) {
-      dartOut.clear();
-      for (final c in cases) {
-        dartOut.add(normalize(solveRs(RsRequest.fromJson(c['request'] as Map)).toJson()) as Map);
-      }
-    }
-    final stDart = _emptyStats();
-    final stTs = _emptyStats();
-    for (var i = 0; i < cases.length; i++) {
-      final live = cases[i]['live'];
-      if (live == null) continue;
-      _accumulate(stDart, live as Map, dartOut[i]);
-      _accumulate(stTs, live, cases[i]['ts'] as Map);
+  test('original 147-case corpus does not regress', () {
+    final st = _emptyStats();
+    for (final c in loadCases('rs')) {
+      final live = c['live'];
+      if (live != null) _accumulate(st, live as Map, _solve(c['request'] as Map));
     }
     // ignore: avoid_print
-    print('RS corpus metrics TS  : ${jsonEncode(stTs)}');
-    // ignore: avoid_print
-    print('RS corpus metrics Dart: ${jsonEncode(stDart)}');
-    expect(stDart, stTs);
+    print('RS original corpus metrics: ${jsonEncode(st)}');
+    expect(st['n'], 147);
+    const floors = {'list': 81, 'fv': 16, 'comps': 7, 'stocks': 68, 'unc': 8, 'conc': 7, 'names': 63, 'mat': 7, 'bench': 4, 'all': 7, 'warn': 35};
+    for (final e in floors.entries) {
+      expect(st[e.key], greaterThanOrEqualTo(e.value), reason: e.key);
+    }
   });
 
   test('defaultRsRequest solves and is self-consistent', () {

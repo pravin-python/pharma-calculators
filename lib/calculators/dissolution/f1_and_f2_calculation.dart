@@ -1,6 +1,7 @@
 /// f1 & f2 Calculation: difference (f1) and similarity (f2) factors between a reference and a test dissolution
-/// profile (3-12 time points, 6 / 12 / 24 dosage units, selectable time points, guidance limit), with the FDA
-/// similarity checks, a profile chart, study details and document control fields. Logic: `f1f2_calc.dart`.
+/// profile (3-12 time points, 6 / 12 / 24 dosage units, US FDA / EMA / manual point selection), with the
+/// compliance checks of the LabQuants f1f2 service, a profile chart, study details and document control fields.
+/// Logic: `f1f2_calc.dart` over `engines/f1f2.dart`.
 library;
 
 import 'package:flutter/material.dart';
@@ -15,7 +16,6 @@ import 'f1f2_sample_data.dart';
 
 const timePointChoices = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 const unitChoices = [6, 12, 24];
-const defaultGuidanceLimit = '85';
 
 class _Detail {
   _Detail(this.label, this.value);
@@ -33,12 +33,14 @@ class F1F2Screen extends StatefulWidget {
 class _State extends State<F1F2Screen> {
   String product = 'Sample Product', code = '', component = '', date = '', labelClaim = '100';
   String refBatch = 'REF-2026-001', testBatch = 'TEST-2026-001';
-  String analysedBy = '', sheetNo = '', effectiveDate = '', guidance = defaultGuidanceLimit;
+  String analysedBy = '', sheetNo = '', effectiveDate = '';
+  String mode = 'fda';
+  bool hours = false;
   List<_Detail> details = _defaultDetails();
   int units = 12;
   List<F1F2Row> rows = f1f2Blank(6, 12);
 
-  F1F2Result get result => computeF1F2(rows: rows, units: units, guidanceLimit: guidance);
+  F1F2Result get result => computeF1F2(rows: rows, mode: mode, hours: hours);
 
   void _example(int u) => setState(() {
         units = u;
@@ -51,7 +53,8 @@ class _State extends State<F1F2Screen> {
         labelClaim = '100';
         refBatch = 'REF-2026-001';
         testBatch = 'TEST-2026-001';
-        guidance = defaultGuidanceLimit;
+        mode = 'fda';
+        hours = false;
         details = _defaultDetails();
         units = 12;
         rows = f1f2Blank(6, 12);
@@ -74,7 +77,7 @@ class _State extends State<F1F2Screen> {
 
   void _export() {
     final r = result;
-    if (r.compared == 0) {
+    if (r.stats.every((s) => !s.$1.has && !s.$2.has)) {
       showToast(context, 'Enter data for the reference and test profiles to export.');
       return;
     }
@@ -89,17 +92,17 @@ class _State extends State<F1F2Screen> {
         ('Dosage units', '$units'),
         for (final d in details) if (d.value.isNotEmpty) (d.label, d.value),
       ]),
-      PdfSection.table('Mean dissolution (%)', ['Time (min)', 'Used', 'Reference mean', 'Reference % RSD', 'Test mean', 'Test % RSD'], [
+      PdfSection.table('Mean dissolution (%)', [hours ? 'Time (h)' : 'Time (min)', 'Used', 'Reference mean', 'Reference % RSD', 'Test mean', 'Test % RSD'], [
         for (var i = 0; i < rows.length; i++)
-          [rows[i].time, rows[i].selected ? 'Yes' : 'No', fmt(r.stats[i].$1.mean), fmt(r.stats[i].$1.rsd), fmt(r.stats[i].$2.mean), fmt(r.stats[i].$2.rsd)],
+          [rows[i].time, r.included[i] ? 'Yes' : 'No', fmt(r.stats[i].$1.mean), fmt(r.stats[i].$1.rsd), fmt(r.stats[i].$2.mean), fmt(r.stats[i].$2.rsd)],
       ]),
       PdfSection.keyValue('Factors', [
         ('Time points compared', '${r.compared}'),
-        ('f1 (difference factor)', '${fmt(r.f1)}  (${r.f1Status}, limit 0-15)'),
-        ('f2 (similarity factor)', '${fmt(r.f2)}  (${r.f2Status}, limit 50-100)'),
+        ('Guideline', r.guideline),
+        ('f1 (difference factor)', r.f1 == null ? '-' : '${fmt(r.f1!)}  (${r.f1Status}, limit 0-15)'),
+        ('f2 (similarity factor)', r.f2 == null ? '-' : '${fmt(r.f2!)}  (${r.f2Status}, limit 50-100)'),
       ]),
-      if (r.errors.isNotEmpty) PdfSection.text('Regulatory findings', r.errors.join('\n')),
-      if (r.warnings.isNotEmpty) PdfSection.text('Notes', r.warnings.join('\n')),
+      PdfSection.text('Compliance checks', [for (final c in r.checks) '${c.requirement}: ${c.details}'].join('\n')),
       PdfSection.keyValue('Document control', [('Analysed by', analysedBy), ('Sheet No.', sheetNo), ('Effective date', effectiveDate)]),
     ]);
   }
@@ -126,11 +129,11 @@ class _State extends State<F1F2Screen> {
             TextButton(onPressed: () => setState(() { for (final x in rows) { x.selected = true; } }), child: const Text('Select all')),
             TextButton(onPressed: () => setState(() { for (final x in rows) { x.selected = false; } }), child: const Text('Deselect all')),
           ]),
-          subtitle: 'Use the checkboxes to choose which time points enter the factors.',
-          child: F1F2DataTable(rows: rows, units: units, reference: true, stats: [for (final s in r.stats) s.$1], onChanged: () => setState(() {})),
+          subtitle: 'Use the checkboxes to choose the time points in Manual mode; US FDA and EMA pick them automatically.',
+          child: F1F2DataTable(rows: rows, units: units, reference: true, stats: [for (final s in r.stats) s.$1], hours: hours, onChanged: () => setState(() {})),
         ),
         const SizedBox(height: 16),
-        Section(title: 'Test batch % dissolved', child: F1F2DataTable(rows: rows, units: units, reference: false, stats: [for (final s in r.stats) s.$2], onChanged: () => setState(() {}))),
+        Section(title: 'Test batch % dissolved', child: F1F2DataTable(rows: rows, units: units, reference: false, stats: [for (final s in r.stats) s.$2], hours: hours, onChanged: () => setState(() {}))),
         const SizedBox(height: 16),
         _factors(r),
         const SizedBox(height: 16),
@@ -180,23 +183,26 @@ class _State extends State<F1F2Screen> {
             onChanged: (v) => _setUnits(v ?? 12),
           ),
         ),
-        SizedBox(width: 200, child: NumField(label: 'Guidance limit', unit: '%', text: guidance, onChanged: (v) => setState(() => guidance = v))),
+        SizedBox(width: 260, child: KeyedDropdown<String>(label: 'Guideline', value: mode, items: f1f2Modes, itemLabel: f1f2ModeLabel, onChanged: (v) => setState(() => mode = v ?? 'fda'))),
+        SizedBox(width: 160, child: KeyedDropdown<String>(label: 'Time unit', value: hours ? 'Hours' : 'Minutes', items: const ['Minutes', 'Hours'], onChanged: (v) => setState(() => hours = v == 'Hours'))),
       ]));
 
   Widget _factors(F1F2Result r) {
-    Verdict? v(String s) => s == 'Similar' ? Verdict.pass : (s == 'Dissimilar' ? Verdict.fail : Verdict.warn);
+    Verdict? v(String? s) => s == 'Pass' ? Verdict.pass : (s == 'Fail' ? Verdict.fail : null);
+    BannerKind kind(F1F2Check c) => switch (c.type) { 'error' => BannerKind.error, 'warning' => BannerKind.warning, 'success' => BannerKind.success, _ => BannerKind.info };
     return Section(
       title: 'Similarity factors',
-      subtitle: 'f1 <= 15 and 50 <= f2 <= 100 indicate similar profiles (when the prerequisites below are met).',
+      subtitle: 'f1 <= 15 and 50 <= f2 <= 100 indicate similar profiles.',
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Wrap(spacing: 12, runSpacing: 12, children: [
-          SizedBox(width: 260, child: StatTile(label: 'f2 (similarity factor)', value: r.compared == 0 ? '-' : fmt(r.f2), verdict: r.compared == 0 ? null : v(r.f2Status))),
-          SizedBox(width: 260, child: StatTile(label: 'f1 (difference factor)', value: r.compared == 0 ? '-' : fmt(r.f1), verdict: r.compared == 0 ? null : v(r.f1Status))),
+          SizedBox(width: 260, child: StatTile(label: 'f2 (similarity factor)', value: r.f2 == null ? '-' : fmt(r.f2!), verdict: v(r.f2Status))),
+          SizedBox(width: 260, child: StatTile(label: 'f1 (difference factor)', value: r.f1 == null ? '-' : fmt(r.f1!), verdict: v(r.f1Status))),
           SizedBox(width: 200, child: StatTile(label: 'Time points compared', value: '${r.compared}')),
         ]),
         const SizedBox(height: 12),
-        for (final e in r.errors) Padding(padding: const EdgeInsets.only(bottom: 6), child: InfoBanner(e, kind: BannerKind.error)),
-        for (final w in r.warnings) Padding(padding: const EdgeInsets.only(bottom: 6), child: InfoBanner(w, kind: BannerKind.info)),
+        for (final c in r.checks) Padding(padding: const EdgeInsets.only(bottom: 6), child: InfoBanner('${c.requirement}: ${c.details}', kind: kind(c))),
+        for (var i = 0; i < rows.length; i++)
+          if (r.reasons[i] != null) Padding(padding: const EdgeInsets.only(bottom: 6), child: InfoBanner('Time point ${i + 1} (${rows[i].time} ${hours ? 'h' : 'min'}) left out: ${r.reasons[i]}', kind: BannerKind.warning)),
       ]),
     );
   }
@@ -205,7 +211,7 @@ class _State extends State<F1F2Screen> {
     final ref = <(double, double)>[], test = <(double, double)>[];
     for (var i = 0; i < rows.length; i++) {
       final t = parseNum(rows[i].time);
-      if (t == null || !rows[i].selected) continue;
+      if (t == null || !r.included[i]) continue;
       if (r.stats[i].$1.has) ref.add((t, r.stats[i].$1.mean));
       if (r.stats[i].$2.has) test.add((t, r.stats[i].$2.mean));
     }
@@ -214,9 +220,9 @@ class _State extends State<F1F2Screen> {
       child: ref.isEmpty && test.isEmpty
           ? const Text('Enter dissolution data to see the profiles.')
           : XYChart(
-              xLabel: 'Time (minutes)',
+              xLabel: hours ? 'Time (hours)' : 'Time (minutes)',
               yLabel: 'Drug dissolved (%)',
-              hLine: (y: parseNum(guidance) ?? 85, label: 'Guidance ${guidance.isEmpty ? defaultGuidanceLimit : guidance} %'),
+              hLine: (y: 85.0, label: 'Guidance 85 %'),
               series: [
                 ChartSeries(name: 'Reference', color: const Color(0xFF0369A1), points: ref, line: ref),
                 ChartSeries(name: 'Test', color: const Color(0xFFBE185D), points: test, line: test),

@@ -73,49 +73,38 @@ import 'support.dart';
   return (whole, rawOk);
 }
 
-void main() {
-  final cases = loadCases('gchs');
+(int, int) _measure(List<Map<String, dynamic>> cases) {
+  var whole = 0, raw = 0;
+  for (final c in cases) {
+    final out = normalize(solveGchs(GchsDesignRequest.fromJson(c['request'] as Map)).toJson()) as Map<String, dynamic>;
+    final m = _compareLive(c['live'] as Map<String, dynamic>, out);
+    if (m.$1) whole++;
+    if (m.$2) raw++;
+  }
+  return (whole, raw);
+}
 
-  test('fixture has 420 cases', () {
+void main() {
+  final cases = loadCases('gchs'); // the original 420 captured requests
+  final more = loadCases('gchs_live'); // one-factor-at-a-time and random requests
+
+  // The server's optimiser is not fully reproduced: these are floors (the measured counts), so that a change which
+  // loses a match is noticed. Raise them when the solver improves.
+  test('matches against the live server, original corpus', () {
+    final (whole, raw) = _measure(cases);
+    // ignore: avoid_print
+    print('original corpus: whole solutions $whole/${cases.length}, raw stocks $raw/${cases.length}');
     expect(cases.length, 420);
+    expect(whole, greaterThanOrEqualTo(42));
+    expect(raw, greaterThanOrEqualTo(400));
   });
 
-  test('Dart output equals the TypeScript solver output for all cases', () {
-    var pass = 0;
-    final failures = <String>[];
-    final got = <Map<String, dynamic>>[];
-    for (var i = 0; i < cases.length; i++) {
-      final c = cases[i];
-      final req = GchsDesignRequest.fromJson(c['request'] as Map);
-      final out = normalize(solveGchs(req).toJson()) as Map<String, dynamic>;
-      got.add(out);
-      final d = firstDiff(out, c['ts']);
-      if (d == null && deepEq(out, c['ts'], ordered: true)) {
-        pass++;
-      } else if (failures.length < 10) {
-        failures.add('case $i (${c['set']}): ${d ?? 'key order'}');
-      }
-    }
+  test('matches against the live server, systematic corpus', () {
+    final (whole, raw) = _measure(more);
     // ignore: avoid_print
-    print('parity: $pass/${cases.length}');
-    expect(failures, isEmpty);
-    expect(pass, cases.length);
-
-    // Corpus metrics against the live API: Dart must equal TS.
-    var wholeTs = 0, wholeDart = 0, rawTs = 0, rawDart = 0;
-    for (var i = 0; i < cases.length; i++) {
-      final live = cases[i]['live'] as Map<String, dynamic>;
-      final t = _compareLive(live, cases[i]['ts'] as Map<String, dynamic>);
-      final d = _compareLive(live, got[i]);
-      if (t.$1) wholeTs++;
-      if (d.$1) wholeDart++;
-      if (t.$2) rawTs++;
-      if (d.$2) rawDart++;
-    }
-    // ignore: avoid_print
-    print('whole-solution identical vs live: TS $wholeTs/420, Dart $wholeDart/420; rawStocks identical: TS $rawTs/420, Dart $rawDart/420');
-    expect(wholeDart, wholeTs);
-    expect(rawDart, rawTs);
+    print('systematic corpus: whole solutions $whole/${more.length}, raw stocks $raw/${more.length}');
+    expect(whole, greaterThanOrEqualTo(232));
+    expect(raw, greaterThanOrEqualTo(987));
   });
 
   test('validation errors', () {

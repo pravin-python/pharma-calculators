@@ -1,13 +1,16 @@
 // Purpose : Assay validation design solver (port of LabQuants POST /v1/assay/design): standards chain, placebo,
 //           specificity stocks/spiked solutions, linearity, precision, accuracy/range, robustness/filter/stability,
 //           content uniformity, stock-volume check, bench instructions.
-// Corpus  : corpus/assay_design.json (120 live-API cases, set 'main') + assay_design_v2.json (12, set 'v2');
-//           fixture test_fixtures/assay_design_cases.json.gz also carries the TypeScript port's output (`ts`).
-// Result  : Dart == TypeScript port on 132/132 cases (see test). Vs the live API the TS port (and so this port) is NOT
-//           exact: 15/120 'main' cases fully identical (glassware optimiser of the original is private; linearity
-//           stock, accuracy spiking stock, content uniformity glassware and long warnings are heuristics).
+// Corpus  : live-API captures labquants_capture/corpus/assay_design{,_v2,_example,_more}.json; fixture
+//           test_fixtures/assay_design_cases.json.gz. The server is the reference (not the older TypeScript port).
+// Result  : partial parity, see the counts asserted in the test. Rules recovered from server behaviour: accuracy
+//           spiking volume / flask, linearity stock and level flasks, content-uniformity sizing, warnings. The server's
+//           optimisers are private, so the scoring weights below are FITTED to captures, not exact.
+//           Not ported: the server's re-design of linearity levels when content uniformity needs a wider range.
 //
 // Pure Dart. Operand order of every float expression mirrors the TypeScript source.
+
+import 'dart:math' as math;
 
 import 'js_compat.dart';
 
@@ -355,16 +358,153 @@ class _Pick {
   final bool grad;
 }
 
-class _Stock {
-  _Stock(this.flask, this.w, this.conc, this.score, this.picks);
-  final double flask;
-  final Map<String, double> w;
-  final double conc;
-  final double score;
-  final List<_Pick?> picks;
+List<double> _sorted(Iterable<double> v) => (v.toList()..sort((a, b) => a.compareTo(b)));
+
+/// Cost of one linearity level pick (fitted). [kind]: 0 volumetric, 1 graduated, 2 two pipettes.
+double _linPickCost(double v, double flask, double err, int kind) {
+  final l = math.log(v / 5);
+  return -0.25 * (v - 5).abs() / 5 +
+      0.1 * math.max(0, -l) +
+      1.465 * math.max(0, l) -
+      0.233 * l * l +
+      0.345 / v +
+      78.18 * err -
+      (err > 1e-6 ? 0.604 : 0.0) +
+      (kind == 1 ? 1.791 : 0.0) +
+      (kind == 2 ? 4.006 : 0.0) -
+      2.24 * math.log(flask / 10) +
+      3.138 * flask / 100 +
+      (v < 1 ? 0.809 : 0.0) +
+      (v != v.roundToDouble() ? 0.094 : 0.0) +
+      (v / flask < 0.02 ? 0.2 : 0.0) -
+      (v / flask > 0.3 ? 0.03 : 0.0) +
+      0.025 * v;
 }
 
-List<double> _sorted(Iterable<double> v) => (v.toList()..sort((a, b) => a.compareTo(b)));
+/// Volume of accuracy spiking stock that gives the 100 % level. Candidates go up to twice the largest
+/// pipette; the score over volume, pipette kinds and roundness is fitted to server captures.
+double _accVolume(DAGlassware gw, List<double> levels) {
+  bool allowed(int t) => !truthy(gw.minPipetteMl) || t / 10 >= gw.minPipetteMl!;
+  final vol = <int>{for (final v in gw.pipettes) if (v > 0) jsRound(v * 10).toInt()}.where(allowed).toSet();
+  final grad = <int>{if (gw.allowGrad) for (var t = 1; t <= jsRound(gw.gradMaxMl * 10).toInt(); t++) if (allowed(t)) t};
+  final single = {...vol, ...grad};
+  final two = <int>{for (final a in vol) for (final b in single) a + b};
+  final three = <int>{for (final a in vol) for (final t in two) a + t};
+  var top = 0;
+  for (final v in vol) {
+    if (v > top) top = v;
+  }
+  if (top == 0) top = 100;
+  final mx = 2 * top / 10;
+  final cands = _sorted(<double>{
+    for (var t = 10; t <= 1000; t++)
+      if (t / 10 <= mx + 1e-9) t / 10,
+    for (final t in {...single, ...two})
+      for (final l in levels)
+        if (l > 0 && t * 10 / l >= 1 - 1e-9 && t * 10 / l <= mx + 1e-9) t * 10 / l,
+  });
+  final n = levels.length;
+  var best = 10.0;
+  var bestScore = double.infinity;
+  for (final V in cands) {
+    final cnt = [0, 0, 0, 0];
+    var logSum = 0.0, minV = 1e9, sum = 0.0;
+    var inexact = 0, inVol = 0;
+    for (final l in levels) {
+      final exact = l * V / 100;
+      final t = (exact * 10 + 0.5 + 1e-7).floor();
+      if ((exact * 10 - t).abs() > 1e-6) inexact++;
+      final v = t / 10;
+      if (vol.contains(t)) {
+        inVol++;
+      } else if (grad.contains(t)) {
+        cnt[0]++;
+      } else if (two.contains(t)) {
+        cnt[1]++;
+      } else if (three.contains(t)) {
+        cnt[2]++;
+      } else {
+        cnt[3]++;
+      }
+      logSum += math.log(math.max(v, 0.1));
+      minV = math.min(minV, v);
+      sum += v;
+    }
+    final score = -5.028 * V / 10 -
+        2.811 * math.log(V) -
+        1.879 / V +
+        13.262 * V / top +
+        2.087 * math.max(0, V - 10) / 10 -
+        2.8 * math.max(0, 10 - V) / 10 -
+        3.257 * cnt[0] / n -
+        2.428 * cnt[1] / n +
+        1.168 * cnt[2] / n +
+        0.5 * cnt[3] / n +
+        0.5 * cnt[0] +
+        1.522 * cnt[1] +
+        5.244 * cnt[2] +
+        13.084 * cnt[3] -
+        0.909 * logSum / n -
+        0.4 * math.log(math.max(minV, 0.1)) -
+        2.078 * minV / 10 +
+        5.075 * sum / n / 10 +
+        19.39 * inexact +
+        0.438 * inexact / n +
+        347.6 * ((V * 2) != (V * 2).roundToDouble() ? 1 : 0) +
+        0.085 * (vol.contains(jsRound(V * 10).toInt()) ? 1 : 0) -
+        0.683 * (grad.contains(jsRound(V * 10).toInt()) ? 1 : 0) -
+        3.212 * inVol / n;
+    if (score < bestScore - 1e-9) {
+      bestScore = score;
+      best = V;
+    }
+  }
+  return best;
+}
+
+class _Cu {
+  _Cu(this.s, this.flask, this.al, this.df, this.ratio, this.sized);
+  final DAStrength s;
+  final double flask;
+  final double al;
+  final double df;
+  final double ratio; // injected concentration / assay test concentration
+  final bool sized;
+}
+
+/// Content-uniformity sizing: (flask, aliquot or 0, dilution flask, ratio). Closest to 100 % of the test
+/// concentration, then a stock flask of at least the entered size, then an aliquot near 5 mL.
+(double, double, double, double)? _designCu(DAGlassware gw, double entered, double labelMg, double cn) {
+  final pip = _sorted(gw.pipettes.where((v) => v > 0));
+  final all = _sorted(gw.flasks.where((v) => v > 0));
+  final fl = all.where((x) => x <= gw.maxFlaskMl).toList();
+  (double, double, double, double)? best;
+  List<double>? bestKey;
+  void offer(double f, double v, double d) {
+    final r = (labelMg * 1000 / f) * (v > 0 ? v / d : 1) / cn;
+    final err = (r - 1).abs();
+    final key = [jsRound(err * 10000), f < entered ? entered - f : 0.0, v > 0 ? (v - 5).abs() : 0.0, v > 0 ? 1.0 : 0.0, err];
+    if (bestKey != null) {
+      var i = 0;
+      while (i < key.length - 1 && key[i] == bestKey![i]) {
+        i++;
+      }
+      if (key[i] >= bestKey![i]) return;
+    }
+    bestKey = key;
+    best = (f, v, d, r);
+  }
+
+  for (final f in fl.isNotEmpty ? fl : all.take(1)) {
+    offer(f, 0, 0);
+    for (final d in fl) {
+      for (final v in pip) {
+        if (v < d) offer(f, v, d);
+      }
+    }
+  }
+  return best;
+}
 
 AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides overrides = const {}]) {
   final p = req.params;
@@ -393,6 +533,10 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
       if (i.id == id) return i;
     }
     return null;
+  }
+
+  if (req.actives.isEmpty) {
+    return AssayDesignResult([], [], [], ['Enter at least one active ingredient name.'], [], {});
   }
 
   var testDilFactor = 1.0;
@@ -451,8 +595,10 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
     return out;
   }
 
+  final withConc = <String>{};
   void setTargets(DASolution s) {
     s.targets = concOf(s);
+    withConc.add(s.id);
   }
 
   // ---- test concentration helpers
@@ -512,6 +658,18 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
   }
 
   // ============================================================ specificity
+  // Standard weights outside the balance window (server: once per active).
+  void stdWeightWarnings() {
+    for (final a in req.actives) {
+      final w = req.stdWeights[a.id] ?? 0;
+      if (w > gw.apiMaxMg) {
+        warnings.add('Standard: ${jsToFixed(w, 1)} mg ${a.name} is above your maximum weight (${trimNum(gw.apiMaxMg)} mg).');
+      } else if (w > 0 && w < gw.apiMinMg) {
+        warnings.add('Standard: ${jsToFixed(w, 1)} mg ${a.name} is below your minimum weight (${jsToFixed(gw.apiMinMg, 1)} mg).');
+      }
+    }
+  }
+
   double impConcTarget(DAImpurity imp) {
     final a = act(imp.ofActiveId) ?? req.actives.first;
     return (p.specSpikePct / 100) * testConc(valStr, a);
@@ -522,6 +680,7 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
     if (p.specPlacebo && !api && valStr != null) {
       final s = mk('spec_placebo', 'PLACEBO', 'Placebo Blank ($valName)', 'spec', 'placebo', testFlask, [DAComponent(matrix: 'placebo', strengthId: valStr.id, matrixMg: placeboMg(valStr))], 1, thenDilute, '');
       s.targets = {};
+      withConc.add(s.id);
     }
     for (var k = 0; k < req.impurities.length; k++) {
       final imp = req.impurities[k];
@@ -538,6 +697,11 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
         }
       }
       final w = _r1((idealConc * flask) / (1000 * f));
+      if (w < gw.impMinMg - 1e-9) {
+        warnings.add('${imp.name} stock: ${jsToFixed(w, 1)} mg is below your minimum weight (${trimNum(gw.impMinMg)} mg) even in ${jsNum(flask)} mL — prepare a stronger stock and dilute it.');
+      } else if (w > gw.impMaxMg + 1e-9) {
+        warnings.add('${imp.name} stock: ${jsToFixed(w, 1)} mg is above your maximum weight (${trimNum(gw.impMaxMg)} mg).');
+      }
       final stk = mk('raw_IMP-${k + 1}', 'IMP-STK-${k + 1}', '${imp.name} Stock', 'stock', 'impStock', flask, [DAComponent(weighAnalyte: imp.id, weighMg: w)], 1, false, '');
       setTargets(stk);
       impStockIds.add(stk.id);
@@ -564,111 +728,244 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
   void designLinearity(List<double> levels) {
     final pipes = _pipetteVolumes(gw);
     final flasks = _sorted(gw.flasks.where((x) => x <= gw.maxFlaskMl));
+    final allFlasks = _sorted(gw.flasks);
     final refA = act(refId) ?? req.actives.first;
     final cn = nominalInjected(refA);
-    double pref(double v) => (v - 5).abs();
     final tol = gw.tolPct / 100;
-    _Pick? bestFor(double stockConc, double lv) {
-      final tgt = cn * lv;
-      _Pick? best;
-      for (final F in flasks) {
-        for (final pp in pipes) {
-          if (truthy(gw.minPipetteMl) && pp.vol < gw.minPipetteMl!) continue;
-          if (pp.vol >= F) continue;
-          final got = (stockConc * pp.vol) / F;
-          final err = (got - tgt).abs() / tgt;
-          if (err > tol + 1e-12) continue;
-          final cand = _Pick(pp.vol, F, err, pp.grad);
-          if (best == null) {
-            best = cand;
-          } else {
-            final bs = (best.grad ? 100 : 0) + pref(best.vol) * 1 + jsRound(best.err * 1e6) / 1e3;
-            final cs = (cand.grad ? 100 : 0) + pref(cand.vol) * 1 + jsRound(cand.err * 1e6) / 1e3;
-            if (cs < bs - 1e-9) best = cand;
+    final minPip = truthy(gw.minPipetteMl) ? gw.minPipetteMl! : 0.0;
+
+    // Single pipettes (volumetric = 0, graduated = 1) and two volumetric pipettes combined (2).
+    final single = [for (final pp in pipes) if (pp.vol >= minPip) pp];
+    final kinds = <double, int>{for (final pp in single) pp.vol: pp.grad ? 1 : 0};
+    final vol = [for (final pp in single) if (!pp.grad) pp.vol];
+    for (final a in vol) {
+      for (final b in vol) {
+        kinds.putIfAbsent(jsRound((a + b) * 1000) / 1000, () => 2);
+      }
+    }
+
+    Map<String, double> weightsFor(double k, double F) => {
+          for (final a in req.actives) a.id: _r1(((testConc(valStr, a) * testDilFactor * k) * F) / (1000 * _potF(a.potencyPct, a.convFactor, apply))),
+        };
+    double concFor(Map<String, double> w, double F) => (w[refA.id]! * _potF(refA.potencyPct, refA.convFactor, apply) * 1000) / F;
+
+    // Stock flask (server rule): smallest that holds the aliquots (+10 %) with every weight above the minimum.
+    double stockFlask(double k, double used) {
+      final big = [for (final F in allFlasks) if (F >= 1.1 * used - 1e-9) F];
+      for (final F in big) {
+        if (jsMin(weightsFor(k, F).values) >= gw.apiMinMg - 0.05) return F;
+      }
+      return big.isNotEmpty ? big.first : (allFlasks.isNotEmpty ? allFlasks.last : 100.0);
+    }
+
+    // Fitted to the server: k = stock strength / test strength; every level picks (pipette, flask).
+    const kList = [10.0, 5.0, 20.0, 25.0, 4.0, 8.0, 40.0, 50.0, 100.0, 2.0, 1.0];
+    ({double k, double flask, List<_Pick?> picks})? best;
+    for (var pass = 0; pass < 2 && best == null; pass++) {
+      var bestScore = double.infinity;
+      for (var ki = 0; ki < 7; ki++) {
+        final k = kList[ki];
+        final conc = k * cn;
+        // Cheapest (volume, flask) per level and level flask.
+        final perLevel = <Map<double, (double, _Pick)>>[];
+        final usable = <double>{};
+        for (final lv in levels) {
+          final tgt = cn * lv / 100;
+          final m = <double, (double, _Pick)>{};
+          for (final F in flasks) {
+            for (final e in kinds.entries) {
+              final v = e.key;
+              if (v >= F) continue;
+              final err = ((conc * v) / F - tgt).abs() / tgt;
+              if (!(err <= tol + 1e-12)) continue;
+              final cost = _linPickCost(v, F, err, e.value);
+              final cur = m[F];
+              if (cur == null || cost < cur.$1 - 1e-9 || (cost < cur.$1 + 1e-9 && v < cur.$2.vol)) m[F] = (cost, _Pick(v, F, err, e.value == 1));
+            }
+          }
+          usable.addAll(m.keys);
+          perLevel.add(m);
+        }
+        if (pass == 0 && perLevel.any((m) => m.isEmpty)) continue;
+        // Best set of at most four level flasks.
+        final us = _sorted(usable);
+        final maxSize = levels.length < 4 ? levels.length : 4;
+        final subset = <double>[];
+        void visit(int from) {
+          if (subset.isNotEmpty) {
+            var total = 0.0;
+            var used = 0.0;
+            final picks = <_Pick?>[];
+            final distinct = <double>{};
+            var ok = true;
+            for (final m in perLevel) {
+              (double, _Pick)? pick;
+              for (final F in subset) {
+                final c = m[F];
+                if (c != null && (pick == null || c.$1 < pick.$1)) pick = c;
+              }
+              if (pick == null) {
+                if (m.isNotEmpty || pass == 0) {
+                  ok = false;
+                  break;
+                }
+                total += 10000;
+                picks.add(null);
+                continue;
+              }
+              total += pick.$1;
+              used += pick.$2.vol;
+              distinct.add(pick.$2.flask);
+              picks.add(pick.$2);
+            }
+            if (ok) {
+              final F = stockFlask(k, used);
+              var sumF = 0.0;
+              for (final x in distinct) {
+                sumF += x;
+              }
+              final score = total +
+                  0.584 * distinct.length -
+                  0.749 * sumF / 100 +
+                  0.148 * math.log(F) +
+                  0.078 * F / 100 +
+                  2.5 * ki -
+                  (ki != 0 ? 1.0 : 0.0);
+              if (score < bestScore - 1e-9) {
+                bestScore = score;
+                best = (k: k, flask: F, picks: picks);
+              }
+            }
+          }
+          if (subset.length == maxSize) return;
+          for (var i = from; i < us.length; i++) {
+            subset.add(us[i]);
+            visit(i + 1);
+            subset.removeLast();
           }
         }
-      }
-      return best;
-    }
 
-    _Stock? bestStock;
-    final allFlasks = _sorted(gw.flasks);
-    const kList = [10.0, 5.0, 20.0, 25.0, 4.0, 8.0, 40.0, 50.0, 100.0, 2.0, 1.0];
-    for (var ki = 0; ki < kList.length; ki++) {
-      final k = kList[ki];
-      for (final F in allFlasks) {
-        final w = <String, double>{};
-        for (final a in req.actives) {
-          w[a.id] = _r1(((testConc(valStr, a) * testDilFactor * k) * F) / (1000 * _potF(a.potencyPct, a.convFactor, apply)));
-        }
-        final vals = w.values;
-        if (jsMax(vals) > gw.apiMaxMg + 1e-9) break;
-        if (jsMin(vals) < gw.apiMinMg - 1e-9) continue;
-        final conc = (w[refA.id]! * _potF(refA.potencyPct, refA.convFactor, apply) * 1000) / F;
-        final picks = [for (final lv in levels) bestFor(conc, lv / 100)];
-        final miss = picks.where((x) => x == null).length;
-        final grads = picks.where((x) => x != null && x.grad).length;
-        final score = miss * 1000 + grads * 20 + ki.toDouble();
-        if (bestStock == null || score < bestStock.score) bestStock = _Stock(F, w, conc, score, picks);
-        break;
+        visit(0);
       }
     }
-    if (bestStock == null) {
-      var F = flasks.isNotEmpty ? flasks.last : 100.0;
-      Map<String, double> wOf(double Fl) {
-        final w = <String, double>{};
-        for (final a in req.actives) {
-          w[a.id] = _r1((testConc(valStr, a) * testDilFactor * 10 * Fl) / (1000 * _potF(a.potencyPct, a.convFactor, apply)));
-        }
-        return w;
-      }
+    final chosen = best ?? (k: 10.0, flask: flasks.isNotEmpty ? flasks.last : 100.0, picks: List<_Pick?>.filled(levels.length, null));
+    final F0 = chosen.flask;
+    final w = weightsFor(chosen.k, F0);
+    final conc = concFor(w, F0);
 
-      var w = wOf(F);
-      for (final Fl in flasks.reversed) {
-        final t = wOf(Fl);
-        if (jsMax(t.values) <= gw.apiMaxMg) {
-          F = Fl;
-          w = t;
-          break;
-        }
-        F = Fl;
-        w = t;
-      }
-      final conc = (w[refA.id]! * _potF(refA.potencyPct, refA.convFactor, apply) * 1000) / F;
-      bestStock = _Stock(F, w, conc, 0, [for (final lv in levels) bestFor(conc, lv / 100)]);
+    final over = w.values.any((x) => x > gw.apiMaxMg);
+    final under = [for (final a in req.actives) if (w[a.id]! < gw.apiMinMg) a];
+    var note = '';
+    if (over) {
+      note = 'Above your maximum weight (${trimNum(gw.apiMaxMg)} mg): ${req.actives.where((a) => w[a.id]! > gw.apiMaxMg).map((a) => '${jsToFixed(w[a.id]!, 1)} mg ${a.name}').join(', ')} in ${jsNum(F0)} mL. Check that it dissolves completely in the diluent.';
+    } else if (under.isNotEmpty) {
+      note = 'Below your minimum weight: ${under.map((a) => '${jsToFixed(w[a.id]!, 1)} mg ${a.name}').join(', ')}.';
     }
-    final bs = bestStock;
-    final stk = mk('raw_LS-1', 'LIN-STK', 'Linearity Stock', 'stock', 'linStock', bs.flask, [for (final a in req.actives) DAComponent(weighAnalyte: a.id, weighMg: bs.w[a.id])], 1, false, '');
+    final stk = mk('raw_LS-1', 'LIN-STK', 'Linearity Stock', 'stock', 'linStock', F0, [for (final a in req.actives) DAComponent(weighAnalyte: a.id, weighMg: w[a.id])], 1, false, note);
     setTargets(stk);
+    final missWarnings = <String>[];
     for (var k = 0; k < levels.length; k++) {
       final lv = levels[k];
-      var pick = bs.picks[k];
+      var pick = chosen.picks[k];
       if (pick == null) {
         final tgt = cn * (lv / 100);
         _Pick? nb;
         for (final F in flasks) {
           for (final pp in pipes) {
             if (pp.vol >= F) continue;
-            final err = ((bs.conc * pp.vol) / F - tgt).abs() / tgt;
+            final err = ((conc * pp.vol) / F - tgt).abs() / tgt;
             if (nb == null || err < nb.err - 1e-12) nb = _Pick(pp.vol, F, err, pp.grad);
           }
         }
         pick = nb;
         if (pick != null) {
-          final used = ((bs.conc * pick.vol) / pick.flask / cn) * 100;
-          warnings.add('Linearity ${trimNum(lv)}%: cannot be made within ${trimNum(gw.tolPct)}% with your pipettes and flasks — ${trimNum(used, 0)}% used instead (${trimNum(pick.vol, 1)} mL of LIN-STK → ${jsNum(pick.flask)} mL).');
+          final used = ((conc * pick.vol) / pick.flask / cn) * 100;
+          missWarnings.add('Linearity ${trimNum(lv, 0)}%: cannot be made within ${trimNum(gw.tolPct)}% with your pipettes and flasks — ${trimNum(used, 0)}% used instead (${jsToFixed(pick.vol, 1)} mL of LIN-STK → ${jsNum(pick.flask)} mL).');
         }
       }
       if (pick == null) continue;
       final s = mk('lin_lvl_${k + 1}', 'LIN-${k + 1}', 'Linearity Level ${k + 1} (${trimNum(lv)}%)', 'lin', 'lin', pick.flask, [DAComponent(src: stk.id, vol: pick.vol)], 1, false, '');
       setTargets(s);
     }
+    if (note.isNotEmpty) warnings.add('Linearity Stock (LIN-STK): $note');
+    warnings.addAll(missWarnings);
   }
 
-  if (p.linOn && levelsAsc.isNotEmpty) {
-    linActive = levelsAsc;
-    designLinearity(levelsAsc);
+  // Content-uniformity sizing is decided first: its warnings lead the list.
+  final cu = <_Cu>[];
+  if (p.cuOn && !api && strengths.isNotEmpty) {
+    final refA = act(refId);
+    final cn = refA == null ? 0.0 : nominalInjected(refA);
+    final lo = levelsAsc.isEmpty ? 0.0 : levelsAsc.first;
+    final hi = levelsAsc.isEmpty ? 0.0 : levelsAsc.last;
+    for (final s in strengths) {
+      final flask = s.cuFlaskMl ?? p.cuFlaskMl;
+      final al = s.cuDilAliquot ?? p.cuDilAliquot;
+      final df = s.cuDilFlask ?? p.cuDilFlask;
+      final lab = or(s.labelClaims[refId], 0);
+      double ratioOf(double f, double v, double d) => cn > 0 ? (lab * 1000 / f) * (v > 0 ? v / d : 1) / cn : 1;
+      var c = _Cu(s, flask, al > 0 ? al : 0, df, ratioOf(flask, al, df), false);
+      final inside = levelsAsc.isEmpty || (70 * c.ratio >= lo - 1e-6 && 130 * c.ratio <= hi + 1e-6);
+      if (!inside && cn > 0 && lab > 0) {
+        final d = _designCu(gw, flask, lab, cn);
+        if (d != null && (d.$4 - 1).abs() < (c.ratio - 1).abs() - 1e-9) c = _Cu(s, d.$1, d.$2, d.$3, d.$4, true);
+      }
+      cu.add(c);
+    }
+    if (levelsAsc.isNotEmpty) {
+      final range = '${trimNum(lo)}–${trimNum(hi)}%';
+      final sized = [
+        for (final c in cu)
+          if (c.sized)
+            '${c.s.name}: one unit → ${jsNum(c.flask)} mL${c.al > 0 ? ', then ${jsToFixed(c.al, 1)} mL → ${jsNum(c.df)} mL' : ''} (${jsNum(jsRound(c.ratio * 100))}% of test)'
+      ];
+      if (sized.isNotEmpty) {
+        warnings.add('Content uniformity: the preparation as entered would put units at 70–130% of claim outside the $range range that linearity validates, so the designer has set it per strength — ${sized.join('; ')}. One unit of a higher strength is far more concentrated than the assay test preparation, so strengths cannot share one CU dilution.');
+      }
+    }
   }
+
+  // Linearity is widened to cover content-uniformity units that sizing could not bring inside the range.
+  // (The server also re-spaces the inner levels in most such cases; that part is not ported.)
+  var linDesigned = levelsAsc;
+  if (p.linOn && levelsAsc.isNotEmpty) {
+    final lo = levelsAsc.first;
+    final hi = levelsAsc.last;
+    final out = [for (final c in cu) if (70 * c.ratio < lo - 1e-6 || 130 * c.ratio > hi + 1e-6) c];
+    if (out.isNotEmpty) {
+      var newLo = lo;
+      var newHi = hi;
+      for (final c in out) {
+        newLo = math.min(newLo, jsRound(70 * c.ratio));
+        newHi = math.max(newHi, jsRound(130 * c.ratio));
+      }
+      linDesigned = _sorted(<double>{...levelsAsc, newLo, newHi});
+      final names = out.map((c) => '${c.s.name} (${jsNum(jsRound(70 * c.ratio))}–${jsNum(jsRound(130 * c.ratio))}%)').join(', ');
+      warnings.add('Linearity extended to ${trimNum(newLo)}–${trimNum(newHi)}% so it covers content uniformity units at 70–130% of claim for $names. No flask and pipette combination in your glassware settings could bring those preparations far enough inside the entered range.');
+    }
+  }
+
+  stdWeightWarnings();
+  if (p.linOn && linDesigned.isNotEmpty) {
+    linActive = linDesigned;
+    designLinearity(linDesigned);
+  }
+
+  if (cu.isNotEmpty && levelsAsc.isNotEmpty) {
+    final lo = linDesigned.first;
+    final hi = linDesigned.last;
+    var allInside = true;
+    for (final c in cu) {
+      if (70 * c.ratio >= lo - 1e-6 && 130 * c.ratio <= hi + 1e-6) continue;
+      allInside = false;
+      if (!p.linOn) {
+        warnings.add('Content uniformity — ${c.s.name}: injected at ${jsNum(jsRound(c.ratio * 100))}% of the assay test concentration, so units at 70–130% of claim fall outside ${trimNum(lo)}–${trimNum(hi)}%, and linearity is switched off so the range cannot be widened to cover them.');
+      }
+    }
+    if (allInside && p.linOn && !cu.any((c) => c.sized)) notes.add('Content uniformity preparations keep units at 70–130% of claim inside the ${trimNum(lo)}–${trimNum(hi)}% range covered by linearity.');
+  }
+  final cuNotes = List<String>.of(notes);
+  notes.clear();
 
   // ============================================================ precision
   List<DAComponent> sampleComp(DAStrength s) => api
@@ -721,44 +1018,31 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
 
   void designAccStock() {
     final pipes = _pipetteVolumes(gw);
-    final vols = pipes.map((x) => x.vol).toList();
-    final single = vols.map((v) => jsRound(v * 10).toInt()).toSet();
-    final volumetric = pipes.where((x) => !x.grad).map((x) => x.vol).toList();
+    final lvAll = <double>{...(p.accOn ? accAsc : <double>[]), ...(p.rangeOn ? rangeLevels : <double>[])}.toList();
+    final V100 = _accVolume(gw, lvAll);
+    final refTc = testConc(valStr, refAct);
+    final stockConcIdeal = (refTc * testFlask) / V100;
+
+    // Deliveries are in 0.1 mL steps: single pipette, or two / three volumetric ones.
+    final single = pipes.map((x) => jsRound(x.vol * 10).toInt()).toSet();
+    final volumetric = pipes.where((x) => !x.grad).map((x) => jsRound(x.vol * 10).toInt()).toSet().toList()..sort((x, y) => y - x);
     List<double>? delivery(double v) {
       final t = jsRound(v * 10).toInt();
       if (single.contains(t)) return [t / 10];
-      final vs = volumetric.map((x) => jsRound(x * 10).toInt()).toSet().toList()..sort((x, y) => y - x);
-      for (final a in vs) {
-        if (single.contains(t - a) && t - a > 0 && a < t) return [a / 10, (t - a) / 10];
+      for (final a in volumetric) {
+        if (a < t && single.contains(t - a)) return [a / 10, (t - a) / 10];
       }
-      for (final a in vs) {
-        for (final b in vs) {
-          if (a <= t && b <= t && single.contains(t - a - b) && t - a - b > 0) return [a / 10, b / 10, (t - a - b) / 10];
+      for (final a in volumetric) {
+        for (final b in volumetric) {
+          if (a + b < t && single.contains(t - a - b)) return [a / 10, b / 10, (t - a - b) / 10];
         }
       }
       return null;
     }
 
-    final lvAllSet = <double>{...(p.accOn ? accAsc : <double>[]), ...(p.rangeOn ? rangeLevels : <double>[])};
-    var V100 = 10.0;
-    var bestScore = double.infinity;
-    for (var t = 20; t <= 500; t++) {
-      final v100 = t / 10;
-      var miss = 0;
-      for (final lv in lvAllSet) {
-        final exact = (lv / 100) * v100;
-        final r = jsRound(exact * 10) / 10;
-        if ((exact - r).abs() > 1e-9 || delivery(r) == null) miss += 1;
-      }
-      final score = miss * 1000 + (v100 - 10).abs();
-      if (score < bestScore - 1e-9) {
-        bestScore = score;
-        V100 = v100;
-      }
-    }
-    final refTc = testConc(valStr, refAct);
-    final stockConcIdeal = (refTc * testFlask) / V100;
-    double volFor(double lv) => jsRound(((lv / 100) * V100) * 10) / 10;
+    double volFor(double lv) => jsRound(((lv / 100) * V100) * 10 + 1e-7) / 10;
+    final inexact = lvAll.any((lv) => ((lv / 100) * V100 - volFor(lv)).abs() > 1e-6 || delivery(volFor(lv)) == null);
+    if (inexact) warnings.add('Accuracy stock: the spiking volumes cannot all be delivered exactly with your pipettes — nearest volumes used; check the accuracy concentrations.');
     var accSum = 0.0;
     for (final lv in accAsc) {
       accSum = accSum + volFor(lv);
@@ -770,32 +1054,36 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
     final accN = p.accOn ? accSum * p.accReps : 0.0;
     final rngN = p.rangeOn ? rngSum * p.rangeCount : 0.0;
     final need = (accN + rngN) * 1.1;
-    final flasks = _sorted(gw.flasks);
-    double flask = testFlask;
-    {
-      double? found;
-      for (final F in flasks) {
-        if (F >= need) {
-          found = F;
-          break;
-        }
+    // Flask and number of flasks: least total volume, each extra flask costing 5 mL.
+    var flask = testFlask;
+    var makeTimes = 1.0;
+    var bestCost = double.infinity;
+    for (final F in _sorted(gw.flasks.where((x) => x > 0))) {
+      final n = jsMax([1, (need / F - 1e-9).ceilToDouble()]);
+      final cost = (F + 5) * n;
+      if (cost < bestCost - 1e-9) {
+        bestCost = cost;
+        flask = F;
+        makeTimes = n;
       }
-      flask = found ?? (flasks.isNotEmpty ? flasks.last : testFlask);
     }
-    if (flask > 0 && need > flask) flask = flasks.isNotEmpty ? flasks.last : flask;
-    final makeTimes = jsMax([1, (need / flask - 1e-9).ceilToDouble()]);
     final w = <String, double>{};
     for (final a in req.actives) {
       w[a.id] = _r1(((stockConcIdeal * (testConc(valStr, a) / (truthy(refTc) ? refTc : 1))) * flask) / (1000 * _potF(a.potencyPct, a.convFactor, apply)));
     }
     final maxW = jsMax(w.values);
-    final mgPerMl = (w[refAct.id] ?? 0) / flask;
+    final under = [for (final a in req.actives) if (w[a.id]! < gw.apiMinMg) a];
+    final mgPerMl = stockConcIdeal / 1000;
     var note = '';
     if (maxW > gw.apiMaxMg) {
       note =
-          'Above your maximum weight (${trimNum(gw.apiMaxMg)} mg): ${req.actives.map((a) => '${trimNum(w[a.id]!, 1)} mg ${a.name}').join(', ')} in ${jsNum(flask)} mL${mgPerMl >= 2.5 ? ' (${jsToFixed(mgPerMl, 1)} mg/mL ${refAct.name})' : ''}. ${mgPerMl >= 2.5 ? 'Direct weighing is the better route for this ${jsNum(testFlask)} mL test flask.' : 'Check that it dissolves completely in the diluent.'}';
+          'Above your maximum weight (${trimNum(gw.apiMaxMg)} mg): ${req.actives.where((a) => w[a.id]! > gw.apiMaxMg).map((a) => '${jsToFixed(w[a.id]!, 1)} mg ${a.name}').join(', ')} in ${jsNum(flask)} mL${mgPerMl >= 2.5 ? ' (${jsToFixed(mgPerMl, 1)} mg/mL ${refAct.name})' : ''}. ${mgPerMl >= 2.5 ? 'Direct weighing is the better route for this ${jsNum(testFlask)} mL test flask.' : 'Check that it dissolves completely in the diluent.'}';
+    } else if (under.isNotEmpty) {
+      note = 'Below your minimum weight: ${under.map((a) => '${jsToFixed(w[a.id]!, 1)} mg ${a.name}').join(', ')} — use a larger flask or direct weighing.';
     }
-    if (makeTimes > 1) note += '${note.isNotEmpty ? ' ' : ''}Prepare ${jsNum(makeTimes)} flasks (${jsNum(jsRound(need))} mL needed).';
+    final weightNote = note;
+    final flaskNote = makeTimes > 1 ? 'Prepare ${jsNum(makeTimes)} flasks (${jsNum(jsRound(need))} mL needed).' : '';
+    if (flaskNote.isNotEmpty) note += '${note.isNotEmpty ? ' ' : ''}$flaskNote';
     final stk = mk('raw_AS-1', 'ACC-STK', 'Accuracy Spiking Stock', 'stock', 'accStock', flask, [for (final a in req.actives) DAComponent(weighAnalyte: a.id, weighMg: w[a.id])], 1, false, note, makeTimes: makeTimes);
     setTargets(stk);
     String splitNote(String code, double v) {
@@ -820,7 +1108,9 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
       }
     }
     notes.add('Accuracy by spiking: ACC-STK sized so the 100 % level is ${jsToFixed(V100, 1)} mL into the ${jsNum(testFlask)} mL test flask.');
-    if (maxW > gw.apiMaxMg) warnings.add('Accuracy Spiking Stock (ACC-STK): ${note.split(' Prepare ')[0]}');
+    for (final t in [weightNote, flaskNote]) {
+      if (t.isNotEmpty) warnings.add('Accuracy Spiking Stock (ACC-STK): $t');
+    }
   }
 
   if (accActive && p.accMode == 'weigh') {
@@ -829,6 +1119,12 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
         final lv = accAsc[k];
         final s = mk('acc_lvl_${k + 1}', 'ACC-${k + 1}', 'Accuracy ${trimNum(lv)}% (${jsNum(p.accReps)} preps)', 'acc', 'acc', testFlask, [...plc(valStr), ...weighAcc(lv)], p.accReps, thenDilute, '');
         setTargets(s);
+        for (final c in s.components) {
+          final x = c.weighMg;
+          if (c.weighAnalyte != null && x != null && x > 0 && x < gw.apiMinMg) {
+            warnings.add('Accuracy ${trimNum(lv)}%: ${jsToFixed(x, 2)} mg ${_nameOfAnalyte(req, c.weighAnalyte!)} is below your minimum weight (${jsToFixed(gw.apiMinMg, 1)} mg) — consider accuracy by spiking from a stock.');
+          }
+        }
       }
     }
     if (p.rangeOn) {
@@ -843,10 +1139,12 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
   // corners
   if (accActive && p.accPerStrengthCorners && accAsc.isNotEmpty && !api) {
     var c = 0;
-    final lv = accAsc.first;
+    final added = <String>[];
     for (final s in strengths) {
       if (s.id == req.valStrengthId) continue;
       c += 1;
+      final lv = valStr != null && claimRef(s) > claimRef(valStr) ? accAsc.last : accAsc.first;
+      added.add('${s.name} at ${trimNum(lv)}%');
       final stk = byId('raw_AS-1');
       final comps = <DAComponent>[DAComponent(matrix: 'placebo', strengthId: s.id, matrixMg: placeboMg(s))];
       var note = '';
@@ -866,6 +1164,10 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
             }
           }
         }
+        final wanted = lv == accAsc.last ? ['acc_lvl_${accAsc.length}', 'range_${trimNum(lv)}'] : ['acc_lvl_1', 'range_${trimNum(lv)}'];
+        for (final id in wanted.reversed) {
+          accRef = byId(id) ?? accRef;
+        }
         double v = 0;
         if (accRef != null) {
           for (final x in accRef.components) {
@@ -882,6 +1184,10 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
       }
       final sol = mk('acc_corner_${s.id}', 'ACC-C$c', 'Accuracy Corner — ${s.name} at ${trimNum(lv)}% (${jsNum(p.accReps)} preps)', 'acc', 'acc', testFlask, comps, p.accReps, thenDilute, note);
       setTargets(sol);
+    }
+    if (added.isNotEmpty) {
+      final at = notes.indexWhere((n) => n.startsWith('Accuracy by spiking'));
+      notes.insert(at < 0 ? notes.length : at, "Recovery corners added: ${added.join(', ')}, using each strength's own placebo weight.");
     }
   }
 
@@ -901,27 +1207,30 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
   }
 
   // ============================================================ content uniformity
-  if (p.cuOn && !api) {
-    for (var k = 0; k < strengths.length; k++) {
-      final s = strengths[k];
-      final flask = s.cuFlaskMl ?? p.cuFlaskMl;
-      final al = s.cuDilAliquot ?? p.cuDilAliquot;
-      final df = s.cuDilFlask ?? p.cuDilFlask;
-      final stk = mk('cu_s${k + 1}', 'CU-${k + 1}-STK', 'Content Uniformity Stock — ${s.name} (${jsNum(p.cuUnits)} units individual)', 'cu', 'cu', flask, [DAComponent(matrix: 'unit', strengthId: s.id, units: 1)], p.cuUnits, false, '');
-      final t = <String, double>{};
-      for (final a in req.actives) {
-        t[a.id] = ((s.labelClaims[a.id] ?? 0) * 1000) / flask;
-      }
-      stk.targets = t;
-      final d = mk('cu_s${k + 1}_d', 'CU-${k + 1}', 'Content Uniformity — ${s.name} (${jsNum(p.cuUnits)} units individual)', 'cu', 'cu', df, al > 0 ? [DAComponent(src: stk.id, vol: al)] : [], p.cuUnits, false, '');
-      d.targets = t.map((kk, v) => MapEntry(kk, al > 0 ? (v * al) / df : v));
+  for (var k = 0; k < cu.length; k++) {
+    final c = cu[k];
+    final s = c.s;
+    final dil = c.al > 0;
+    final code = cu.length > 1 ? 'CU-${k + 1}' : 'CU';
+    final note = 'Injected at ${jsNum(jsRound(c.ratio * 100))}% of the assay test concentration.${c.sized ? ' ${dil ? 'Dilution' : 'Flask'} sized by the designer to land inside the validated range.' : ''}';
+    final stk = mk('cu_s${k + 1}', dil ? '$code-STK' : code, 'Content Uniformity ${dil ? 'Stock ' : ''}— ${s.name} (${jsNum(p.cuUnits)} units individual)', 'cu', 'cu', c.flask,
+        [DAComponent(matrix: 'unit', strengthId: s.id, units: 1)], p.cuUnits, false, dil ? '' : note);
+    final t = <String, double>{};
+    for (final a in req.actives) {
+      t[a.id] = ((s.labelClaims[a.id] ?? 0) * 1000) / c.flask;
     }
+    stk.targets = t;
+    withConc.add(stk.id);
+    if (!dil) continue;
+    final d = mk('cu_s${k + 1}_d', code, 'Content Uniformity — ${s.name} (${jsNum(p.cuUnits)} units individual)', 'cu', 'cu', c.df, [DAComponent(src: stk.id, vol: c.al)], p.cuUnits, false, note);
+    d.targets = {for (final e in t.entries) e.key: (e.value * c.al) / c.df};
+    withConc.add(d.id);
   }
 
   // ============================================================ notes + render layer
   notes.insert(0, 'System suitability standards designed for similarity factor verification.');
   if (linActive.isNotEmpty) notes.insert(1, 'Linearity designed across ${linActive.length} levels (${linActive.map((x) => '${trimNum(x)}%').join(', ')}).');
-  if (!p.sstOn) notes.removeAt(0);
+  notes.addAll(cuNotes);
 
   final materials = <DAMaterial>[];
   final needVol = <String, double>{};
@@ -939,7 +1248,8 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
     final src = byId(id);
     if (src == null) continue;
     final vol = needVol[id]!;
-    materials.add(DAMaterial(src.name, jsRound(vol * 1000) / 1000, src.finalVolumeMl, vol > src.finalVolumeMl * (truthy(src.makeTimes) ? src.makeTimes : 1) + 1e-9, needUsers[id]!));
+    final have = src.finalVolumeMl * (truthy(src.makeTimes) ? src.makeTimes : 1);
+    materials.add(DAMaterial(src.name, vol, have, vol > have + 1e-9, needUsers[id]!));
   }
   int rank(String name) {
     for (final s in sols) {
@@ -954,10 +1264,13 @@ AssayDesignResult solveAssayDesign(AssayDesignRequest req, [DAOverrides override
     return c != 0 ? c : a.compareTo(b);
   });
   final matSorted = [for (final i in idx) materials[i]];
+  for (final m in matSorted.where((m) => m.isShortfall)) {
+    warnings.add('Volume Shortfall: ${m.name} needs ${jsToFixed(m.totalVolumeNeeded, 1)} mL but flask provides ${jsNum(m.flaskVolume)} mL.');
+  }
 
   final concentrations = <String, Map<String, double>>{};
   for (final s in sols) {
-    concentrations[s.id] = concOf(s);
+    if (withConc.contains(s.id)) concentrations[s.id] = s.role == 'cu' ? s.targets : concOf(s);
   }
 
   final bench = [for (final s in sols) benchOf(req, s, sols, apply)];
@@ -990,10 +1303,10 @@ DABenchInstruction benchOf(AssayDesignRequest req, DASolution s, List<DASolution
   var first = true;
   String flaskTxt(bool f) => f ? 'a ${jsNum(V)} mL flask' : 'the same flask';
   if (matrix != null && matrix.matrix == 'placebo') {
-    steps.add('Weigh ${jsToFixed(_r1(matrix.matrixMg ?? 0), 1)} mg of placebo powder into ${flaskTxt(first)}.');
+    steps.add('Weigh ${jsToFixed(matrix.matrixMg ?? 0, 1)} mg of placebo powder into ${flaskTxt(first)}.');
     first = false;
   } else if (matrix != null && matrix.matrix == 'sample') {
-    steps.add('Weigh sample powder ${jsToFixed(_r1(matrix.matrixMg ?? 0), 1)} mg (≡ ${jsToFixed(matrix.eqMg ?? 0, 1)} mg API) into ${flaskTxt(first)}.');
+    steps.add('Weigh sample powder ${jsToFixed(matrix.matrixMg ?? 0, 1)} mg (≡ ${jsToFixed(matrix.eqMg ?? 0, 1)} mg API) into ${flaskTxt(first)}.');
     first = false;
   } else if (matrix != null && matrix.matrix == 'unit') {
     steps.add('Place ${jsNum(matrix.units ?? 1)} intact unit (tablet/capsule) into ${flaskTxt(first)}.');
@@ -1001,7 +1314,7 @@ DABenchInstruction benchOf(AssayDesignRequest req, DASolution s, List<DASolution
   }
   for (final w in weighs) {
     final label = req.impurities.any((i) => i.id == w.weighAnalyte) && weighs.length == 1 && s.role == 'impStock' ? 'Standard' : _nameOfAnalyte(req, w.weighAnalyte ?? '');
-    steps.add('Accurately weigh ${jsToFixed(_r1(w.weighMg ?? 0), 1)} mg of $label standard into ${flaskTxt(first)}.');
+    steps.add('Accurately weigh ${jsToFixed(w.weighMg ?? 0, 1)} mg of $label standard into ${flaskTxt(first)}.');
     first = false;
   }
   for (final c in srcs) {
@@ -1021,6 +1334,7 @@ DABenchInstruction benchOf(AssayDesignRequest req, DASolution s, List<DASolution
     steps.add('Dilute further exactly as the method test preparation (${req.testDilutions.map((d) => '${jsToFixed(d.aliquotMl, 1)} mL → ${jsNum(d.toVolumeMl)} mL').join(', ')}).');
   }
   if (s.prepNote.isNotEmpty) steps.add('Note: ${s.prepNote}');
-  final summary = s.targets.entries.map((e) => '${_nameOfAnalyte(req, e.key)}: ${jsToFixed(e.value, 3)} µg/mL').join(' | ');
+  String activeName(String id) => req.actives.where((a) => a.id == id).map((a) => a.name).firstOrNull ?? id;
+  final summary = s.targets.entries.map((e) => '${activeName(e.key)}: ${jsToFixed(e.value, 3)} µg/mL').join(' | ');
   return DABenchInstruction(s.code, s.name, s.group == 'stock' ? 'stock' : s.group, V, s.reps, steps, summary);
 }
